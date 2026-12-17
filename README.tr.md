@@ -35,5 +35,5 @@ python -m http.server 8080 --bind 127.0.0.1 --directory var/offline/current
 1. [SGB koşullarını](https://siberguvenlik.gov.tr/yasal-uyarilar) ve kurumunuzun izin kapsamını doğrulayın. Proje sahibinin beyanına göre SGB etkinleştirilmiştir.
 2. `threatfeed check-api` ile bağlantıyı sınayın. Kimlik bilgisi gerekmez.
 3. `threatfeed sync --mode full` çalıştırın. Ardından `threatfeed validate` ve `threatfeed stats` ile sonuçları kontrol edin.
-4. `threatfeed dashboard build` çıktısındaki dizini localhost üzerinde sunun. Liste gezgininde ürün ve tür seçin. Parça sayısını ve SHA-256 değerini doğrulayın.
+4. `threatfeed dashboard build` çıktısındaki dizini localhost üzerinde sunun. [Liste gezgininde](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer) **Cihaz setleri** veya **Lite Feed** bölümünden ürün ve tür seçin. Lite için 90, 180 veya 365 günlük dönemlerden birini seçin. Parça sayısını ve dosya adına tıklayarak SHA-256 değerini doğrulayın.
 5. [GitHub kurulumu](docs/github-actions.md) ile saatte bir güncelleyin. [Sophos kurulumunda](docs/sophos.md) gözlem moduyla başlayın. [Sorun giderme](docs/troubleshooting.md) belgesinde geri dönüş adımları bulunur.

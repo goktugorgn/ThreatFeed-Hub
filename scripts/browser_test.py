@@ -1,7 +1,9 @@
 import functools
 import http.server
+import os
 import tempfile
 import threading
+from datetime import datetime, timedelta
 from pathlib import Path
 from unittest.mock import patch
 
@@ -43,17 +45,23 @@ def rows(self, since):
             str(i),
             ["PH", "PH", "PH", "PH", "MD", "MD", "MD", "BP", "MC", "CA"][i % 10],
             self.now,
+            published_at=(datetime.fromisoformat(self.now) - timedelta(days=i % 400)).isoformat(),
         )
 
 
 Path("var").mkdir(exist_ok=True)
-with tempfile.TemporaryDirectory() as tmp, patch.object(SGBSource, "fetch", rows):
+with (
+    tempfile.TemporaryDirectory() as tmp,
+    patch.object(SGBSource, "fetch", rows),
+    patch.dict(os.environ, GITHUB_REPOSITORY="test/fixture"),
+):
     cfg = load(Path("config/settings.toml"))
     cfg.output = tmp
     cfg.folder = Path(tmp)
     cfg.sources["sgb"].enabled = True
     cfg.sources["sgb"].min_records = 1
     cfg.special_ips = True
+    cfg.vendors["fortigate"].records = 150
     for n in (450, 500):  # noqa: B007 - used in the patched fetch iterator
         sync(cfg, "full")
     root = Path(tmp) / "current"
@@ -67,7 +75,8 @@ with tempfile.TemporaryDirectory() as tmp, patch.object(SGBSource, "fetch", rows
             viewport={"width": 1360, "height": 980},
             permissions=["clipboard-read", "clipboard-write"],
         )
-        page.on("pageerror", lambda e: print("ERROR", e))
+        errors = []
+        page.on("pageerror", errors.append)
         page.set_default_timeout(4000)
         page.clock.install()
         page.goto("http://127.0.0.1:" + str(server.server_port))
@@ -79,11 +88,64 @@ with tempfile.TemporaryDirectory() as tmp, patch.object(SGBSource, "fetch", rows
         page.set_viewport_size({"width": 390, "height": 850})
         page.screenshot(path="var/mobile.png", full_page=False)
         page.click("text=Liste gezgini")
+        page.set_viewport_size({"width": 1360, "height": 980})
+        page.screenshot(path="var/explorer.png")
+        page.fill("#query", "liste-yok")
+        assert "bulunamadı" in page.inner_text("#list")
+        page.click("#clear")
+        page.click('[data-group="categories"]')
+        page.wait_for_selector('[data-group="categories"][aria-pressed="true"]')
+        page.click("#next")
+        assert page.inner_text("#page").startswith("2 /")
+        page.select_option("#category", "phishing")
+        page.select_option("#indicator", "ipv4-cidr")
+        assert page.locator(".feed").count() == 0
+        page.check("#empty")
+        assert page.locator(".feed").count() == 1
+        page.click("#clear")
+        page.select_option("#category", "phishing")
+        page.fill("#query", "ALAN ADI")
+        assert page.locator(".feed").count() == 1
+        page.click("#clear")
+        page.click('[data-group="devices"]')
+        page.wait_for_selector('[data-group="devices"][aria-pressed="true"]')
+        page.select_option("#vendor", "fortigate")
+        page.fill("#query", "domains-002")
+        assert page.locator(".parts .feed").count() == 3
+        page.click(".parts > .row .copy")
+        urls = page.evaluate("navigator.clipboard.readText()").splitlines()
+        assert [url.split("/")[-1] for url in urls] == [f"domains-{i:03d}.txt" for i in range(1, 4)]
+        page.click("#clear")
+        page.select_option("#vendor", "fortigate")
+        page.evaluate("window.scrollTo(0,0)")
+        page.screenshot(path="var/devices.png")
+        page.click('[data-group="lite"]')
+        page.wait_for_selector('[data-group="lite"][aria-pressed="true"]')
+        assert page.input_value("#vendor") == "fortigate"
+        assert page.locator(".feed").count() == 2
+        page.click("#windows button[value='180']")
+        page.locator(".feed summary").first.click()
+        assert "SHA-256" in page.locator(".feed details").first.inner_text()
+        assert "/lite-180d/" in page.locator(".feed details").first.inner_text()
+        page.locator(".feed summary").first.click()
+        page.screenshot(path="var/lite.png")
+        page.click("#theme")
+        page.set_viewport_size({"width": 390, "height": 1660})
+        page.screenshot(path="var/lite-mobile.png")
+        page.set_viewport_size({"width": 390, "height": 850})
+        assert page.evaluate("document.body.scrollWidth") == 390
+        page.click("#windows button[value='365']")
+        assert page.locator(".parts .feed").count() == 3
+        assert page.evaluate("document.body.scrollWidth") == 390
+        page.click('[data-group="devices"]')
+        page.wait_for_selector('[data-group="devices"][aria-pressed="true"]')
         page.select_option("#vendor", "sophos")
         page.fill("#query", "domains")
         assert page.locator(".feed").count() == 1
         page.click(".feed button")
-        assert (page.evaluate("navigator.clipboard.readText()")).endswith("domains-001.txt")
+        assert page.evaluate("navigator.clipboard.readText()") == (
+            "https://raw.githubusercontent.com/test/fixture/feeds/feeds/vendors/sophos/full/domains-001.txt"
+        )
         with page.expect_download() as d:
             page.click(".download")
         assert len(d.value.path().read_text().splitlines()) == 409
@@ -114,4 +176,11 @@ with tempfile.TemporaryDirectory() as tmp, patch.object(SGBSource, "fetch", rows
         page.click("#refresh")
         page.wait_for_selector("#notice")
         assert page.inner_text("#healthBadge") == "Başarısız"
+        page.unroute("**/metadata/status.json")
+        for group in ("devices", "lite", "categories"):
+            page.goto(f"http://127.0.0.1:{server.server_port}/#explorer/{group}")
+            page.reload()
+            page.wait_for_selector(f'[data-group="{group}"][aria-pressed="true"]')
+            assert page.evaluate("document.body.scrollWidth") == 390
+        assert not errors, errors
         browser.close()

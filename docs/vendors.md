@@ -14,3 +14,17 @@
 | [Pi-hole Gravity](https://docs.pi-hole.net/core/pihole-command/) • pihole | Deneme amaçlı düz alan adı (tek parça, ≤1 milyon satır) | Abonelikleri Gravity işler. `pihole -g` ile yenileme yapılabilir. Sabit satır limiti yoktur (bellekle sınırlıdır); sürüm bazlı düz dosya ayrıştırma ayrıntıları yeterince teyit edilmedi. Panel doğrulanmış etiketi göstermez |
 
 Tabloda yer almayan kayıt ve dosya boyutu sınırları, yorum ve joker kuralları, şema ayrıntıları, yenileme aralığı veya lisans koşulları ilgili sürüm için doğrulanamadı. Boş bilgi sınırsız veya ücretsiz anlamına gelmez. Aynı ürünün farklı sürümlerine otomatik olarak genellemeyin. Profil eklemek için [ayarlar](configuration.md) bölümünü izleyin.
+
+## Lite Feed
+
+Tam set cihazın kapasitesini aşıyorsa [Liste gezgini → Lite Feed](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer/lite) bölümünde cihazınızı seçin. Önce 90 günlük kayıt sayısını ve boyutu kontrol edin. Kapasite uygunsa 180 veya 365 güne genişletin. Dönemler iç içedir. Aynı tür için tek bir dönem seçin. Daha eski tehditler kapsam dışında kalır. Dosya büyüklüğü yeni kayıtlarla değişebilir.
+
+| Ürün | Lite türleri |
+|---|---|
+| Sophos Firewall, FortiGate, Palo Alto | Alan adı ve IPv4, ayrı dosyalarda |
+| WatchGuard, OPNsense, pfSense | IPv4 |
+| AdGuard Home, Pi-hole | Alan adı |
+
+Örneğin FortiGate için son 90 günün ilk alan adı parçası `feeds/vendors/fortigate/lite-90d/domains-001.txt` yolundadır. **Tüm URL’leri kopyala** seçilen türün bütün parçalarını satır başına bir adres olarak verir. Her adresi ayrı bir abonelik olarak ekleyin. Parça sayısı değişebileceği için manifesti izleyin. Cihazın toplam kapasitesini de kontrol edin.
+
+[Zaman aralığı ve profil ayarları](configuration.md#ürün-profilleri) tüm ürünlerde aynı kurallara uyar. IPv6, CIDR ve URL için ürünün desteklediği tam seti kullanın. URL’den türetilen alan adları Lite’a girmez. Yukarıdaki biçim ve doğrulama sınırları Lite için de geçerlidir.

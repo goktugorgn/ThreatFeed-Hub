@@ -95,6 +95,19 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
 </table>
 </div>
 
+### Hangi listeyi kullanmalıyım?
+
+[Dashboard → Liste gezgini](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer) üzerinden ihtiyacınıza uygun listeyi veya cihaz setini seçin.
+
+| İhtiyaç | Nereden ulaşırım? |
+|---|---|
+| Alan adı, IP, ağ veya URL listesi | [Genel listeler](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer) bölümünde gösterge türünü seçin. |
+| Yalnızca oltalama, zararlı yazılım veya başka bir tehdit sınıfı | [Kategoriler](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer/categories) bölümünde kategori ve türü seçin. |
+| Güvenlik duvarı veya DNS filtresi için tam set | [Cihaz setleri](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer/devices) bölümünde cihazınızı seçin. |
+| Sınırlı cihaz kapasitesi | [Lite Feed](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer/lite) bölümünde cihazınıza göre son **90, 180 veya 365 günün** alan adlarını veya IPv4 adreslerini alın. Daha eski kayıtlar kapsam dışındadır. |
+
+Karttaki kayıt sayısını ve dosya boyutunu [cihaz sınırlarıyla](docs/vendors.md) karşılaştırın. Abonelik için **URL kopyala**, yerel dosya için **İndir** düğmesini kullanın. Birden fazla parça varsa **Tüm URL’leri kopyala** ile adresleri alın ve her parçayı cihaza ayrı ayrı ekleyin. Dosya adına tıklayarak adresi, kaynağı ve SHA-256 değerini görebilirsiniz.
+
 ## Yerel kurulum
 
 Python 3.12 veya daha yeni bir sürüm ve Git gerekir. macOS veya Linux’ta proje klasöründen başlayın.

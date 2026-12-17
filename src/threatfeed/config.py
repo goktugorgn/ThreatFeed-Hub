@@ -8,7 +8,8 @@ from typing import Any
 from .models import CATEGORIES, TYPES, Failure, require
 
 SGB = "https://siberguvenlik.gov.tr/api/address/index"
-PROFILES = {"full", "critical", "high-confidence", "custom", *CATEGORIES.values()}
+LITE_DAYS = {f"lite-{days}d": days for days in (90, 180, 365)}
+PROFILES = {*LITE_DAYS, "full", "critical", "high-confidence", "custom", *CATEGORIES.values()}
 
 
 @dataclass

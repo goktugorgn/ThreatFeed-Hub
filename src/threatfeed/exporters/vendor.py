@@ -1,6 +1,7 @@
 from collections.abc import Iterator
+from datetime import UTC, datetime, timedelta
 
-from ..config import Vendor
+from ..config import LITE_DAYS, Vendor
 from ..models import Failure, require
 from ..normalization import NAMES
 from . import PRODUCTS
@@ -10,7 +11,12 @@ from .generic import Feeds
 def selection(feeds: Feeds, kind: str, profile: str, v: Vendor) -> Iterator[tuple[str, str]]:
     query = "SELECT value,group_concat(DISTINCT source) FROM records WHERE allowed=1 AND kind=?"
     params: list[str | int] = [kind]
-    if profile == "critical":
+    if profile in LITE_DAYS:
+        end = datetime.fromisoformat(feeds.now).astimezone(UTC)
+        start = end - timedelta(days=LITE_DAYS[profile])
+        query += " AND published BETWEEN ? AND ?"
+        params.extend(t.isoformat(timespec="microseconds") for t in (start, end))
+    elif profile == "critical":
         query += " AND critical>=?"
         params.append(v.critical)
     elif profile == "high-confidence":
@@ -30,6 +36,8 @@ def selection(feeds: Feeds, kind: str, profile: str, v: Vendor) -> Iterator[tupl
 def export(feeds: Feeds, vendor: str, v: Vendor) -> None:
     for profile in v.profiles:
         for kind in PRODUCTS[vendor]:
+            if profile in LITE_DAYS and kind not in {"domain", "ipv4"}:
+                continue
             name = f"feeds/vendors/{vendor}/{profile}/{NAMES[kind]}"
             number = size = 0
             batch: list[tuple[str, str]] = []

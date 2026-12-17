@@ -1,4 +1,5 @@
 import os
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -264,3 +265,82 @@ def test_token_policy_stays_source_specific(cfg, api):
     assert list(FileSource("sgb", src, cfg.folder, "now", True).fetch(None)) == [None]
     with pytest.raises(SensitiveURL):
         normalize(value + "&password=sample", "url", sgb=True)
+
+
+def test_lite_uses_publication_window_and_expires_on_delta(cfg, api, monkeypatch):
+    now = datetime(2026, 12, 18, 12, tzinfo=UTC)
+
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return now.astimezone(tz)
+
+    monkeypatch.setattr("threatfeed.sync.datetime", Clock)
+    dates = [
+        now.replace(tzinfo=None),
+        (now - timedelta(days=90)).astimezone(timezone(timedelta(hours=-3))),
+        now - timedelta(days=90, microseconds=1),
+        now - timedelta(days=180),
+        now - timedelta(days=365),
+        now - timedelta(days=366),
+        now + timedelta(days=1),
+        now,
+    ]
+    api[:] = [dict(row(i), date=d.isoformat()) for i, d in enumerate(dates, 1)]
+    api.extend(
+        [
+            dict(row(9, value="h1.example.org"), date=now.isoformat()),
+            dict(row(10, "ip", "192.0.2.1"), date=now.isoformat()),
+        ]
+    )
+    for folder, value in (("allowlist", "h8"), ("denylist", "undated")):
+        (cfg.folder / folder).mkdir()
+        (cfg.folder / folder / "domains.txt").write_text(f"{value}.example.org\n")
+    cfg.vendors["sophos"].records = 2
+    sync(cfg, "full")
+    base = root(cfg) / "feeds/vendors"
+
+    def domains(profile):
+        return [
+            v
+            for f in sorted((base / "sophos" / profile).glob("domains-*.txt"))
+            for v in f.read_text().splitlines()
+        ]
+
+    full = domains("full")
+    assert len(full) == 8 and "undated.example.org" in full
+    for days, n in [(90, 2), (180, 4), (365, 5)]:
+        profile = f"lite-{days}d"
+        assert domains(profile) == [f"h{i}.example.org" for i in range(1, n + 1)]
+        assert len(list((base / "sophos" / profile).glob("domains-*.txt"))) == (n + 1) // 2
+        assert (base / "watchguard" / profile / "ipv4-001.txt").read_text() == "192.0.2.1\n"
+    api.clear()
+    now += timedelta(hours=1)
+    assert sync(cfg, "delta")["mode"] == "delta"
+    assert domains("full") == full
+    assert domains("lite-90d") == ["h1.example.org"]
+    assert domains("lite-180d") == ["h1.example.org", "h2.example.org", "h3.example.org"]
+    assert len(domains("lite-365d")) == 4
+    assert not (base / "sophos/lite-365d/domains-003.txt").exists()
+
+
+def test_lite_device_matrix_and_opt_out(cfg, api):
+    now = datetime.now(UTC).isoformat()
+    api[:] = [dict(row(1), date=now), dict(row(2, "ip", "192.0.2.1"), date=now)]
+    sync(cfg, "full")
+    base = root(cfg) / "feeds/vendors"
+    both = {"sophos", "fortigate", "paloalto"}
+    expected = {
+        "domains-001.txt": (both | {"pihole", "adguard"}, "h1.example.org\n"),
+        "ipv4-001.txt": (both | {"watchguard", "pfsense", "opnsense"}, "192.0.2.1\n"),
+    }
+    for profile in ("lite-90d", "lite-180d", "lite-365d"):
+        assert {f: f.read_text() for f in base.glob(f"*/{profile}/*.txt")} == {
+            base / vendor / profile / filename: value
+            for filename, (vendors, value) in expected.items()
+            for vendor in vendors
+        }
+    cfg.vendors["fortigate"].profiles = ["full"]
+    sync(cfg, "delta")
+    assert not list((base / "fortigate").glob("lite-*"))
+    assert (base / "fortigate/full/domains-001.txt").read_text() == "h1.example.org\n"

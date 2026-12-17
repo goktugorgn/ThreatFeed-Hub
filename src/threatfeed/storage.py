@@ -4,6 +4,7 @@ import json
 import sqlite3
 from collections.abc import Iterator
 from dataclasses import fields
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -23,6 +24,19 @@ def encode(row: IOC) -> str:
     )
 
 
+def publication_time(value: str | None) -> str | None:
+    """Lite karşılaştırmalarında saat dilimi belirtilmeyen tarihleri UTC kabul et."""
+    if not value:
+        return None
+    try:
+        stamp = datetime.fromisoformat(value)
+        if stamp.tzinfo is None:
+            stamp = stamp.replace(tzinfo=UTC)
+        return stamp.astimezone(UTC).isoformat(timespec="microseconds")
+    except (ValueError, OverflowError):
+        return None
+
+
 class Inventory:
     def __init__(self, db: sqlite3.Connection, cfg: Settings):
         self.db, self.cfg = db, cfg
@@ -32,7 +46,7 @@ class Inventory:
         PRAGMA temp_store=FILE;
         PRAGMA cache_size=-64000;
         CREATE TABLE old(source TEXT,id TEXT,value TEXT,body TEXT,PRIMARY KEY(source,id)) WITHOUT ROWID;
-        CREATE TABLE records(source TEXT,id TEXT,value TEXT,kind TEXT,code TEXT,cat TEXT,host TEXT,critical INTEGER,confidence INTEGER,body TEXT,allowed INTEGER,PRIMARY KEY(source,id)) WITHOUT ROWID;
+        CREATE TABLE records(source TEXT,id TEXT,value TEXT,kind TEXT,code TEXT,cat TEXT,host TEXT,critical INTEGER,confidence INTEGER,body TEXT,allowed INTEGER,published TEXT,PRIMARY KEY(source,id)) WITHOUT ROWID;
         CREATE TABLE seen(source TEXT,id TEXT,PRIMARY KEY(source,id)) WITHOUT ROWID;
         CREATE TABLE filtered(value TEXT,rule TEXT,PRIMARY KEY(value,rule)) WITHOUT ROWID;
         """)
@@ -80,7 +94,7 @@ class Inventory:
         if score is None and row.source in self.cfg.sources:
             score = self.cfg.sources[row.source].default_confidence
         self.db.execute(
-            "INSERT INTO records VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+            "INSERT INTO records VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
             (
                 row.source,
                 row.source_record_id,
@@ -93,6 +107,7 @@ class Inventory:
                 score,
                 body,
                 not match,
+                publication_time(row.published_at),
             ),
         )
 
@@ -159,6 +174,7 @@ class Inventory:
         CREATE INDEX oldval ON old(value);
         CREATE INDEX byval ON records(value);
         CREATE INDEX bytype ON records(kind,value) WHERE allowed=1;
+        CREATE INDEX bydate ON records(kind,published) WHERE allowed=1 AND published IS NOT NULL;
         CREATE INDEX bycat ON records(cat,kind,value) WHERE allowed=1;
         CREATE TABLE hosts AS SELECT DISTINCT host AS value,source,cat FROM records WHERE allowed=1 AND kind='url' AND host!='';
         """)

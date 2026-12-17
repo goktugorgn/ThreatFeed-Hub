@@ -44,7 +44,7 @@ Yerel kullanımda yukarıdaki dosyayı TOML yanına koyun. Her satıra tek değe
 
 ```toml
 [vendors.fortigate]
-profiles = ["full", "phishing", "financial-phishing", "malware", "c2", "critical", "high-confidence", "custom"]
+profiles = ["full", "lite-90d", "lite-180d", "lite-365d", "phishing", "financial-phishing", "malware", "c2", "critical", "high-confidence", "custom"]
 categories = ["MI", "MC"]
 critical = 9
 confidence = 90
@@ -52,6 +52,10 @@ records = 25000
 bytes = 4000000
 shards = 32
 ```
+
+Varsayılan sekiz üründe `full` ve üç [Lite profili](vendors.md#lite-feed) açıktır. Bir ürünün `profiles` dizisinden kullanmadığınız dönemleri kaldırabilirsiniz. Örneğin `["full", "lite-90d"]` seçimi o üründe tam seti ve son 90 günü üretir. Kaldırılan profillerin adreslerine bağlı cihazları yayın öncesinde kontrol edin.
+
+Lite, senkronizasyonun başlangıç anından geriye doğru 90, 180 veya 365 gün sayar. İki sınır da dahildir. Kaynak yayın zamanı (`published_at`, SGB için `date`) UTC’ye çevrilir. Saat dilimi belirtilmemişse UTC kabul edilir. İndirme zamanı kullanılmaz. Tarihsiz yerel satırlar ve geleceğe tarihli kayıtlar Lite’a girmez. İzin kuralları uygulanır. Aynı gösterge için dönem içinde en az bir uygun kayıt varsa gösterge bir kez yazılır. Her yayında mevcut envanter yeniden süzülür. Artımlı taramada da süresi dolan kayıtlar Lite’tan çıkar. Tam setin kapsamı korunur.
 
 `custom` özgün kategori kodlarını seçer. `critical` kaynak kritikliğini 1–10 ölçeğinde karşılaştırır. `high-confidence` kayıt güven puanını veya açıkça tanımlanmış `default_confidence` yerel politikasını 0–100 ölçeğinde kullanır. SGB güven puanı sağlamaz. Eşik için kanıt yoksa liste boş kalır. Yerel varsayım özgün IOC alanına yazılmaz. Ürünler, doğrudan bildirilen kayıtları alır.
 

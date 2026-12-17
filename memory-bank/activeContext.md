@@ -1,4 +1,4 @@
-# Güncel devir • 17 Aralık 2026
+# Güncel devir • 18 Aralık 2026
 
 ## Hedef ve iş durumu
 
@@ -31,6 +31,13 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 
 - 17 Aralık 2026 15.24 UTC’de kullanıcı onaylı geçici Cloudflare cron kaydı [canlı yedek çalışmasını](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50087925259) başlattı. 15.19 çağrısı gözlenmedi. SGB artımlı taramada 212 kayıt döndürdü. 164 yeni gösterge eklendi, silme ve geçersiz kayıt yok. [Yayın](https://github.com/goktugorgn/ThreatFeed-Hub/commit/36fa4601a7b3bafb293029fccb47b8e3fc49eb74) kimliği `6f7e94322de44629bdea9c5bb89aaf4c`, toplam 511.622. Sekiz ürün dahil 86 dosyada SHA-256, satır ve boyut doğrulandı. Dağıtım sürerken önceki panel görüldü. Tamamlanınca Pages ve RAW kimlikleri, manifest özetleri ve sayaçlar eşleşti. README bot commit’i `9840346`. Geçici kural kaldırıldı. Tek kalıcı Worker kuralı `30 * * * *`. GitHub kuralı `0 * * * *`.
 - İlk başarılı çağrıda genel API üzerinden durum okunamadı. Worker güncellik için önce RAW, ardından genel API kullanacak şekilde dağıtıldı. Sekiz Worker testi geçti. GitHub’ın kendi zamanlayıcısında henüz başarılı çalışma kanıtı yok. Sonraki kontrolde [saatlik akışı](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/hourly.yml) ve [yedek çağrıları](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml) ayrı incele.
+
+## 18 Aralık • Liste gezgini ve Lite Feed
+
+- İlk aşama yerel testlerle tamamlandı. Kullanıcı ardından ana dala gönderim ve canlı doğrulama istedi. [README Dashboard](../README.md#dashboard) altındaki bağlantılar yeni gezginin genel, kategori, cihaz seti ve Lite sekmelerini açar. Kartlar boyut, kayıt, kaynak, değişim zamanı, parça bilgisi ve SHA-256 sunar. Aynı türün tüm parçaları birlikte kopyalanabilir.
+- K20 uyarınca sekiz ürünün desteklediği alan adı ve IPv4 türlerine 90, 180 ve 365 günlük [Lite profilleri](../docs/vendors.md#lite-feed) eklendi. Saat dilimi olmayan tarihler UTC varsayılır. Sonuçlar fiziksel cihazlarda veya canlı verilerle denenmedi. Lite kapsamı ve parça sayısı zamanla değişir.
+- Yerel Python 3.14 ile 120 test geçti, kapsam %96. Sekiz Worker testi ve Chrome sentetik masaüstü ve mobil denemeleri geçti. 100.000 kayıtlık sentetik tam tarama 4,50 saniye, 101.000 kayıtla artımlı tarama 4,19 saniye sürdü. Canlı çalışma süresi ve depolama ihtiyacı ölçülmedi.
+- README sayaçları korunarak beş otomatik güncelleme yerelle birleştirildi. Başarılı yayında aynı commit üzerinden manifest boyutlarını ve parça sayılarını karşılaştır. Pages üzerinde README bağlantılarını ve Lite abonelik adreslerini doğrula.
 
 ## İlk kontroller
 
