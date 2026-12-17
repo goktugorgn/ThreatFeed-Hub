@@ -1,5 +1,10 @@
 # İlerleme, kanıtlar ve açık işler
 
+## 18 Aralık 2026 itibarıyla
+
+- [Saatlik GitHub çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50149900932) ve [Cloudflare yedek çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50173554227) için senkronizasyon, paket, dağıtım ve README işleri geçti. Zamanlama gecikmeleri izlenmeli.
+- [İlk Lite yayını](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50178345755) sekiz üründe 33 set üretti. [Kapsam açıklamalarıyla sonraki yayın](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50180362935) sırasında dört görünüm ve üç TSİ aralığı canlıda kontrol edildi. 34 Lite dosyasının Pages ve RAW kopyaları aynı manifestle eşleşti. Önceki yayınların sayıları aşağıda tarihsel kanıt olarak tutulur.
+
 ## Tamamlanan uygulama
 
 | Kapsam | Gözlenen sonuç ve kanıt |
@@ -82,7 +87,7 @@ Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzer
 
 | Öncelik | İş ve kabul ölçütü |
 | --- | --- |
-| 1 | İlk zamanlanmış çalışmayı izle. İlk canlı artımlı deneme elle tetiklendi. Kaynak imleci yalnızca başarıda ilerlemeli. Silme olmayan artımlı taramada önceki kayıtların kaybolmadığını, aynı SHA üzerindeki dosya ve manifest uyumunu denetle. |
+| 1 | Sonraki otomatik çalışmada GitHub ve Cloudflare tetiklemelerini ayır. Aynı dönemde gereksiz ikinci yayın olup olmadığını kontrol et. Kaynak imleci yalnızca başarıda ilerlemeli. Silme olmayan artımlı taramada önceki kayıtların kaybolmadığını, aynı SHA üzerindeki dosya ve manifest uyumunu denetle. |
 | 2 | Günlük tam uzlaştırmayı ve beklenmeyen hacim hata akışını izle. Değişen veri miktarını anlamadan hacim onayı verme. Saatlik görevin gecikmesini gerçek başarısızlıktan ayır. |
 | 3 | Yetkili test ortamında SFOS 22.0 için URL satırını, Pi-hole düz metin alımını, kapasiteyi ve yenilemeyi ölç. Belgelenmemiş uyumluluk etiketini ancak kanıtla değiştir. |
 | 4 | Docker bulunan ortamda imajı derle. Sağlık kontrolü, UID 10001, kalıcı birim ve SIGTERM davranışını kontrol et. Windows yerel kullanımını ayrıca doğrula. |

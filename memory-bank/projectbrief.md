@@ -5,7 +5,7 @@ ThreatFeed Hub, SGB zararlı bağlantı API’sini ve yerel TXT kaynaklarını g
 ## Başarı ölçütleri
 
 - Tüm sayfalar ve kaynak kimlikleri doğrulanır. Hatalı tam tarama, başarılı imleci ve yayımlanan dosyaları değiştiremez.
-- Aynı veri aynı liste özetini üretir. Başka bir kaynakta kalan gösterge korunur. Özel izinler bütün engelleme kurallarından önce uygulanır.
+- Aynı veri, politika ve zaman aralığı aynı liste özetini üretir. Lite döneminden çıkan kayıtlar yeni veri gelmese bile listeyi değiştirebilir. Başka bir kaynakta kalan gösterge korunur. Özel izinler bütün engelleme kurallarından önce uygulanır.
 - Zararlı URL yolundan tüm alan adını engelleyen bir kural kendiliğinden türetilmez. Kaynakta olmayan protokol, güven veya zaman bilgisi uydurulmaz.
 - Ürün sınırına sığmayan liste belirli bir sırayla parçalanır. Sessiz kesme yapılmaz. Ürün biçimi doğrulanmış olsa da donanım testinin ayrı olduğu belirtilir.
 - Durum ve envanter başarılı yayınla birlikte kalıcı hale gelir. Eski yayın yeni bir commit ile geri alınabilir. Özel raporlar yayımlanmaz.

@@ -13,6 +13,12 @@
 | Panel | [web](../src/threatfeed/web) | HTML, CSS, JavaScript. Yalnızca genel metadata. Ortak yayın kimliği kontrolü. Dış kaynak, anahtar ve tıklanabilir IOC yok |
 | İşletim | [worker.py](../src/threatfeed/worker.py), [notifications.py](../src/threatfeed/notifications.py) | İsteğe bağlı Docker zamanlayıcısı ve genel HTTPS webhook. Bildirim hatası geçerli yayını etkilemez |
 
+## Lite üretimi
+
+[Ürün seçimi](../src/threatfeed/exporters/vendor.py) izin kurallarından geçen kayıtlarda SGB’nin `date` alanından gelen `published_at` değerini kullanır. Geçici SQLite tablosunda UTC karşılığı saklanır. Saat dilimi yoksa UTC varsayılır. Tarihsiz ve gelecekteki kayıtlar Lite kapsamına girmez. Dönemin iki sınırı dahildir. Artımlı tarama da mevcut envanteri yeniden süzer. Kalıcı JSONL şeması değişmedi.
+
+[Panel](../src/threatfeed/web/app.js) süreyi yayın başlangıcından çıkarır ve iki sınırı İstanbul saatinde gösterir. Dosyaları ürün, profil, kategori ve tür bazında gruplar. Filtreleme ve sayfalama set bütünlüğünü korur.
+
 ## Durum ve tutarlılık
 
 - İşlem başlangıcı UTC imleçtir. `date_filter` açıkken taramanın bütün sayfalarında aynı `date_lte` kullanılır. Artımlı taramada ek olarak örtüşmeli `date_gte` kullanılır. İstekler 1, yanıtlar 0 tabanlıdır. İlk sayfanın tekrar okunması, adet ve ID kontrolleri kaldırılmamalı.

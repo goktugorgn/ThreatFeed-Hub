@@ -2,6 +2,10 @@
 
 Kaynak depo [goktugorgn/ThreatFeed-Hub](https://github.com/goktugorgn/ThreatFeed-Hub). Kod dalı `main`, üretilen veri dalı `feeds`. Ayarlar [config/settings.toml](../config/settings.toml) içinde. Gerçek çalışma için sırların sohbetten taşınması gerekmez. SGB anahtar istemez. GitHub Actions kendi geçici tokenını kullanır.
 
+## Yayını doğrulama
+
+`main` üzerinde uygulama güncellenince Pages içeriği bir sonraki başarılı liste yayınıyla yenilenir. Yalnızca Pages paketini yeniden dağıtmak mevcut `feeds` dalındaki paneli kullanır. [Saatlik akış](../.github/workflows/hourly.yml) ve [yedek zamanlayıcı](../ops/cloudflare-scheduler/worker.mjs) ortak yayın akışına bağlanır. Tarayıcıda eski görünüm kalırsa önbelleği atlayarak yenile ve yayın kimliğini karşılaştır.
+
 ## Yeni bir makinede
 
 ```bash
