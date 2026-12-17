@@ -32,3 +32,7 @@ Artımlı tarama, önceki başarılı işlem imlecinden örtüşme süresini ç�
 ## Haklar
 
 [Resmî yasal uyarılar](https://siberguvenlik.gov.tr/yasal-uyarilar) yeniden dağıtım ve değişiklik için yazılı izin ve kaynak atfı koşulları içerir. Bu kurulumda izin proje sahibinin beyanına dayanır. İzin belgesi ve kapsamı bağımsız doğrulanmadı. Kaynak atfı `metadata/status.json` ile panelde yer alır. İzin metnini veya özel yazışmaları depoya eklemeyin. Başka bir kullanıcının aynı haklara sahip olduğu varsayılamaz.
+
+## Hassas URL parametreleri
+
+Sorguda veya bağlantının parça bölümünde dolu bir parametrenin adı sadeleştirildikten sonra `token`, `apikey`, `password`, `passwd` veya `secret` ile bitiyorsa URL bütünüyle elenir. Yeni girdide geçersiz sayılır. Eski envanter tekrar işlenirken bu kayıtlar taşınmaz. Parametreyi çıkarıp daha geniş bir adres engellenmez. Bu sezgisel kural bazı zararlı URL’lerin listeden çıkmasına yol açabilir ve tüm gizli değerleri tanıyamaz.

@@ -105,3 +105,18 @@ def test_worker_stops(cfg, api):
         worker.main()
         event.return_value.wait.assert_called_once_with(3600)
     assert (Path(cfg.output) / "current/metadata/status.json").is_file()
+
+
+@pytest.mark.parametrize("exit_code", [0, 1, 2])
+def test_publication_requires_clean_scan(monkeypatch, tmp_path, exit_code):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    with patch("subprocess.run") as call:
+        call.return_value.returncode = exit_code
+        if exit_code:
+            with pytest.raises(Failure, match="gizli bilgi"):
+                publish.scan_candidate(tmp_path)
+        else:
+            publish.scan_candidate(tmp_path)
+        assert call.call_args.args[0][-1] == str(tmp_path)
+        assert "--redact" in call.call_args.args[0]
+        assert call.call_args.kwargs["capture_output"]

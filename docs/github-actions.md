@@ -43,3 +43,9 @@ GitHub geçici bir Ubuntu makinesi başlatır. `GITHUB_TOKEN` checkout adımınd
 ## 5. Geri alma
 
 Zamanlamayı geçici durdurun. `feeds` geçmişinden son sağlam commit'in 40 haneli SHA'sını alın. Yayın iş akışında `rollback` alanına girip denemeyi kapatın. Hedefin mevcut dalın atası olması, kaynakların onaylı ve içeriğin doğrulanabilir olması gerekir. Aynı dosya ağacı yeni commit olarak eklenir. Önceki tarih ve yayın kimliği korunur. Panel eski veriyi güncel saymayabilir. Gerekiyorsa Pages'i tekrar dağıtın. Kök nedeni giderdikten sonra tam tarama ve doğrulama yapın.
+
+## Yayın öncesi gizli bilgi kontrolü
+
+GitHub Actions, SHA-256 özeti sabitlenmiş Gitleaks aracını kurar. Senkronizasyonda gönderilecek dizinin tamamı, geri almada hedef sürüm, Pages işleminde kaynak sürüm taranır. Tarayıcı kurulamazsa veya aday kontrolden geçemezse yayın durur. Ham eşleşmeleri Actions günlüklerine yazmayın. Yerel incelemede içerikleri göstermeden `gitleaks dir --redact --ignore-gitleaks-allow <yayın-dizini>` kullanın.
+
+İlk yayında tek bir SGB URL’si altı dosyada aynı uyarıyı üretti. Geçmişi değiştirmeden [yalnızca ilgili altı konumu](../.gitleaksignore) kaydettik. İstisnalar dosya geneline veya yeni sürümlere uygulanmaz. Yeni bir bulguda kaynağı ve etkilenen çıktıları inceleyin. Olası erişim değerlerini kullanmayın. Gerekli müdahale tamamlanmadan istisna eklemeyin.

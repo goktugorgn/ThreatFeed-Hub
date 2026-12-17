@@ -9,7 +9,7 @@ from typing import Any
 
 from .config import Settings
 from .models import IOC, Failure, category, require
-from .normalization import Rules, entries, normalize
+from .normalization import Rules, SensitiveURL, entries, normalize
 
 COLUMNS = [f.name for f in fields(IOC)]
 
@@ -113,7 +113,11 @@ class Inventory:
                 "SELECT body FROM old WHERE source=? AND NOT EXISTS(SELECT 1 FROM seen WHERE seen.source=old.source AND seen.id=old.id)",
                 (name,),
             ):
-                self.insert(IOC(*json.loads(body)), body)
+                try:
+                    self.insert(IOC(*json.loads(body)), body)
+                except SensitiveURL:
+                    # Purge legacy rows from the next inventory as well as all derived lists.
+                    continue
         total = self.db.execute("SELECT count(*) FROM records WHERE source=?", (name,)).fetchone()[
             0
         ]

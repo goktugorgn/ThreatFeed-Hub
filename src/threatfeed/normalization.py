@@ -2,7 +2,7 @@ import ipaddress as ip
 import re
 from collections.abc import Iterator
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlsplit
 
 import idna
 
@@ -98,6 +98,17 @@ BLOCKS = tuple(
 )
 
 
+class SensitiveURL(ValueError):
+    """Reject the whole IOC. Removing parameters could broaden the block."""
+
+
+def check_parameters(query: str) -> None:
+    for key, value in parse_qsl(query.replace(";", "&")):
+        compact = re.sub(r"[^a-z0-9]", "", key.lower())
+        if value and compact.endswith(("token", "apikey", "password", "passwd", "secret")):
+            raise SensitiveURL("Hassas parametre içeren URL yayımlanamaz")
+
+
 def normalize(text: str, hint: str = "", special: bool = False) -> tuple[str, str, str]:
     raw = text.strip()
     if not raw or len(raw) > 4096 or not raw.isprintable() or re.search(r"\s|[\\<>\"]", raw):
@@ -115,6 +126,8 @@ def normalize(text: str, hint: str = "", special: bool = False) -> tuple[str, st
                 raise ValueError("Malformed URL") from None
             explicit = bool(re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", raw))
             parts = urlsplit(raw if explicit else "//" + raw)
+            check_parameters(parts.query)
+            check_parameters(parts.fragment.split("?", 1)[-1])
             if (
                 parts.scheme not in ("", "http", "https")
                 or not parts.hostname

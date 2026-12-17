@@ -119,6 +119,21 @@ def summary(report: dict[str, Any], outcome: str) -> None:
         f.write("\n".join(lines) + "\n")
 
 
+def scan_candidate(root: Path) -> None:
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    result = subprocess.run(
+        ["gitleaks", "dir", "--redact", "--ignore-gitleaks-allow", str(root)],
+        capture_output=True,
+        timeout=300,
+    )
+    require(
+        result.returncode == 0,
+        "Yayın adayı gizli bilgi taramasından geçmedi",
+        "validation",
+    )
+
+
 def run(cfg: Settings, base: Path) -> None:
     require(os.getenv("GITHUB_REF_TYPE", "branch") == "branch", "Etiketlerden yayın yapılamaz")
     cfg.output = str(base)
@@ -137,6 +152,7 @@ def run(cfg: Settings, base: Path) -> None:
     if "PAGES_DIR" in os.environ or target:
         require(parent, "Geçerli bir yayın yok")
         state = validate(root, cfg)
+        scan_candidate(root)
         require(
             all(
                 k in cfg.sources and cfg.sources[k].enabled and cfg.sources[k].redistribution
@@ -179,6 +195,7 @@ def run(cfg: Settings, base: Path) -> None:
         return
     release = current(base)
     require(release, "Yayın adayı bulunamadı")
+    scan_candidate(release)
     stats = report["statistics"]
     title = f"feeds: sync completed | mode={report['mode']} | added={stats['added']} | removed={stats['removed']}"
     sha = commit(release, index, parent, title)
@@ -200,7 +217,7 @@ def main() -> int:
     try:
         with tempfile.TemporaryDirectory() as folder:
             run(cfg, Path(folder))
-    except (Failure, subprocess.CalledProcessError, OSError, ValueError, KeyError) as exc:
+    except (Failure, subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
         kind = exc.kind if isinstance(exc, Failure) else "publishing"
         print(
             f"::error::{kind} failure", str(exc) if isinstance(exc, Failure) else type(exc).__name__

@@ -109,3 +109,22 @@ def test_auto(cfg):
     assert choose("auto", cfg, "sgb", last, now + timedelta(days=1)) == "full"
     cfg.sources["sgb"].date_filter = False
     assert choose("delta", cfg, "sgb", last, now) == "full"
+
+
+@pytest.mark.parametrize(
+    "query",
+    [
+        "?access_token=sample",
+        "?a=1&T%4Fken=sample",
+        "#/view?API-Key=sample",
+        "#client_secret=sample",
+        "?a=1;password=sample",
+    ],
+)
+def test_sensitive_url_is_rejected_without_echoing_value(query):
+    from threatfeed.normalization import SensitiveURL
+
+    with pytest.raises(SensitiveURL) as caught:
+        normalize("example.org/path" + query)
+    assert "sample" not in str(caught.value)
+    assert normalize("example.org/path?token_type=public")[0].endswith("token_type=public")

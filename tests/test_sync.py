@@ -217,3 +217,24 @@ def test_fixed_snapshot_time(cfg, api, monkeypatch):
     assert len(list(adapter.fetch(None))) == len(api)
     assert [q["page"][0] for q in requests] == ["1", "2", "1"]
     assert all(q["date_lte"] == ["2026-12-17 08:16:30"] for q in requests)
+
+
+@pytest.mark.parametrize("mode", ["auto", "delta", "full"])
+def test_remove_legacy_sensitive_url(cfg, api, mode, monkeypatch):
+    api.extend(row(i, "url", f"example.org/{i}") for i in range(5, 10))
+    value = "example.org/private?access_token=sample"
+    api.append(row(10, "url", value))
+    cfg.sources["sgb"].interval_minutes = 55
+    cfg.max_invalid = 0.15
+    with monkeypatch.context() as old:
+        old.setattr("threatfeed.normalization.check_parameters", lambda query: None)
+        sync(cfg, "full")
+    assert value in (root(cfg) / "feeds/urls.txt").read_text()
+    if mode == "delta":
+        api.clear()
+    status = sync(cfg, mode)
+    assert status["mode"] == ("cached" if mode == "auto" else mode)
+    assert status["statistics"]["removed"] == 1
+    assert status["statistics"]["inventory"] == 9
+    for path in [*root(cfg).rglob("*.txt"), *root(cfg).rglob("*.jsonl")]:
+        assert "example.org/private" not in path.read_text()
