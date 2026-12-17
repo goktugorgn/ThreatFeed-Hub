@@ -101,9 +101,16 @@ def validate(root: Path, cfg: Settings, deep: bool = True) -> dict[str, Any]:
                 items[f"feeds/categories/{cat}/all.txt"]["count"] == n, "Kategori sayısı tutarsız"
             )
     inventory = 0
+    sgb_urls: set[str] = set()
+    sgb_sources = {key for key, src in cfg.sources.items() if src.adapter == "sgb"}
     for part in (root / cfg.state).glob("part-*.jsonl"):
         with part.open("rb") as f:
-            inventory += sum(1 for line in f)
+            for line in f:
+                inventory += 1
+                if deep and b'","url","' in line:
+                    row = json.loads(line)
+                    if row[1] == "url" and row[2] in sgb_sources:
+                        sgb_urls.add(row[0])
     require(inventory == stats["inventory"], "Envanter sayısı tutarsız", "state")
     for name, info in items.items():
         path = root / name
@@ -134,7 +141,10 @@ def validate(root: Path, cfg: Settings, deep: bool = True) -> dict[str, Any]:
                 if name == f"feeds/{NAMES.get(kind, kind)}.txt" and kind != "all":
                     hint = "domain" if kind == "url-hosts" else kind
                     require(
-                        normalize(value, hint, cfg.special_ips)[0] == value,
+                        normalize(
+                            value, hint, cfg.special_ips, sgb=hint == "url" and value in sgb_urls
+                        )[0]
+                        == value,
                         "Geçersiz normalleştirilmiş değer",
                     )
                 if info["vendor"]:

@@ -16,6 +16,7 @@ from threatfeed.config import Settings, load
 from threatfeed.models import Failure, require
 from threatfeed.notifications import notify
 from threatfeed.publishing import PANEL_ASSETS, current, validate
+from threatfeed.scanning import scan
 from threatfeed.sync import sync
 
 
@@ -119,19 +120,9 @@ def summary(report: dict[str, Any], outcome: str) -> None:
         f.write("\n".join(lines) + "\n")
 
 
-def scan_candidate(root: Path) -> None:
-    if os.environ.get("GITHUB_ACTIONS") != "true":
-        return
-    result = subprocess.run(
-        ["gitleaks", "dir", "--redact", "--ignore-gitleaks-allow", str(root)],
-        capture_output=True,
-        timeout=300,
-    )
-    require(
-        result.returncode == 0,
-        "Yayın adayı gizli bilgi taramasından geçmedi",
-        "validation",
-    )
+def scan_candidate(root: Path, cfg: Settings) -> None:
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        scan(cfg, root)
 
 
 def run(cfg: Settings, base: Path) -> None:
@@ -152,7 +143,7 @@ def run(cfg: Settings, base: Path) -> None:
     if "PAGES_DIR" in os.environ or target:
         require(parent, "Geçerli bir yayın yok")
         state = validate(root, cfg)
-        scan_candidate(root)
+        scan_candidate(root, cfg)
         require(
             all(
                 k in cfg.sources and cfg.sources[k].enabled and cfg.sources[k].redistribution
@@ -195,7 +186,7 @@ def run(cfg: Settings, base: Path) -> None:
         return
     release = current(base)
     require(release, "Yayın adayı bulunamadı")
-    scan_candidate(release)
+    scan_candidate(release, cfg)
     stats = report["statistics"]
     title = f"feeds: sync completed | mode={report['mode']} | added={stats['added']} | removed={stats['removed']}"
     sha = commit(release, index, parent, title)

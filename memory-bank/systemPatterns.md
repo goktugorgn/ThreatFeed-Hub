@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Komut satırı ve ayarlar | [cli.py](../src/threatfeed/cli.py), [config.py](../src/threatfeed/config.py) | TOML ve kaynak hedefleri doğrulanır. CLI kodları 0 başarı, 1 işlem hatası, 2 kullanım veya yapılandırma hatası |
 | SGB ve yerel TXT | [sources](../src/threatfeed/sources), [network.py](../src/threatfeed/network.py) | TLS ve genel IP kontrolü, tek hedef, sıralı istek, sıkıştırma limiti, sabit tarih aralığı |
-| Model ve politika | [models.py](../src/threatfeed/models.py), [normalization.py](../src/threatfeed/normalization.py) | IDNA, ipaddress, yolu koruyan URL, hassas parametreleri olan URL’lerin envanterden elenmesi, özel ağ filtresi, izin önceliği, bilinmeyen kategoride güvenli dosya adı |
+| Model ve politika | [models.py](../src/threatfeed/models.py), [normalization.py](../src/threatfeed/normalization.py) | IDNA, ipaddress, yolu koruyan URL, SGB token alanlarının korunması ve diğer kaynaklarda hassas parametre filtresi, özel ağ filtresi, izin önceliği, bilinmeyen kategoride güvenli dosya adı |
 | Uzlaştırma | [sync.py](../src/threatfeed/sync.py), [storage.py](../src/threatfeed/storage.py) | Geçici SQLite, kaynak ve ID anahtarı, kalıcı sıralı JSONL, politika sonrası benzersiz liste |
 | Çıktı | [exporters](../src/threatfeed/exporters), [publishing.py](../src/threatfeed/publishing.py) | Genel listeler ve ürün parçaları, değişmeyen içerikte sabit bağlantı, doğrulama sonrası tek işaretçi değişimi |
 | GitHub | [publish.py](../scripts/publish.py), [iş akışları](../.github/workflows) | Özel Git indeksi, güvenli dosya ağacı, hedef dalın ucunu kontrol etme, Actions üzerinde gönderim öncesi Gitleaks taraması, zorlamasız gönderim ve geri alma |

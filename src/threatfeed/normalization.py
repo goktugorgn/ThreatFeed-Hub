@@ -102,14 +102,19 @@ class SensitiveURL(ValueError):
     """Reject the whole IOC. Removing parameters could broaden the block."""
 
 
-def check_parameters(query: str) -> None:
+def check_parameters(query: str, *, sgb: bool = False) -> None:
     for key, value in parse_qsl(query.replace(";", "&")):
         compact = re.sub(r"[^a-z0-9]", "", key.lower())
-        if value and compact.endswith(("token", "apikey", "password", "passwd", "secret")):
+        if value and (
+            compact.endswith(("apikey", "password", "passwd", "secret"))
+            or (not sgb and compact.endswith("token"))
+        ):
             raise SensitiveURL("Hassas parametre içeren URL yayımlanamaz")
 
 
-def normalize(text: str, hint: str = "", special: bool = False) -> tuple[str, str, str]:
+def normalize(
+    text: str, hint: str = "", special: bool = False, *, sgb: bool = False
+) -> tuple[str, str, str]:
     raw = text.strip()
     if not raw or len(raw) > 4096 or not raw.isprintable() or re.search(r"\s|[\\<>\"]", raw):
         raise ValueError("Malformed indicator")
@@ -126,8 +131,8 @@ def normalize(text: str, hint: str = "", special: bool = False) -> tuple[str, st
                 raise ValueError("Malformed URL") from None
             explicit = bool(re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", raw))
             parts = urlsplit(raw if explicit else "//" + raw)
-            check_parameters(parts.query)
-            check_parameters(parts.fragment.split("?", 1)[-1])
+            check_parameters(parts.query, sgb=sgb)
+            check_parameters(parts.fragment.split("?", 1)[-1], sgb=sgb)
             if (
                 parts.scheme not in ("", "http", "https")
                 or not parts.hostname

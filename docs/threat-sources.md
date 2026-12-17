@@ -33,6 +33,8 @@ Artımlı tarama, önceki başarılı işlem imlecinden örtüşme süresini ç�
 
 [Resmî yasal uyarılar](https://siberguvenlik.gov.tr/yasal-uyarilar) yeniden dağıtım ve değişiklik için yazılı izin ve kaynak atfı koşulları içerir. Bu kurulumda izin proje sahibinin beyanına dayanır. İzin belgesi ve kapsamı bağımsız doğrulanmadı. Kaynak atfı `metadata/status.json` ile panelde yer alır. İzin metnini veya özel yazışmaları depoya eklemeyin. Başka bir kullanıcının aynı haklara sahip olduğu varsayılamaz.
 
-## Hassas URL parametreleri
+## URL parametreleri
 
-Sorguda veya bağlantının parça bölümünde dolu bir parametrenin adı sadeleştirildikten sonra `token`, `apikey`, `password`, `passwd` veya `secret` ile bitiyorsa URL bütünüyle elenir. Yeni girdide geçersiz sayılır. Eski envanter tekrar işlenirken bu kayıtlar taşınmaz. Parametreyi çıkarıp daha geniş bir adres engellenmez. Bu sezgisel kural bazı zararlı URL’lerin listeden çıkmasına yol açabilir ve tüm gizli değerleri tanıyamaz.
+SGB’den alınan URL’lerde `token` veya adı bu sözcükle biten parametreler, değerleri ve tekrarlarıyla birlikte korunur. Yolu kısaltmak veya parametreyi silmek engelleme kapsamını değiştirebilir. Bu adresler pasif göstergelerdir. Değerlerin geçerliliği sınanmaz.
+
+Yerel kaynaklar, izin ve engel dosyalarındaki token filtresi sürer. Bütün kaynaklarda dolu `apikey`, `password`, `passwd`, `secret` son ekli parametreler ile URL içinde kullanıcı bilgisi reddedilir. [Gitleaks kaynak denetimi](github-actions.md#yayın-öncesi-gizli-bilgi-kontrolü) yayın öncesinde ayrıca uygulanır.

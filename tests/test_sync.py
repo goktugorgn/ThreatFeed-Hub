@@ -222,12 +222,12 @@ def test_fixed_snapshot_time(cfg, api, monkeypatch):
 @pytest.mark.parametrize("mode", ["auto", "delta", "full"])
 def test_remove_legacy_sensitive_url(cfg, api, mode, monkeypatch):
     api.extend(row(i, "url", f"example.org/{i}") for i in range(5, 10))
-    value = "example.org/private?access_token=sample"
+    value = "example.org/private?client_secret=sample"
     api.append(row(10, "url", value))
     cfg.sources["sgb"].interval_minutes = 55
     cfg.max_invalid = 0.15
     with monkeypatch.context() as old:
-        old.setattr("threatfeed.normalization.check_parameters", lambda query: None)
+        old.setattr("threatfeed.normalization.check_parameters", lambda query, **kwargs: None)
         sync(cfg, "full")
     assert value in (root(cfg) / "feeds/urls.txt").read_text()
     if mode == "delta":
@@ -238,3 +238,29 @@ def test_remove_legacy_sensitive_url(cfg, api, mode, monkeypatch):
     assert status["statistics"]["inventory"] == 9
     for path in [*root(cfg).rglob("*.txt"), *root(cfg).rglob("*.jsonl")]:
         assert "example.org/private" not in path.read_text()
+
+
+@pytest.mark.parametrize("mode", ["auto", "delta", "full"])
+def test_sgb_token_urls_preserved(cfg, api, mode):
+    urls = {"example.org/path?token=sample", "example.org/Other?xToken=value&xToken=sample"}
+    api.extend(row(i, "url", v) for i, v in enumerate(sorted(urls), 5))
+    cfg.sources["sgb"].interval_minutes = 55
+    sync(cfg, "full")
+    if mode == "delta":
+        api.clear()
+    sync(cfg, mode)
+    validate(root(cfg).resolve(), cfg)
+    for name in ("urls.txt", "categories/phishing/urls.txt", "vendors/sophos/full/urls-001.txt"):
+        assert set((root(cfg) / "feeds" / name).read_text().splitlines()) == urls
+
+
+def test_token_policy_stays_source_specific(cfg, api):
+    from threatfeed.normalization import SensitiveURL, normalize
+    from threatfeed.sources import FileSource
+
+    value = "example.org/path?token=sample"
+    src = Source("file", "custom.txt", "local", enabled=True)
+    (cfg.folder / src.endpoint).write_text(value)
+    assert list(FileSource("sgb", src, cfg.folder, "now", True).fetch(None)) == [None]
+    with pytest.raises(SensitiveURL):
+        normalize(value + "&password=sample", "url", sgb=True)

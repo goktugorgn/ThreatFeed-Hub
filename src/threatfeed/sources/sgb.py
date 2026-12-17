@@ -67,7 +67,7 @@ class SGBSource:
         except ValueError as exc:
             raise Failure("schema", "Geçersiz yayın tarihi") from exc
         try:
-            value, kind, _ = normalize(r["url"], KINDS[r["type"]], self.special)
+            value, kind, _ = normalize(r["url"], KINDS[r["type"]], self.special, sgb=True)
         except ValueError:
             return None
         return IOC(

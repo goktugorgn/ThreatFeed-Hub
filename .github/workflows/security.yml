@@ -30,7 +30,7 @@ jobs:
             python scripts/memory.py check
           fi
       - run: bash scripts/install-gitleaks.sh
-      - run: gitleaks git --redact --ignore-gitleaks-allow .
       - run: python -m pip install -r requirements-dev.txt
+      - run: PYTHONPATH=src python -m threatfeed.scanning
       - run: pip-audit -r requirements-dev.txt
       - run: bandit -r src scripts -ll

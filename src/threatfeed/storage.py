@@ -50,7 +50,17 @@ class Inventory:
 
     def insert(self, row: IOC, existing: str | None = None) -> None:
         value, kind = row.indicator, row.indicator_type
-        host = normalize(value, kind, self.cfg.special_ips)[2] if kind == "url" else ""
+        source = self.cfg.sources.get(row.source)
+        host = (
+            normalize(
+                value,
+                kind,
+                self.cfg.special_ips,
+                sgb=source is not None and source.adapter == "sgb",
+            )[2]
+            if kind == "url"
+            else ""
+        )
         match = self.rules.match(value, kind, host)
         if match:
             self.db.execute("INSERT OR IGNORE INTO filtered VALUES(?,?)", (value, match))
