@@ -15,6 +15,7 @@ bandit -r src scripts -ll
 pip-audit -r requirements-dev.txt
 actionlint .github/workflows/*.yml
 gitleaks dir --redact src
+PYTHONPATH=src python -m threatfeed.scanning
 ```
 
 Normal pytest çalışması DNS çözümlemesini engeller. Git entegrasyon testi geçici yerel bir depoya gönderim yapar. Ağ testi isteğe bağlıdır. `threatfeed check-api` tek bir küçük sayfa ister. Tam ölçekli deneme çalışmasını tekrarlı bağlantı testi olarak kullanmayın.

@@ -14,13 +14,19 @@ Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam v
 
 [Proje hafızası](../memory-bank/README.md) eklendikten sonra 88 yerel test geçti. İlk yayında tek bir dış URL altı konumda gizli bilgi uyarısı üretti. Değerlerin geçerliliği denenmedi. [Düzeltme sonrasında](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535684) mevcut envanter yeniden işlendi. Hassas parametre içeren iki URL çıkarıldı. 511.431 gösterge ve 60 dosya doğrulandı. Yeni yayın dizininde bağımsız Gitleaks kontrolü geçti. İlk commit hâlâ geçmişte yer alır. [Güvenlik kontrolü](github-actions.md#yayın-öncesi-gizli-bilgi-kontrolü) bu kayıt için uygulanan sınırlamayı açıklar.
 
-[Son CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535771) Python 3.12 ve 3.14 üzerinde 99’ar testi %96 satır kapsamıyla tamamladı. GitHub Actions test rozeti `main` gönderimlerini izler. [Geliştirme rehberi](development.md) ve [yayın rehberi](github-actions.md) çalıştırma adımlarını içerir.
+[İlk filtre değişikliğinin CI çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535771) Python 3.12 ve 3.14 üzerinde 99’ar testi %96 satır kapsamıyla tamamladı. GitHub Actions test rozeti `main` gönderimlerini izler. [Geliştirme rehberi](development.md) ve [yayın rehberi](github-actions.md) çalıştırma adımlarını içerir.
 
 ## İlk artımlı yayın ve GitHub Pages
 
 [İlk canlı artımlı çalışma](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50013739753) 17 Aralık 2026’da elle başlatıldı. 26 geçerli kayıttan üç yeni alan adı eklendi. Silinen veya değişen gösterge olmadı. Toplam 511.434 gösterge, 60 liste ve ilerleyen kaynak imleci önceki sürümle karşılaştırıldı. [Ayrıntılar](../memory-bank/progress.md)
 
 Aynı çalışmada [Türkçe panel](https://goktugorgn.github.io/ThreatFeed-Hub/) otomatik yayımlandı. Chrome’da HTTPS yanıtı, yayın kimliği, manifest, mobil görünüm ve Sophos IPv4 dosyası doğrulandı. Envanter ve bütünlük dosyası Pages üzerinden erişilemedi. Açık sekmenin otomatik yenilenmesi ve geçici bağlantı hatasından dönüşü yerel verilerle sınandı.
+
+## SGB URL politikası
+
+Kullanıcı talebiyle SGB kayıtlarındaki token parametrelerini koruyan kaynak kontrolü eklendi. İki eski URL güncel SGB kaynağında özgün değerleriyle eşleşti. Değerler kimlik doğrulamada kullanılmadı. [CI çalışmasında](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50015713007) Python 3.12 ve 3.14 üzerinde 107’şer test geçti, kaynak kapsamı %96 oldu. Geçmişteki altı genel uyarı için dosya, envanter, kural ve konum kontrolleri geçti. Eski sabit satır istisnaları kaldırıldı. [Denetim ayrıntıları](github-actions.md#yayın-öncesi-gizli-bilgi-kontrolü)
+
+[Yeni tam taramada](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50015760215) iki URL geri geldi. Eksilen veya değişen başka gösterge olmadı. 511.436 gösterge ve 60 liste doğrulandı. Hem RAW hem de Pages URL dosyasında özgün iki kayıt ve dosya özeti doğrulandı.
 
 ## İlk yerel sürümün ölçümleri
 

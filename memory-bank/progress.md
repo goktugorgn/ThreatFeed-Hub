@@ -57,6 +57,19 @@ Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzer
 
 [Panel](../README.md#türkçe-panel) GitHub Pages üzerinde etkin. Yukarıdaki taramada hem paket hazırlama hem de dağıtım adımı başarılı oldu. HTTPS yanıtı 200, panel durumu sağlıklı ve yayın kimliği aynıydı. Chrome’da 390 piksel görünüm, manifest özeti ve Sophos IPv4 indirmesi doğrulandı. Envanter durumu ve bütünlük dosyası Pages üzerinden 404 döndürdü. Yerel tarayıcı testi otomatik güncellemeyi, filtrelerin korunmasını ve hata sonrası toparlanmayı kapsıyor.
 
+## SGB URL’lerinin geri alınması
+
+[17 Aralık 2026 09:13 UTC tam taraması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50015760215) ve otomatik Pages dağıtımı başarılı oldu. Geri gelen iki adres, ilk yayın ile filtreli sürüm arasındaki farkla birebir eşleşti. İkisi de envanterde, birleşik listede, URL listesinde ve Sophos URL parçasında bulundu. RAW ve Pages URL dosyalarının özetleri manifestle eşleşti. Altı genel Gitleaks uyarısının tamamını kaynak ve parametre konumuyla doğruladık. İlke [K13](decisions.md) ile kayıtlıdır.
+
+| Ölçüm | Değer |
+| --- | --- |
+| `feeds` commit | `43f01e245000e9672fad562ceae39cec3fa8d8d5` |
+| Yayın kimliği | `c870f67ce06c438bb6427f22020f0ec9` |
+| Manifest SHA-256 | `805dd575fa24f55326f3dfc96f19671b2ece2fc942a1d7e32dc196939411bd2c` |
+| Toplam / alan adı / IPv4 / URL | 511.436 / 485.487 / 19.022 / 6.927 |
+| Eklenen / silinen / değiştirilen | 2 / 0 / 0 |
+| SGB imleci | `2026-12-17T09:00:45.737828+00:00` |
+
 ## Sıradaki doğrulamalar
 
 | Öncelik | İş ve kabul ölçütü |

@@ -28,7 +28,7 @@ threatfeed validate --config tests/fixtures/offline.toml
 ```
 
 - Testler geçici Git depoları kullanır ve DNS’i yasaklar. Çevrimdışı örneğin çıktı kökü `var/offline`. Üretim ayarında SGB etkin olduğundan yanlışlıkla ayar bayrağını atlama.
-- İlgili ek kontroller `actionlint .github/workflows/*.yml`, `bandit -r src scripts -ll`, `gitleaks git --redact .`. Bağımlılık denetimi ağ kullanır. Tarayıcı testi Playwright ve Chrome gerektirir. [Geliştirme rehberi](../docs/development.md) ayrıntıları içerir.
+- İlgili ek kontroller `actionlint .github/workflows/*.yml`, `bandit -r src scripts -ll`, `PYTHONPATH=src python -m threatfeed.scanning`. Bağımlılık denetimi ağ kullanır. Tarayıcı testi Playwright ve Chrome gerektirir. [Geliştirme rehberi](../docs/development.md) ayrıntıları içerir.
 - Yeni bir testten önce önceki ölçümü [teslim raporunda](../docs/report.md) bul. Bir milyonluk sentetik ölçüm ağ süresini kapsamaz. Gerçek SGB hızını bundan çıkarsama.
 
 ## Yayın kontrolü
