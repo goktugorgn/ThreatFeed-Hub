@@ -25,7 +25,7 @@ async function check(status, runs, expected, postStatus = 204) {
     assert.equal(init.headers.Authorization, "Bearer unit-test-token");
     const workflow = "https://api.github.com/repos/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml";
     if (init.method === "GET") {
-      assert.equal(url, workflow + "/runs?branch=main&per_page=100");
+      assert.equal(url, "https://api.github.com/repos/goktugorgn/ThreatFeed-Hub/actions/runs?branch=main&per_page=100");
       return ok({ workflow_runs: runs });
     }
     assert.equal(url, workflow + "/dispatches");
@@ -48,8 +48,11 @@ test("sağlıklı yayın için Actions çağrısı yapılmaz", async () => {
 
 test("kuyruktaki veya süren işin yerine yedek başlatılmaz", async () => {
   for (const status of ["queued", "waiting", "in_progress", "pending", "requested"]) {
-    await check(stale, [{ status: "completed" }, { status }], "busy");
+    for (const path of [".github/workflows/hourly.yml", ".github/workflows/sync.yml", undefined]) {
+      await check(stale, [{ status: "completed" }, { status, path }], "busy");
+    }
   }
+  await check(stale, [{ path: ".github/workflows/ci.yml", status: "in_progress" }], "dispatched");
 });
 
 test("kaçan veya başarısız işte, 55 dakika dolunca bir kez tetikler", async () => {
@@ -94,5 +97,8 @@ test("ön kontrol süreleri ve cron üretim ayarlarıyla uyumlu", () => {
   assert.match(settings, /^interval_minutes = 55$/m);
   assert.match(settings, /^full_hours = 24$/m);
   const config = JSON.parse(readFileSync(new URL("./wrangler.jsonc", import.meta.url), "utf8"));
-  assert.deepEqual(config.triggers.crons, ["57 * * * *"]);
+  assert.deepEqual(config.triggers.crons, ["30 * * * *"]);
+  const hourly = readFileSync(new URL("../../.github/workflows/hourly.yml", import.meta.url), "utf8");
+  assert.match(hourly, /cron: '0 \* \* \* \*'/);
+  assert.ok(hourly.includes("uses: ./.github/workflows/sync.yml"));
 });

@@ -24,7 +24,7 @@ export async function dispatchPublication(env, fetcher = fetch, now = Date.now()
       "X-GitHub-Api-Version": "2022-11-28",
       Accept: "application/vnd.github+json",
     };
-    if (url.startsWith(WORKFLOW + "/")) {
+    if (url.startsWith(REPO + "/actions/")) {
       headers.Authorization = "Bearer " + env.GITHUB_TOKEN;
     } else {
       // Genel metadata isteğine Actions anahtarını ekleme.
@@ -47,9 +47,12 @@ export async function dispatchPublication(env, fetcher = fetch, now = Date.now()
     console.warn("Yayın bilgisi okunamadı, güncelliği Actions denetleyecek.");
   }
 
-  const runs = await github(WORKFLOW + "/runs?branch=main&per_page=100");
+  const runs = await github(REPO + "/actions/runs?branch=main&per_page=100");
   if (!Array.isArray(runs?.workflow_runs)) throw new Error("Invalid workflow response");
-  if (runs.workflow_runs.some(run => run.status !== "completed")) return "busy";
+  const publishing = [".github/workflows/hourly.yml", ".github/workflows/sync.yml"];
+  if (runs.workflow_runs.some(run =>
+    run.status !== "completed" && (!run.path || publishing.includes(run.path))
+  )) return "busy";
 
   await github(WORKFLOW + "/dispatches", "POST", JSON.stringify({
     ref: "main",

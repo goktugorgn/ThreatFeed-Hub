@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push" alt="main dalındaki son test ve güvenlik sonuçları"></a>
   <a href="pyproject.toml"><img src=".github/badges/python.svg" alt="Python 3.12 ve üzeri"></a>
-  <a href=".github/workflows/sync.yml"><img src=".github/badges/schedule.svg" alt="Saatlik yayın planı"></a>
+  <a href=".github/workflows/hourly.yml"><img src=".github/badges/schedule.svg" alt="GitHub saat başı, Cloudflare yedeği 30. dakikada"></a>
   <a href="CHANGELOG.md"><img src=".github/badges/release.svg" alt="Sürüm 0.1.0"></a>
   <a href="LICENSE"><img src=".github/badges/license.svg" alt="MIT lisansı"></a>
   <a href="https://github.com/goktugorgn"><img src=".github/badges/developer.svg" alt="Geliştirici Göktuğ Örgün"></a>

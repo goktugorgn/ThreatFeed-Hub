@@ -8,10 +8,10 @@ on:
   push:
     branches: [main]
     paths: ['.github/workflows/sync.yml']
-  schedule:
-    # Saatlik hedef :17, kaçırılan çalışmaları yakalamak için :47.
-    - cron: '17 * * * *'
-    - cron: '47 * * * *'
+  workflow_call:
+    secrets:
+      THREATFEED_WEBHOOK:
+        required: false
   workflow_dispatch:
     inputs:
       fallback:
