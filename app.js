@@ -474,15 +474,23 @@ function health() {
         ? "Uyarılar için Sistem sağlığı bölümünü inceleyin."
         : "Güncel sağlık durumu belirlenemedi.";
 }
-async function load() {
+async function metadata(key) {
+  const response = await fetch("metadata/" + key + ".json", {
+    cache: "no-store",
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!response.ok) throw Error();
+  return key === "manifest" ? response.text() : response.json();
+}
+async function load(background = false) {
+  if ($("refresh").disabled) return;
   $("refresh").disabled = true;
   try {
-    const [s, manifestText, t, h] = await Promise.all(
-      ["status", "manifest", "statistics", "history"].map(async (k) => {
-        const r = await fetch("metadata/" + k + ".json", { cache: "no-store" });
-        if (!r.ok) throw Error();
-        return k === "manifest" ? r.text() : r.json();
-      }),
+    const s = await metadata("status");
+    if (background && !failed && statusData && s.revision === statusData.revision)
+      return;
+    const [manifestText, t, h] = await Promise.all(
+      ["manifest", "statistics", "history"].map(metadata),
     );
     const m = JSON.parse(manifestText);
     if (crypto.subtle) {
@@ -522,14 +530,20 @@ async function load() {
     explorer();
   } catch {
     failed = true;
-    statusData = null;
-    $("subtitle").textContent = "Yayın bilgilerine erişilemiyor";
+    if (!background) statusData = null;
+    $("subtitle").textContent = statusData
+      ? "Güncelleme doğrulanamadı. Son doğrulanmış yayın gösteriliyor."
+      : "Yayın bilgilerine erişilemiyor";
   } finally {
     health();
     route();
     $("refresh").disabled = false;
   }
 }
-$("refresh").onclick = load;
+$("refresh").onclick = () => load();
 load();
-setInterval(health, 60000);
+function checkRelease() {
+  if (!document.hidden) load(true);
+}
+setInterval(checkRelease, 60000);
+document.addEventListener("visibilitychange", checkRelease);
