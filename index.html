@@ -93,10 +93,24 @@
           </div>
           <div id="liteOptions" hidden>
             <div id="windows" role="group" aria-label="Yayın dönemi"></div>
-            <p>
-              Kapasitesi sınırlı cihazlar için yalnızca seçilen sürede
-              yayımlanan alan adlarını ve IPv4 adreslerini içerir.
-            </p>
+            <strong id="liteRange" role="status"></strong>
+          </div>
+          <div id="scopeHelp">
+            <p id="scopeText"></p>
+            <details>
+              <summary>Full ve Lite arasındaki fark nedir?</summary>
+              <p>
+                Tam liste (Full), seçiminize uyan tüm mevcut kayıtları yaşına
+                bakmadan içerir. Lite, cihazınızın kapasitesi sınırlıysa aynı
+                tür için daha kısa bir dönem seçmenizi sağlar.
+              </p>
+              <p>
+                Örneğin 120 gün önce yayımlanan bir alan adı, bugün yeniden
+                indirilse bile 180 ve 365 günlük listelere girer, 90 günlük
+                listeye girmez. Dönem her yayında ileri kayar. Kayıt tarihi,
+                tehdidin bugün hâlâ etkin olup olmadığını göstermez.
+              </p>
+            </details>
           </div>
           <div class="filter-row">
             <label id="search"
