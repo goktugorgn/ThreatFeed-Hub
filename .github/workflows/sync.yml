@@ -33,8 +33,7 @@ jobs:
       github.ref_name == github.event.repository.default_branch &&
       (github.event_name == 'workflow_dispatch' ||
        (vars.ENABLE_SYNC != 'false' &&
-        (github.event_name == 'schedule' || github.event.created == true ||
-         github.event.before == '8c90febe315ad3dac070f68e5a7b702f5dc871f1')))
+        (github.event_name == 'schedule' || github.event.created == true)))
     timeout-minutes: 45
     runs-on: ubuntu-latest
     permissions:

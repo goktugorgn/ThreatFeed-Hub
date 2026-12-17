@@ -12,7 +12,9 @@ Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam v
 
 17 Aralık 2026 saat 11:29 TRT’de ilk tam tarama 104 istekle 512.127 kayıt okudu. 653 kayıt geçersizdi. 511.433 gösterge yayımlandı. [Yayın kanıtlarında](../memory-bank/progress.md) ilk sürümün kimliği, manifest özeti ve dağılımı yer alır. Ayrı bir Git kopyasında 60 dosyanın tamamı satır sayısı, bayt sayısı ve SHA-256 kontrolünü geçti. RAW üzerinden üç dosya ayrıca denetlendi. Sabit IPv4 bağlantısı ile ilgili commit'in içeriği eşleşti.
 
-[Proje hafızası](../memory-bank/README.md) eklendikten sonra 88 yerel test geçti. GitHub Actions test rozeti `main` gönderimlerini izler. [Geliştirme rehberi](development.md) ve [yayın rehberi](github-actions.md) çalıştırma adımlarını içerir.
+[Proje hafızası](../memory-bank/README.md) eklendikten sonra 88 yerel test geçti. İlk yayında tek bir dış URL altı konumda gizli bilgi uyarısı üretti. Değerlerin geçerliliği denenmedi. [Düzeltme sonrasında](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535684) mevcut envanter yeniden işlendi. Hassas parametre içeren iki URL çıkarıldı. 511.431 gösterge ve 60 dosya doğrulandı. Yeni yayın dizininde bağımsız Gitleaks kontrolü geçti. İlk commit hâlâ geçmişte yer alır. [Güvenlik kontrolü](github-actions.md#yayın-öncesi-gizli-bilgi-kontrolü) bu kayıt için uygulanan sınırlamayı açıklar.
+
+[Son CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535771) Python 3.12 ve 3.14 üzerinde 99’ar testi %96 satır kapsamıyla tamamladı. GitHub Actions test rozeti `main` gönderimlerini izler. [Geliştirme rehberi](development.md) ve [yayın rehberi](github-actions.md) çalıştırma adımlarını içerir.
 
 ## İlk yerel sürümün ölçümleri
 

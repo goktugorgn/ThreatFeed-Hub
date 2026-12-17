@@ -28,6 +28,19 @@
 
 Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzerinden incele.
 
+## Güvenlik düzeltmesi sonrası yayın
+
+[İlk denetim](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50011415987) tek bir dış URL’nin altı tarihsel kopyasını işaretledi. Parametrelerin geçerliliği denenmedi. [K11](decisions.md) sonrasında aynı envanter [Actions ile yeniden işlendi](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535684). İki URL çıkarıldı. [CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535771) iki Python sürümünde 99’ar test, %96 kapsam ve başarılı güvenlik taraması bildirdi.
+
+| Ölçüm | 17 Aralık 2026 08:41 UTC |
+| --- | --- |
+| `feeds` commit | `4ab03c9344d54576587cda76a61b5a850c7b19b9` |
+| Yayın kimliği | `b80b20ac6d4043709fc9131bdf1af4d9` |
+| Manifest SHA-256 | `d0fb1f25c4294e26d6985ab53457f184c5e38cda069c523619afc3a99040beed` |
+| Toplam / alan adı / IPv4 / URL | 511.431 / 485.484 / 19.022 / 6.925 |
+| Kaynak imleci | Önceki tam taramayla aynı. İşlem türü `cached`. |
+| Bağımsız kontrol | Son sürümün 60 dosyası manifestle eşleşti. Eski eşleşme dosyalarda yoktu. Ayrı dizin taramasında Gitleaks bulgu bildirmedi. |
+
 ## Sıradaki doğrulamalar
 
 | Öncelik | İş ve kabul ölçütü |
