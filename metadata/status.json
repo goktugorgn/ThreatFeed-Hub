@@ -6,39 +6,39 @@
   "changed": [
     "feeds/all.txt",
     "feeds/categories/phishing/all.txt",
-    "feeds/categories/phishing/domains.txt",
-    "feeds/domains.txt",
-    "feeds/vendors/sophos/full/domains-008.txt",
-    "feeds/vendors/sophos/full/domains-009.txt",
-    "feeds/vendors/sophos/full/domains-010.txt"
+    "feeds/categories/phishing/url-hosts.txt",
+    "feeds/categories/phishing/urls.txt",
+    "feeds/url-hosts.txt",
+    "feeds/urls.txt",
+    "feeds/vendors/sophos/full/urls-001.txt"
   ],
-  "duration": 17.815,
-  "finished": "2026-12-17T08:48:51.617583+00:00",
+  "duration": 738.783,
+  "finished": "2026-12-17T09:13:04.520901+00:00",
   "last_error": null,
-  "manifest_id": "c7ee569fd80865e633daa37bb499d09379ba0876780c63d9cdbff8481d08abaa",
-  "mode": "delta",
+  "manifest_id": "805dd575fa24f55326f3dfc96f19671b2ece2fc942a1d7e32dc196939411bd2c",
+  "mode": "full",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "7b426d8acaa740d7b2ee2d3596265033",
+  "revision": "c870f67ce06c438bb6427f22020f0ec9",
   "sources": {
     "sgb": {
       "delta": "2026-12-17T08:48:33.802408+00:00",
-      "downloaded": 26,
+      "downloaded": 512130,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
-      "full": "2026-12-17T08:16:55.800007+00:00",
-      "invalid": 0,
-      "mode": "delta",
-      "requests": 1,
+      "full": "2026-12-17T09:00:45.737828+00:00",
+      "invalid": 653,
+      "mode": "full",
+      "requests": 104,
       "status": "healthy",
-      "total": 511475,
-      "valid": 26,
-      "watermark": "2026-12-17T08:48:33.802408+00:00"
+      "total": 511477,
+      "valid": 511477,
+      "watermark": "2026-12-17T09:00:45.737828+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-17T08:48:33.802408+00:00",
+  "started": "2026-12-17T09:00:45.737828+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun."
   ]
