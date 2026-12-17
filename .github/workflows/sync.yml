@@ -54,3 +54,11 @@ jobs:
           APPROVE: ${{ inputs.approve_volume }}
           ROLLBACK: ${{ inputs.rollback }}
           THREATFEED_WEBHOOK: ${{ secrets.THREATFEED_WEBHOOK }}
+  pages:
+    needs: sync
+    if: needs.sync.result == 'success' && inputs.dry_run != true
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

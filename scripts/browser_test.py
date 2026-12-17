@@ -69,6 +69,7 @@ with tempfile.TemporaryDirectory() as tmp, patch.object(SGBSource, "fetch", rows
         )
         page.on("pageerror", lambda e: print("ERROR", e))
         page.set_default_timeout(4000)
+        page.clock.install()
         page.goto("http://127.0.0.1:" + str(server.server_port))
         page.wait_for_selector(".ring")
         assert page.locator(".brand img").evaluate("img => img.complete && img.naturalWidth > 0")
@@ -86,6 +87,23 @@ with tempfile.TemporaryDirectory() as tmp, patch.object(SGBSource, "fetch", rows
         with page.expect_download() as d:
             page.click(".download")
         assert len(d.value.path().read_text().splitlines()) == 409
+        # A new publication must appear without a manual refresh or losing filters.
+        n = 501
+        updated = sync(cfg, "full")
+        page.clock.fast_forward(61000)
+        page.wait_for_function(
+            "id => document.querySelector('#release').textContent.includes(id)",
+            arg=updated["revision"][:12],
+        )
+        assert page.input_value("#vendor") == "sophos"
+        assert page.input_value("#query") == "domains"
+        page.route("**/metadata/status.json", lambda route: route.abort())
+        page.clock.fast_forward(61000)
+        page.wait_for_selector("#notice")
+        assert page.locator(".feed").count() == 1
+        page.unroute("**/metadata/status.json")
+        page.clock.fast_forward(61000)
+        page.wait_for_selector("#notice", state="hidden")
         page.click("text=Sistem sağlığı")
         page.wait_for_selector("#details")
         page.click("nav a[href*=overview]")

@@ -7,6 +7,7 @@
 <p align="center">Örnek verilerle başlayın, ardından SGB bağlantısını doğrulayın.</p>
 
 <p align="center">
+  <a href="https://goktugorgn.github.io/ThreatFeed-Hub/">Canlı panel</a> ·
   <a href="README.md">Ana sayfa</a> ·
   <a href="docs/github-actions.md">GitHub Actions</a> ·
   <a href="docs/sophos.md">Sophos Firewall</a>

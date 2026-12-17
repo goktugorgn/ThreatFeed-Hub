@@ -1,5 +1,7 @@
 name: Paneli yayımla
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  workflow_call:
 permissions: {}
 concurrency:
   group: threatfeed-pages
@@ -30,9 +32,12 @@ jobs:
     needs: package
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: github-pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     permissions:
       pages: write
       id-token: write
     steps:
-      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

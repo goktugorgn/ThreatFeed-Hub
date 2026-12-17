@@ -36,9 +36,15 @@ GitHub geçici bir Ubuntu makinesi başlatır. `GITHUB_TOKEN` checkout adımınd
 - [GitHub tek dosya sınırı](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) 100 MiB üzerindeki normal Git dosyalarını engeller. Varsayılan TXT üst sınırı 90.000.000 bayttır. Sık güncellenen büyük bir envanterde depo geçmişini, [Actions kotalarını](https://docs.github.com/en/actions/reference/limits) ve trafiği izleyin. RAW hizmetinin kesin teslim süresi yoktur. Yüksek trafikte yetkili bir dağıtım sunucusu planlayın.
 - PR iş akışı salt okunur çalışır. CI test ve derlemeye ek olarak güvenlik denetimini çağırır. Güvenlik akışı pazartesileri UTC 04.31'de de çalışır. [checkout](https://github.com/actions/checkout/releases/tag/v7.0.1), [setup-python](https://github.com/actions/setup-python/releases/tag/v7.1.0), [upload-pages-artifact](https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.1) ve [deploy-pages](https://github.com/actions/deploy-pages/releases/tag/v5.0.1) sürüm commit'lerine sabitlendi.
 
-## 4. İsteğe bağlı GitHub Pages
+## 4. GitHub Pages ile canlı panel
 
-[Settings → Pages → Source → GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) seçin. İlk başarılı yayından sonra **Actions → Paneli yayımla → Run workflow** çalıştırın. Yalnızca panel, genel metadata ve TXT dosyaları yüklenir. Dağıtım görevi `pages: write` ve `id-token: write` alır. Bu ayrı ve elle başlatılan bir anlık görüntüdür. Yeni yayınları göstermek için yeniden çalıştırın. `feeds` dalındaki panel her başarılı senkronizasyonda güncellenir.
+[Canlı panel](https://goktugorgn.github.io/ThreatFeed-Hub/) her başarılı senkronizasyondan sonra otomatik güncellenir. Yeni bir depoda [Settings → Pages → Source → GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) seçin.
+
+`sync.yml` yayın işi başarılı olunca `pages.yml` iş akışını çağırır. Tam, artımlı, önbellekten oluşturulan yayınlar ve geri almalar bu kapsamdadır. Deneme, hata veya atlanan işlem paneli değiştirmez. Paketleme işi `feeds` dalının doğrulanmış sürümünü okur ve gizli bilgi kontrolü yapar. Yalnızca panel varlıkları, TXT listeleri ve genel metadata dağıtılır. Envanter ile özel raporlar Pages paketine girmez. Dağıtım görevi `pages: write` ve `id-token: write` alır.
+
+Açık ve görünür sekme dakikada bir, arka plandaki sekme yeniden görünür olduğunda yayın kimliğini kontrol eder. Yeni yayın algılanınca istatistik, geçmiş ve manifest aynı sürüme aitse panel yenilenir. Geçici hata olursa önceki veriler uyarıyla gösterilir. Önbellek nedeniyle değişikliklerin görünmesi gecikebilir.
+
+Dağıtım başarısızsa `feeds` dalına yapılmış gönderim geçerliliğini korur. **Actions → Paneli yayımla → Run workflow** ile son sürümü yeniden dağıtın. Tam taramayı tekrarlamak gerekmez. Paneldeki yayın kimliği ile aynı dalın `metadata/status.json` dosyasındaki `revision` alanının ilk 12 karakterini karşılaştırın.
 
 ## 5. Geri alma
 

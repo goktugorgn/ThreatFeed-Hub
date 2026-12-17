@@ -19,6 +19,6 @@
 - Eksik ya da bozuk durumda otomatik kip tam taramaya döner. Artımlı sonuçta görünmeyen kayıt silinmez. Tam taramada bir kaynaktan düşen gösterge diğer kaynaktaki ilişkiyle yaşayabilir. `--approve-volume` yalnızca göreli hacim eşiklerini aşmaya izin verir.
 - `var/current` son yerel sürümü gösterir. `var/private` özel rapordur. Kaynak envanteri `inventory/part-*.jsonl`, durum `inventory/state.json`. JSONL dizisinin sütun sırası IOC sınıfına bağlıdır. Şema değişiminde geriye uyumluluk, tam tarama ve geri alma birlikte ele alınır.
 - `metadata/status.json` sonuç ve kaynak zamanlarını, `statistics.json` sayıları, `manifest.json` dosyaları, `history.json` son 720 yayını, `metrics.json` izleme sayılarını, `checksums.sha256` TXT özetlerini taşır. `seal.json` diğer dosyaları bağlar. Git commit'i, yayın UUID'si ve manifest özeti üç farklı kimliktir.
-- Panel yayını ayrı ve elle başlatılır. Pages’e yalnızca statik dosyalar, listeler ve genel metadata gider. Durum ve envanterin bulunduğu herkese açık yayın dalına hassas veriler eklenemez.
+- Her başarılı canlı senkronizasyon, geri alma dahil, panel dağıtımını çağırır. Elle yeniden dağıtım da mümkündür. Pages’e yalnızca statik dosyalar, listeler ve genel metadata gider. Durum ve envanterin bulunduğu herkese açık yayın dalına hassas veriler eklenemez.
 
 Ayrıntılı kararlar için [mimari](../docs/architecture.md), [kaynak sözleşmesi](../docs/threat-sources.md) ve [güvenlik politikası](../SECURITY.md) birlikte okunmalıdır.

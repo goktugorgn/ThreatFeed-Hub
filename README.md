@@ -16,7 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="README.tr.md"><strong>Hızlı başlangıç</strong></a> ·
+  <a href="https://goktugorgn.github.io/ThreatFeed-Hub/"><strong>Canlı panel</strong></a> ·
+  <a href="README.tr.md">Hızlı başlangıç</a> ·
   <a href="docs/github-actions.md">GitHub Actions</a> ·
   <a href="#tehdit-listeleri">Liste adresleri</a> ·
   <a href="docs/sophos.md">Sophos Firewall</a> ·
@@ -39,6 +40,8 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
 | Özel engeller veya istisnalar eklemek | [İzin ve engel listelerini düzenleyin](docs/configuration.md) |
 
 ## Türkçe panel
+
+[Canlı panel](https://goktugorgn.github.io/ThreatFeed-Hub/) her başarılı liste yayınının ardından otomatik güncellenir. Açık sekme dakikada bir yeni yayın olup olmadığını kontrol eder.
 
 **Genel bakış** ekranında gösterge dağılımını ve son yayını inceleyin. **Liste gezgini** üzerinden ürün, kategori ve türe göre filtreleyin. Dosyayı indirebilir, SHA-256 değerini kontrol edebilir veya RAW adresini kopyalayabilirsiniz.
 
