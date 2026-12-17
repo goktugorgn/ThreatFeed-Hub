@@ -84,30 +84,45 @@
         </article>
       </section>
       <section id="explorer" hidden>
-        <div id="filters">
-          <input
-            id="query"
-            type="search"
-            placeholder="Listelerde ara…"
-            aria-label="Listelerde ara"
-          /><select id="category" aria-label="Kategori"></select
-          ><select id="indicator" aria-label="Gösterge türü"></select
-          ><select id="vendor" aria-label="Ürün"></select
-          ><label
-            ><input id="empty" type="checkbox" /> Boş listeleri göster</label
-          >
-        </div>
-        <article>
-          <div class="row">
-            <h2 id="matches"></h2>
-            <span id="feedback" role="status"></span>
+        <article id="filters">
+          <div id="collections" role="group" aria-label="Liste grubu">
+            <button data-group="general">Genel listeler</button>
+            <button data-group="categories">Kategoriler</button>
+            <button data-group="devices">Cihaz setleri</button>
+            <button data-group="lite">Lite Feed</button>
           </div>
-          <div id="list"></div>
-          <div class="row pager">
-            <button id="prev">Önceki</button><span id="page"></span
-            ><button id="next">Sonraki</button>
+          <div id="liteOptions" hidden>
+            <div id="windows" role="group" aria-label="Yayın dönemi"></div>
+            <p>
+              Kapasitesi sınırlı cihazlar için yalnızca seçilen sürede
+              yayımlanan alan adlarını ve IPv4 adreslerini içerir.
+            </p>
+          </div>
+          <div class="filter-row">
+            <label id="search"
+              ><input
+                id="query"
+                type="search"
+                placeholder="Ad, dosya veya kaynak ara…"
+                aria-label="Listelerde ara"
+            /></label>
+            <select id="category" aria-label="Kategori" hidden></select>
+            <select id="vendor" aria-label="Cihaz" hidden></select>
+            <select id="indicator" aria-label="Gösterge türü"></select>
+            <label
+              ><input id="empty" type="checkbox" />Boş listeleri göster</label
+            >
           </div>
         </article>
+        <div class="row results">
+          <h2 id="matches" role="status"></h2>
+          <button id="clear" hidden>Filtreleri temizle</button>
+        </div>
+        <div id="list"></div>
+        <div class="row pager" hidden>
+          <button id="prev">Önceki</button><span id="page"></span>
+          <button id="next">Sonraki</button>
+        </div>
       </section>
       <section id="health" hidden>
         <div class="grid">

@@ -61,6 +61,13 @@ const paths = [
   "M20 11a8 8 0 1 0-2 7M20 4v7h-7",
   "M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0",
   "M21 15A10 10 0 0 1 9 3a10 10 0 1 0 12 12Z",
+  "M9 9h12v12H9z M5 15H3V3h12v2",
+  "M12 3v12m-5-5 5 5 5-5 M4 15v5h16v-5",
+  "M12 3 2 8l10 5 10-5z M2 12l10 5 10-5 M2 16l10 5 10-5",
+  "M14 2 4 14h7l-1 8 10-12h-7z",
+  "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6",
+  "M4 12l5 5L20 6",
+  "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 6v6l4 2",
 ];
 function icon(i) {
   const s = svg("svg", {
@@ -97,9 +104,20 @@ const views = {
   health: "Sistem sağlığı",
 };
 function route() {
-  const tab = Object.hasOwn(views, location.hash.slice(1))
-    ? location.hash.slice(1)
-    : "overview";
+  const [view, section] = location.hash.slice(1).split("/");
+  const tab = Object.hasOwn(views, view) ? view : "overview";
+  if (tab === "explorer" && statusData) {
+    const selected =
+      [...$("collections").children].find(
+        (b) => !b.hidden && b.dataset.group === section,
+      )?.dataset.group || "general";
+    if (selected !== group) {
+      group = selected;
+      page = 0;
+      $("query").value = $("indicator").value = "";
+      updateOptions();
+    }
+  }
   $("title").textContent = views[tab];
   for (const id of Object.keys(views)) {
     $(id).hidden = !statusData || id !== tab;
@@ -339,100 +357,301 @@ document.querySelectorAll("#series button").forEach(
       trend();
     }),
 );
-function filterOptions(id, key, name) {
+const feedKinds = {
+  domain: [1, "blue"],
+  ipv4: [2, "violet"],
+  ipv6: [3, "cyan"],
+  "ipv4-cidr": [2, "violet"],
+  "ipv6-cidr": [3, "cyan"],
+  url: [4, "warning"],
+  "url-hosts": [1, "red"],
+  all: [0, "accent"],
+};
+const liteDays = (f) =>
+  Number(/^lite-(90|180|365)d$/.exec(f.profile)?.[1] || 0);
+function collection(f) {
+  if (liteDays(f)) return "lite";
+  if (f.vendor) return "devices";
+  return f.category ? "categories" : "general";
+}
+function sizeText(bytes) {
+  const unit = bytes < 1000 ? 0 : bytes < 1000000 ? 1 : 2;
+  return (
+    (bytes / 1000 ** unit).toLocaleString("tr-TR", {
+      maximumFractionDigits: 2,
+    }) +
+    " " +
+    ["B", "KB", "MB"][unit]
+  );
+}
+function rawUrl(f) {
+  return statusData.repository
+    ? "https://raw.githubusercontent.com/" +
+        statusData.repository +
+        "/" +
+        statusData.branch +
+        "/" +
+        f.file
+    : new URL(f.file, location.href).href;
+}
+function copyButton(files) {
+  const title = files.length > 1 ? "Tüm URL’leri kopyala" : "URL kopyala";
+  const button = el("button", title, "copy");
+  button.prepend(icon(8));
+  button.setAttribute("aria-live", "polite");
+  button.onclick = async () => {
+    const urls = files.map(rawUrl).join("\n");
+    try {
+      await navigator.clipboard.writeText(urls);
+      button.replaceChildren(icon(13), "Kopyalandı");
+      setTimeout(() => button.replaceChildren(icon(8), title), 1800);
+    } catch {
+      const field =
+        button.parentElement.querySelector("textarea") || el("textarea");
+      field.setAttribute("aria-label", "Liste adreslerini elle kopyalayın");
+      field.readOnly = true;
+      field.value = urls;
+      button.after(field);
+      field.focus();
+      field.select();
+    }
+  };
+  return button;
+}
+function context(f) {
+  if (liteDays(f)) return label(f.vendor) + " · " + liteDays(f) + " gün";
+  if (f.vendor) return label(f.vendor) + " · " + label(f.profile);
+  return f.category ? label(f.category) : "Genel";
+}
+function feedTitle(f) {
+  return f.indicator_type === "all"
+    ? "Tüm göstergeler"
+    : label(f.indicator_type);
+}
+function fileCard(f, index, parts) {
+  const box = el("article", "", "feed");
+  const head = el("div", "", "file-head");
+  const [symbol, color] = feedKinds[f.indicator_type] || [0, "accent"];
+  const mark = el("span", "", "icon");
+  mark.style.color = "var(--" + color + ")";
+  mark.append(icon(symbol));
+  const heading = el("div");
+  heading.append(el("h3", feedTitle(f)), el("span", context(f), "muted"));
+  head.append(
+    mark,
+    heading,
+    el(
+      "b",
+      parts > 1 ? "Parça " + (index + 1) + "/" + parts : "TXT",
+      "file-tag",
+    ),
+  );
+  const figures = el("div", "", "figures");
+  for (const [value, name] of [
+    [fmt(f.count), "Kayıt sayısı"],
+    [sizeText(f.bytes), "Dosya boyutu"],
+  ]) {
+    const metric = el("div");
+    metric.append(el("small", name), el("strong", value));
+    figures.append(metric);
+  }
+  const details = el("details");
+  const summary = el("summary", f.file.split("/").at(-1));
+  summary.title = "Adres, kaynak ve SHA-256";
+  const verification = f.vendor
+    ? f.verified
+      ? "Belgelenmiş biçim"
+      : "Biçim doğrulanmadı"
+    : "";
+  details.append(
+    summary,
+    el("code", rawUrl(f)),
+    el(
+      "p",
+      [
+        f.format,
+        f.sources.map(label).join(", ") || "Boş",
+        fmt(f.bytes) + " B",
+        verification,
+      ]
+        .filter(Boolean)
+        .join(" · "),
+    ),
+    el("code", "SHA-256 " + f.sha256),
+  );
+  const actions = el("div", "", "file-actions");
+  const download = el("a", "İndir", "download");
+  download.prepend(icon(9));
+  download.href = f.file;
+  download.download = f.file.split("/").at(-1);
+  actions.append(copyButton([f]), download);
+  const changed = el("span", date(f.changed_at), "changed");
+  changed.title = "Son içerik değişikliği";
+  changed.prepend(icon(14));
+  const info = el("div", "", "file-info");
+  info.append(details, changed);
+  box.append(head, figures, info);
+  if (f.vendor && !f.verified)
+    box.append(el("small", "Biçim doğrulanmadı", "unverified"));
+  box.append(actions);
+  return box;
+}
+let group = "general",
+  days = 90;
+function filterOptions(id, values, name) {
   const selected = $(id).value;
   $(id).replaceChildren(
     new Option("Tüm " + name, ""),
-    ...[...new Set(feeds.map((f) => f[key]).filter(Boolean))]
+    ...[...new Set(values.filter(Boolean))]
       .sort()
       .map((v) => new Option(label(v), v)),
   );
-  $(id).value = selected || "";
+  if (values.includes(selected)) $(id).value = selected;
 }
-function explorer() {
-  const matches = feeds.filter(
-    (f) =>
-      (f.count || $("empty").checked) &&
-      (!words("category") || words("category") === f.category) &&
-      (!words("indicator") || words("indicator") === f.indicator_type) &&
-      (!words("vendor") || words("vendor") === f.vendor) &&
-      (f.file + " " + f.sources.join(" "))
-        .toLowerCase()
-        .includes(words("query").toLowerCase()),
+function setupExplorer() {
+  const durations = [...new Set(feeds.map(liteDays).filter(Boolean))].sort(
+    (a, b) => a - b,
   );
-  function words(k) {
-    return $(k).value;
+  if (!durations.includes(days)) days = durations[0];
+  $("windows").replaceChildren(
+    ...durations.map((n) => {
+      const b = el("button", n + " gün");
+      b.value = n;
+      b.onclick = () => {
+        days = n;
+        page = 0;
+        explorer();
+      };
+      return b;
+    }),
+  );
+  for (const button of $("collections").children) {
+    button.hidden = !feeds.some((f) => collection(f) === button.dataset.group);
+    if (button.hidden && group === button.dataset.group) group = "general";
   }
+  updateOptions();
+}
+function updateOptions() {
+  const current = feeds.filter((f) => collection(f) === group);
+  $("category").hidden = group !== "categories";
+  $("vendor").hidden = !["devices", "lite"].includes(group);
+  $("liteOptions").hidden = group !== "lite";
+  filterOptions(
+    "category",
+    current.map((f) => f.category),
+    "kategoriler",
+  );
+  filterOptions(
+    "vendor",
+    current.map((f) => f.vendor),
+    "cihazlar",
+  );
+  filterOptions(
+    "indicator",
+    current.map((f) => f.indicator_type),
+    "türler",
+  );
+  for (const button of $("collections").children)
+    button.setAttribute("aria-pressed", button.dataset.group === group);
+  explorer();
+}
+const searchKey = (s) =>
+  s.toLowerCase().replaceAll("ı", "i").replaceAll("\u0307", "");
+function explorer() {
+  for (const b of $("windows").children)
+    b.setAttribute("aria-pressed", Number(b.value) === days);
+  const query = searchKey($("query").value.trim());
+  const grouped = new Map();
+  for (const f of feeds) {
+    if (
+      collection(f) !== group ||
+      (group === "lite" && liteDays(f) !== days) ||
+      (!f.count && !$("empty").checked) ||
+      ($("category").value && $("category").value !== f.category) ||
+      ($("vendor").value && $("vendor").value !== f.vendor) ||
+      ($("indicator").value && $("indicator").value !== f.indicator_type)
+    )
+      continue;
+    const key = [f.vendor, f.profile, f.category, f.indicator_type].join("/");
+    if (!grouped.has(key)) grouped.set(key, []);
+    grouped.get(key).push(f);
+  }
+  // Bir parça adıyla arandığında da seti eksiksiz göster.
+  const matches = [...grouped.values()].filter((files) =>
+    files.some((f) =>
+      searchKey(
+        [f.file, context(f), feedTitle(f), ...f.sources].join(" "),
+      ).includes(query),
+    ),
+  );
   const pages = Math.max(1, Math.ceil(matches.length / 12));
   page = Math.min(page, pages - 1);
-  $("matches").textContent = matches.length + " liste";
+  $("matches").textContent =
+    matches.length + " liste · " + matches.flat().length + " dosya";
+  $("clear").hidden =
+    !query &&
+    !$("empty").checked &&
+    !["category", "indicator", "vendor"].some((k) => $(k).value);
+  $("page").parentElement.hidden = pages === 1;
   $("page").textContent = page + 1 + " / " + pages;
   $("prev").disabled = page === 0;
   $("next").disabled = page + 1 >= pages;
-  $("list").replaceChildren(
-    ...matches.slice(page * 12, page * 12 + 12).map((f) => {
-      const box = el("div", "", "feed"),
-        text = el("div"),
-        buttons = el("div", "", "row");
-      const url = statusData.repository
-        ? "https://raw.githubusercontent.com/" +
-          statusData.repository +
-          "/" +
-          statusData.branch +
-          "/" +
-          f.file
-        : new URL(f.file, location.href).href;
-      const vendor = f.vendor
-        ? f.verified
-          ? label(f.vendor) + " · belgelenmiş biçim"
-          : label(f.vendor) + " · biçim doğrulanmadı"
-        : "Genel";
-      text.append(
-        el("b", f.file),
-        el(
-          "p",
-          [
-            fmt(f.count) + " kayıt",
-            fmt(f.bytes) + " B",
-            f.format,
-            vendor,
-            f.sources.join(", ") || "Boş",
-            date(f.changed_at),
-          ].join(" · "),
-        ),
-        el("code", "SHA256 " + f.sha256),
-      );
-      const copy = el("button", "URL kopyala"),
-        download = el("a", "İndir", "download");
-      download.href = f.file;
-      download.download = f.file.split("/").at(-1);
-      copy.onclick = async () => {
-        try {
-          await navigator.clipboard.writeText(url);
-          copy.textContent = "Kopyalandı";
-          setTimeout(() => (copy.textContent = "URL kopyala"), 1800);
-        } catch {
-          window.prompt("Liste adresini kopyalayın", url);
-        }
-      };
-      buttons.append(copy, download);
-      box.append(text, buttons);
-      return box;
-    }),
-  );
+  $("list").replaceChildren();
+  if (!matches.length)
+    $("list").append(el("p", "Bu filtrelerle eşleşen liste bulunamadı."));
+  for (const files of matches.slice(page * 12, page * 12 + 12)) {
+    if (files.length === 1) {
+      $("list").append(fileCard(files[0], 0, 1));
+      continue;
+    }
+    files.sort((a, b) => a.file.localeCompare(b.file, "tr", { numeric: true }));
+    const set = el("section", "", "parts");
+    const bar = el("div", "", "row");
+    const title = el("div");
+    title.append(
+      el("h2", context(files[0]) + " · " + label(files[0].indicator_type)),
+      el(
+        "p",
+        fmt(files.reduce((n, f) => n + f.count, 0)) +
+          " kayıt · " +
+          sizeText(files.reduce((n, f) => n + f.bytes, 0)) +
+          " · " +
+          files.length +
+          " parçanın tümünü ekleyin.",
+      ),
+    );
+    bar.append(title, copyButton(files));
+    set.append(bar, ...files.map((f, i) => fileCard(f, i, files.length)));
+    $("list").append(set);
+  }
 }
+$("search").prepend(icon(12));
+for (const [i, button] of [...$("collections").children].entries()) {
+  button.prepend(icon([10, 2, 3, 11][i]));
+  button.onclick = () => {
+    if (group === button.dataset.group) return;
+    location.hash =
+      button.dataset.group === "general"
+        ? "explorer"
+        : "explorer/" + button.dataset.group;
+  };
+}
+$("clear").onclick = () => {
+  for (const k of ["query", "indicator", "vendor", "category"]) $(k).value = "";
+  $("empty").checked = false;
+  page = 0;
+  explorer();
+};
 $("filters").oninput = () => {
   page = 0;
   explorer();
 };
-$("prev").onclick = () => {
-  page--;
-  explorer();
-};
-$("next").onclick = () => {
-  page++;
-  explorer();
-};
+for (const id of ["prev", "next"])
+  $(id).onclick = () => {
+    page += id === "prev" ? -1 : 1;
+    explorer();
+    $("matches").scrollIntoView();
+  };
 function health() {
   const s = statusData;
   let name = failed ? "Başarısız" : "Bilinmiyor";
@@ -487,7 +706,12 @@ async function load(background = false) {
   $("refresh").disabled = true;
   try {
     const s = await metadata("status");
-    if (background && !failed && statusData && s.revision === statusData.revision)
+    if (
+      background &&
+      !failed &&
+      statusData &&
+      s.revision === statusData.revision
+    )
       return;
     const [manifestText, t, h] = await Promise.all(
       ["manifest", "statistics", "history"].map(metadata),
@@ -524,10 +748,7 @@ async function load(background = false) {
     $("brand").textContent = s.project;
     document.title = s.project;
     overview();
-    filterOptions("category", "category", "kategoriler");
-    filterOptions("indicator", "indicator_type", "türler");
-    filterOptions("vendor", "vendor", "ürünler");
-    explorer();
+    setupExplorer();
   } catch {
     failed = true;
     if (!background) statusData = null;
