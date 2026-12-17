@@ -1,42 +1,82 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import { dispatchPublication } from "./worker.mjs";
 
-test("dispatches an automatic live publication on main", async () => {
-  let request;
-  await dispatchPublication({ GITHUB_TOKEN: "unit-test-token" }, async (url, init) => {
-    request = { url, init };
-    return { ok: true, status: 204 };
-  });
+const env = { GITHUB_TOKEN: "unit-test-token" };
+const now = Date.parse("2026-12-17T12:37:00Z");
+const ago = minutes => new Date(now - minutes * 60_000).toISOString();
+const source = { status: "healthy", watermark: ago(1), full: ago(90) };
+const fresh = { result: "success", quality: "passed", sources: { sgb: source } };
+const stale = { ...fresh, sources: { sgb: { ...source, watermark: ago(55) } } };
+const ok = data => ({ ok: true, json: async () => data });
 
-  assert.equal(
-    request.url,
-    "https://api.github.com/repos/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml/dispatches",
-  );
-  assert.equal(request.init.method, "POST");
-  assert.equal(request.init.headers.Authorization, "Bearer unit-test-token");
-  assert.deepEqual(JSON.parse(request.init.body), {
-    ref: "main",
-    inputs: { mode: "auto", dry_run: false, approve_volume: false },
-  });
+async function check(status, runs, expected, postStatus = 204) {
+  const calls = [];
+  const result = await dispatchPublication(env, async (url, init) => {
+    calls.push(init.method);
+    assert.equal(init.redirect, "error");
+    assert.ok(init.headers["User-Agent"]);
+    if (url.endsWith("/contents/metadata/status.json?ref=feeds")) {
+      assert.equal(init.headers.Authorization, undefined);
+      return status === null ? { ok: false, status: 503 } : ok(status);
+    }
+    assert.equal(init.headers.Authorization, "Bearer unit-test-token");
+    const workflow = "https://api.github.com/repos/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml";
+    if (init.method === "GET") {
+      assert.equal(url, workflow + "/runs?branch=main&per_page=100");
+      return ok({ workflow_runs: runs });
+    }
+    assert.equal(url, workflow + "/dispatches");
+    assert.deepEqual(JSON.parse(init.body), {
+      ref: "main",
+      inputs: { fallback: true, mode: "auto", dry_run: false, approve_volume: false },
+    });
+    return { ok: postStatus < 300, status: postStatus };
+  }, now);
+  assert.equal(result, expected);
+  assert.deepEqual(calls, {
+    fresh: ["GET"], busy: ["GET", "GET"], dispatched: ["GET", "GET", "POST"],
+  }[expected]);
+}
+
+test("sağlıklı yayın için Actions çağrısı yapılmaz", async () => {
+  await check(fresh, [], "fresh");
+  await check({ ...fresh, sources: { sgb: { ...source, watermark: ago(54) } } }, [], "fresh");
 });
 
-test("fails explicitly when the GitHub token is missing", async () => {
-  await assert.rejects(
-    dispatchPublication({}, async () => {
-      throw new Error("fetch should not be called");
-    }),
-    /GITHUB_TOKEN is not configured/,
-  );
+test("kuyruktaki veya süren işin yerine yedek başlatılmaz", async () => {
+  for (const status of ["queued", "waiting", "in_progress", "pending", "requested"]) {
+    await check(stale, [{ status: "completed" }, { status }], "busy");
+  }
 });
 
-test("fails explicitly when GitHub rejects the dispatch", async () => {
-  await assert.rejects(
-    dispatchPublication({ GITHUB_TOKEN: "unit-test-token" }, async () => ({
-      ok: false,
-      status: 403,
-    })),
-    /HTTP 403/,
-  );
+test("kaçan veya başarısız işte, 55 dakika dolunca bir kez tetikler", async () => {
+  await check(stale, [], "dispatched");
+  await check(stale, [{ status: "completed", conclusion: "failure" }], "dispatched", 200);
+});
+
+test("eksik bilgi, eski ikinci kaynak ve günlük uzlaştırma Actions'a bırakılır", async () => {
+  for (const status of [null, {}, { ...fresh, sources: {} }, { ...fresh, quality: "failed" },
+    { ...fresh, sources: { sgb: source, other: stale.sources.sgb } },
+    { ...fresh, sources: { sgb: { ...source, watermark: ago(-1) } } },
+    { ...fresh, sources: { sgb: { ...source, full: ago(1440) } } }]) {
+    await check(status, [], "dispatched");
+  }
+});
+
+test("yetki veya iş listesi hatasında ikinci istekle yayını zorlamaz", async () => {
+  await assert.rejects(dispatchPublication({}), /GITHUB_TOKEN is not configured/);
+  await assert.rejects(check(stale, undefined, "dispatched"), /Invalid workflow response/);
+  await assert.rejects(check(stale, [], "dispatched", 403), /POST HTTP 403/);
+  await assert.rejects(dispatchPublication(env, async () => ({ ok: false, status: 401 })), /GET HTTP 401/);
+});
+
+test("ön kontrol süreleri ve cron üretim ayarlarıyla uyumlu", () => {
+  const settings = readFileSync(new URL("../../config/settings.toml", import.meta.url), "utf8");
+  assert.match(settings, /^interval_minutes = 55$/m);
+  assert.match(settings, /^full_hours = 24$/m);
+  const config = JSON.parse(readFileSync(new URL("./wrangler.jsonc", import.meta.url), "utf8"));
+  assert.deepEqual(config.triggers.crons, ["57 * * * *"]);
 });

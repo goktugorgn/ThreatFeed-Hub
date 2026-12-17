@@ -103,8 +103,20 @@ def test_scheduled_publication_and_duplicate_guard(cfg, api, tmp_path, monkeypat
         assert run("fresh-dispatch") == second
     assert output.read_text() == ""
 
+    # The fallback arrives first, followed by a delayed GitHub schedule.
+    cfg.sources["sgb"].interval_minutes = 0
+    third = run("fallback")
+    assert third != second
+    assert output.read_text() == "published=true\n"
+    cfg.sources["sgb"].interval_minutes = 55
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    with patch.object(publish, "sync", side_effect=AssertionError("Unexpected sync")):
+        assert run("delayed-schedule") == third
+    assert output.read_text() == ""
+
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
     monkeypatch.setenv("DRY_RUN", "true")
-    assert run("dry") == second
+    assert run("dry") == third
     assert output.read_text() == ""
     monkeypatch.setenv("DRY_RUN", "false")
     cfg.sources["sgb"].interval_minutes = 0

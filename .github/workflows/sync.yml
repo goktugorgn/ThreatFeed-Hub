@@ -1,6 +1,7 @@
 name: Tehdit listelerini yayımla
 run-name: >-
-  ${{ github.event_name == 'schedule' && 'Saatlik yayın kontrolü' ||
+  ${{ github.event_name == 'schedule' && format('Saatlik yayın kontrolü • {0}', github.event.schedule) ||
+      inputs.fallback && 'Cloudflare yedek kontrolü' ||
       github.event_name == 'workflow_dispatch' && 'Elle başlatılan yayın işlemi' ||
       github.event.created && 'İlk tam yayın' || 'İş akışı değişikliği • otomatik tarama yapılmaz' }}
 on:
@@ -9,9 +10,14 @@ on:
     paths: ['.github/workflows/sync.yml']
   schedule:
     # Saatlik hedef :17, kaçırılan çalışmaları yakalamak için :47.
-    - cron: '17,47 * * * *'
+    - cron: '17 * * * *'
+    - cron: '47 * * * *'
   workflow_dispatch:
     inputs:
+      fallback:
+        description: Cloudflare yedeği (ENABLE_SYNC ayarına uyar)
+        type: boolean
+        default: false
       mode:
         type: choice
         options: [auto, full, delta]
@@ -38,9 +44,11 @@ jobs:
     if: >-
       github.ref_type == 'branch' &&
       github.ref_name == github.event.repository.default_branch &&
-      (github.event_name == 'workflow_dispatch' ||
+      ((github.event_name == 'workflow_dispatch' && !inputs.fallback) ||
        (vars.ENABLE_SYNC != 'false' &&
-        (github.event_name == 'schedule' || github.event.created == true)))
+        (github.event_name == 'schedule' || github.event.created == true ||
+         (github.event_name == 'workflow_dispatch' && inputs.fallback &&
+          inputs.mode == 'auto' && !inputs.dry_run && !inputs.approve_volume && !inputs.rollback))))
     timeout-minutes: 45
     runs-on: ubuntu-latest
     permissions:

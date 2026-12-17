@@ -1,38 +1,64 @@
-const WORKFLOW_DISPATCH_URL =
-  "https://api.github.com/repos/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml/dispatches";
+const REPO = "https://api.github.com/repos/goktugorgn/ThreatFeed-Hub";
+const WORKFLOW = REPO + "/actions/workflows/sync.yml";
+const MINUTE = 60_000;
 
-export async function dispatchPublication(env, fetcher = fetch) {
-  if (!env.GITHUB_TOKEN) {
-    throw new Error("Required secret GITHUB_TOKEN is not configured");
-  }
+// Bu ön kontrol yalnızca gereksiz çağrıları azaltır. Kesin karar, ortak
+// Actions kilidi alındıktan sonra publish.py ve sync.choose tarafından verilir.
+function fresh(status, now) {
+  const sources = Object.values(status?.sources ?? {});
+  return status?.result === "success" && status.quality === "passed" &&
+    sources.length > 0 && sources.every(source => {
+      const watermark = Date.parse(source?.watermark);
+      const full = Date.parse(source?.full);
+      return source?.status === "healthy" && full <= watermark && watermark <= now &&
+        now - watermark < 55 * MINUTE && now - full < 24 * 60 * MINUTE;
+    });
+}
 
-  const response = await fetcher(WORKFLOW_DISPATCH_URL, {
-    method: "POST",
-    headers: {
-      Accept: "application/vnd.github+json",
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-      "Content-Type": "application/json",
+export async function dispatchPublication(env, fetcher = fetch, now = Date.now()) {
+  if (!env.GITHUB_TOKEN) throw new Error("GITHUB_TOKEN is not configured");
+
+  async function github(url, method = "GET", body) {
+    const headers = {
+      "User-Agent": "threatfeed-hub-scheduler",
       "X-GitHub-Api-Version": "2022-11-28",
-    },
-    body: JSON.stringify({
-      ref: "main",
-      inputs: {
-        mode: "auto",
-        dry_run: false,
-        approve_volume: false,
-      },
-    }),
-  });
-
-  if (!response.ok) {
-    throw new Error(`GitHub workflow dispatch failed with HTTP ${response.status}`);
+      Accept: "application/vnd.github+json",
+    };
+    if (url.startsWith(WORKFLOW + "/")) {
+      headers.Authorization = "Bearer " + env.GITHUB_TOKEN;
+    } else {
+      // Genel metadata isteğine Actions anahtarını ekleme.
+      headers.Accept = "application/vnd.github.raw+json";
+    }
+    if (body) headers["Content-Type"] = "application/json";
+    const response = await fetcher(url, {
+      method, headers, body, redirect: "error", signal: AbortSignal.timeout(15000),
+    });
+    if (!response.ok) throw new Error(`GitHub ${method} HTTP ${response.status}`);
+    if (method === "GET") return response.json();
   }
 
-  console.log("Requested automatic ThreatFeed Hub publication");
+  try {
+    const status = await github(REPO + "/contents/metadata/status.json?ref=feeds");
+    if (fresh(status, now)) return "fresh";
+  } catch {
+    // Önbellek veya genel API kotası yedeği devre dışı bırakmasın.
+    console.warn("Yayın bilgisi okunamadı, güncelliği Actions denetleyecek.");
+  }
+
+  const runs = await github(WORKFLOW + "/runs?branch=main&per_page=100");
+  if (!Array.isArray(runs?.workflow_runs)) throw new Error("Invalid workflow response");
+  if (runs.workflow_runs.some(run => run.status !== "completed")) return "busy";
+
+  await github(WORKFLOW + "/dispatches", "POST", JSON.stringify({
+    ref: "main",
+    inputs: { fallback: true, mode: "auto", dry_run: false, approve_volume: false },
+  }));
+  return "dispatched";
 }
 
 export default {
   async scheduled(_controller, env) {
-    await dispatchPublication(env);
+    console.log("ThreatFeed Hub", await dispatchPublication(env));
   },
 };
