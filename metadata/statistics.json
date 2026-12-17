@@ -1,0 +1,31 @@
+{
+  "added": 511433,
+  "categories": {
+    "c2": 57195,
+    "cyber-attack": 1355,
+    "financial-phishing": 261930,
+    "malware": 76117,
+    "phishing": 114853
+  },
+  "codes": {
+    "BP": "financial-phishing",
+    "CA": "cyber-attack",
+    "MC": "c2",
+    "MD": "malware",
+    "MI": "malware",
+    "MU": "malware",
+    "PH": "phishing"
+  },
+  "filtered": 0,
+  "inventory": 511474,
+  "modified": 0,
+  "published": 511433,
+  "removed": 0,
+  "revision": "421963eb6184493fa1409e0934d3aedd",
+  "total": 511433,
+  "types": {
+    "domain": 485484,
+    "ipv4": 19022,
+    "url": 6927
+  }
+}
