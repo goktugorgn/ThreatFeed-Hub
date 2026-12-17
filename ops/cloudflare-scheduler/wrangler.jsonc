@@ -1,0 +1,9 @@
+{
+  "name": "threatfeed-hub-scheduler",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": false,
+  "triggers": {
+    "crons": ["37 * * * *"]
+  }
+}

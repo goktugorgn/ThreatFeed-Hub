@@ -98,10 +98,16 @@ def test_scheduled_publication_and_duplicate_guard(cfg, api, tmp_path, monkeypat
     assert second != first
     assert json.loads(publish.git("show", second + ":metadata/status.json"))["mode"] == "delta"
     monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    cfg.sources["sgb"].interval_minutes = 55
+    with patch.object(publish, "sync", side_effect=AssertionError("Unexpected sync")):
+        assert run("fresh-dispatch") == second
+    assert output.read_text() == ""
+
     monkeypatch.setenv("DRY_RUN", "true")
     assert run("dry") == second
     assert output.read_text() == ""
     monkeypatch.setenv("DRY_RUN", "false")
+    cfg.sources["sgb"].interval_minutes = 0
     with (
         patch.object(publish, "push", side_effect=Failure("publishing", "failed")),
         pytest.raises(Failure),

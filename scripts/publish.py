@@ -209,14 +209,14 @@ def run(cfg: Settings, base: Path) -> None:
     )
     if (
         parent
-        and os.getenv("GITHUB_EVENT_NAME") == "schedule"
+        and os.getenv("GITHUB_EVENT_NAME") in {"schedule", "workflow_dispatch"}
         and mode == "auto"
         and not dry
         and sources_fresh(root, cfg)
     ):
         message = (
-            "Zamanlayıcı çalıştı. Kaynaklar güncel. API sorgusu, yeni commit ve Pages dağıtımı "
-            "gerekmedi. Mevcut yayın: " + parent
+            "Kaynaklar güncel. API sorgusu, yeni commit ve Pages dağıtımı gerekmedi. Mevcut yayın: "
+            + parent
         )
         print(message)
         with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8") as f:
