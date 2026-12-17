@@ -44,7 +44,7 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 ## 18 Aralık • Full ve Lite kapsam açıklamaları
 
 - README, kurulum ve cihaz rehberleri ile Liste gezgini Full ve Lite kapsamını örnekle açıklıyor. Lite tarihleri son taramanın başlangıcına göre TSİ olarak gösteriliyor. Üretim kuralları değişmedi. 120 Python testi ile yerel Chrome masaüstü ve mobil kontrolleri geçti.
-- Yerel testlerin ardından kullanıcı ana dala gönderim ve Pages doğrulaması istedi. Canlı tarihleri aynı yayının tarama başlangıcıyla karşılaştır.
+- [Ana dal güncellemesi](https://github.com/goktugorgn/ThreatFeed-Hub/commit/1fe6009) ve [yayın](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50180362935) sonrası Pages ve RAW, `e480ac7` ile eşleşti. Dört sekme ve açılır örnek canlıda doğrulandı. 18 Aralık 2026 02.10 TSİ taramasında 90, 180, 365 gün için 19 Eylül 2026, 21 Haziran 2026, 18 Aralık 2025 başlangıçları görüldü. Sonraki yayında aralığın taramanın başlangıcıyla ilerlediğini kontrol et.
 
 ## İlk kontroller
 
