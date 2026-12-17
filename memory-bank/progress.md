@@ -41,15 +41,31 @@ Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzer
 | Kaynak imleci | Önceki tam taramayla aynı. İşlem türü `cached`. |
 | Bağımsız kontrol | Son sürümün 60 dosyası manifestle eşleşti. Eski eşleşme dosyalarda yoktu. Ayrı dizin taramasında Gitleaks bulgu bildirmedi. |
 
+## İlk artımlı senkronizasyon
+
+[17 Aralık 2026 tarihli çalışma](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50013739753) elle `delta` modunda başlatıldı. Hacim onayı verilmedi. SGB tek istekte 26 geçerli kayıt döndürdü. Önceki yayına göre üç alan adı eklendi. Çıkarılan ve değiştirilen gösterge sayısı sıfır. 485.487 alan adı, 19.022 IPv4 ve 6.925 URL ile toplam 511.434 göstergeye ulaşıldı. Önceki listeyle bağımsız küme farkı ve manifestteki 60 dosyanın satır, boyut ve SHA-256 kontrolleri geçti.
+
+| Ölçüm | Sonuç |
+| --- | --- |
+| `feeds` commit | `f666662a8d43c93d37e8abb3d95276ae90c324fe` |
+| Yayın kimliği | `7b426d8acaa740d7b2ee2d3596265033` |
+| Manifest SHA-256 | `c7ee569fd80865e633daa37bb499d09379ba0876780c63d9cdbff8481d08abaa` |
+| Yeni SGB imleci | `2026-12-17T08:48:33.802408+00:00` |
+| Son tam tarama | `2026-12-17T08:16:55.800007+00:00` korundu |
+
+### Canlı panel
+
+[Panel](../README.md#türkçe-panel) GitHub Pages üzerinde etkin. Yukarıdaki taramada hem paket hazırlama hem de dağıtım adımı başarılı oldu. HTTPS yanıtı 200, panel durumu sağlıklı ve yayın kimliği aynıydı. Chrome’da 390 piksel görünüm, manifest özeti ve Sophos IPv4 indirmesi doğrulandı. Envanter durumu ve bütünlük dosyası Pages üzerinden 404 döndürdü. Yerel tarayıcı testi otomatik güncellemeyi, filtrelerin korunmasını ve hata sonrası toparlanmayı kapsıyor.
+
 ## Sıradaki doğrulamalar
 
 | Öncelik | İş ve kabul ölçütü |
 | --- | --- |
-| 1 | İlk zamanlanmış artımlı taramayı izle. Kaynak imleci yalnızca başarıda ilerlemeli. Silme olmayan artımlı taramada önceki kayıtların kaybolmadığını, aynı SHA üzerindeki dosya ve manifest uyumunu denetle. |
+| 1 | İlk zamanlanmış çalışmayı izle. İlk canlı artımlı deneme elle tetiklendi. Kaynak imleci yalnızca başarıda ilerlemeli. Silme olmayan artımlı taramada önceki kayıtların kaybolmadığını, aynı SHA üzerindeki dosya ve manifest uyumunu denetle. |
 | 2 | Günlük tam uzlaştırmayı ve beklenmeyen hacim hata akışını izle. Değişen veri miktarını anlamadan hacim onayı verme. Saatlik görevin gecikmesini gerçek başarısızlıktan ayır. |
 | 3 | Yetkili test ortamında SFOS 22.0 için URL satırını, Pi-hole düz metin alımını, kapasiteyi ve yenilemeyi ölç. Belgelenmemiş uyumluluk etiketini ancak kanıtla değiştir. |
 | 4 | Docker bulunan ortamda imajı derle. Sağlık kontrolü, UID 10001, kalıcı birim ve SIGTERM davranışını kontrol et. Windows yerel kullanımını ayrıca doğrula. |
-| 5 | İstenirse Pages dağıtımı ve genel webhook teslimini ayrı doğrula. Sonraki seçenekler imzalı manifest, disk saklama politikası ve dış güncellik izlemesidir. |
+| 5 | İstenirse genel webhook teslimini ayrıca doğrula. Sonraki seçenekler imzalı manifest, disk saklama politikası ve dış güncellik izlemesidir. |
 
 ## Bilinen işletim sınırları
 

@@ -16,6 +16,12 @@ Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam v
 
 [Son CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535771) Python 3.12 ve 3.14 üzerinde 99’ar testi %96 satır kapsamıyla tamamladı. GitHub Actions test rozeti `main` gönderimlerini izler. [Geliştirme rehberi](development.md) ve [yayın rehberi](github-actions.md) çalıştırma adımlarını içerir.
 
+## İlk artımlı yayın ve GitHub Pages
+
+[İlk canlı artımlı çalışma](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50013739753) 17 Aralık 2026’da elle başlatıldı. 26 geçerli kayıttan üç yeni alan adı eklendi. Silinen veya değişen gösterge olmadı. Toplam 511.434 gösterge, 60 liste ve ilerleyen kaynak imleci önceki sürümle karşılaştırıldı. [Ayrıntılar](../memory-bank/progress.md)
+
+Aynı çalışmada [Türkçe panel](https://goktugorgn.github.io/ThreatFeed-Hub/) otomatik yayımlandı. Chrome’da HTTPS yanıtı, yayın kimliği, manifest, mobil görünüm ve Sophos IPv4 dosyası doğrulandı. Envanter ve bütünlük dosyası Pages üzerinden erişilemedi. Açık sekmenin otomatik yenilenmesi ve geçici bağlantı hatasından dönüşü yerel verilerle sınandı.
+
 ## İlk yerel sürümün ölçümleri
 
 | Kontrol | Gözlenen sonuç |
@@ -45,12 +51,13 @@ Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam v
 - [ ] Yazılı izin kapsamının hedef depo, geçmiş, veri dönüştürme ve dağıtım yöntemini kapsadığını kurum içinde teyit edin. Atıf bilgilerini koruyun.
 - [x] [GitHub Actions](github-actions.md) ile ilk canlı yayını tamamlayın.
 - [x] Tam yayın sonrasında sayıları, dosya özetlerini ve bağımsız bir istemciden RAW erişimini doğrulayın.
-- [ ] Artımlı güncelleme ve günlük uzlaştırmayı izleyin. İstisnaları ve önceki sürüme dönüşü bir test deposunda sınayın.
+- [x] İlk artımlı yayını ve otomatik Pages dağıtımını doğrulayın.
+- [ ] Zamanlanmış çalışmayı ve günlük uzlaştırmayı izleyin. İstisnaları ve önceki sürüme dönüşü bir test deposunda sınayın.
 - [ ] Cihazın firmware, lisans ve kapasitesini [ürün matrisinden](vendors.md) kontrol edin. Önce izleme moduyla doğrulayın.
 - [ ] Güncellik için harici izleme, disk takibi, hata bildirimi ve müdahale sorumlusu belirleyin.
 
 ## Doğrulanmamış alanlar ve sonraki adımlar
 
-Bazı SGB filtrelerinin davranışı canlı ortamda sınanmadı. Değişiklik ve silme imleci ile tek zamanlı görüntü garantisi yoktur. GitHub Actions üzerinde Python 3.12 ve 3.14 sınandı. Pages, gerçek webhook teslimi, fiziksel güvenlik ürünleri ve Windows doğrulanmadı. Docker bu makinede kurulu değildi. Compose YAML sözdizimi incelendi. İmaj derlemesi ve konteyner sağlığı doğrulanmadı.
+Bazı SGB filtrelerinin davranışı canlı ortamda sınanmadı. Değişiklik ve silme imleci ile tek zamanlı görüntü garantisi yoktur. GitHub Actions üzerinde Python 3.12 ve 3.14 sınandı. Gerçek webhook teslimi, fiziksel güvenlik ürünleri ve Windows doğrulanmadı. Docker bu makinede kurulu değildi. Compose YAML sözdizimi incelendi. İmaj derlemesi ve konteyner sağlığı doğrulanmadı.
 
-İlk öncelikler ilk zamanlanmış artımlı taramayı izleme, SFOS 22.0 URL satırı doğrulaması, Pi-hole ayrıştırma testi ve gerçek kota ölçümüdür. Daha sonra imzalı manifest, dışarıdan güncellik alarmı, saklama politikası, daha kapsamlı genel son ek denetimi ve izinleri bağımsız doğrulanmış ek adaptörler değerlendirilebilir.
+Öncelikler saatlik zamanlamanın takibi, SFOS 22.0 URL satırı doğrulaması, Pi-hole ayrıştırma testi ve gerçek kota ölçümüdür. Daha sonra imzalı manifest, dışarıdan güncellik alarmı, saklama politikası, daha kapsamlı genel son ek denetimi ve izinleri bağımsız doğrulanmış ek adaptörler değerlendirilebilir.

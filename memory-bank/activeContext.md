@@ -8,15 +8,17 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 - İlk tam tarama sırasında kaynak sayısı değişti. Sistem eksik yayını engelledi. `3123e01` düzeltmesi ile başlangıç zamanı tüm SGB sayfalarında üst sınır oldu. Sayfa kontrolleri korunuyor.
 - [İkinci tam tarama](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463882) ilk canlı yayını üretti. 17 Aralık 2026 08:29 UTC itibarıyla 512.127 kayıt indirildi, 653 geçersiz kayıt ayrıldı, 511.433 gösterge yayımlandı. [Yayın commit’i](https://github.com/goktugorgn/ThreatFeed-Hub/commit/e26dd01f8843ee370fd92938d69f748a7de48a02) üzerinde 60 dosyanın tümü doğrulandı. [Düzeltmenin CI sonucu](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463833) başarılıdır.
 - Proje hafızası, devir komutu, eklemeli işlem günlüğü ve bütünlük kontrolleri eklendi. Kararların gerekçesi [karar kaydında](decisions.md). [Son güvenlik ve test çalışmasında](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535771) Python 3.12 ve 3.14 için 99’ar test geçti. Kapsam %96.
-- [İlk yayının denetimi](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50011415987) tek bir SGB URL’sinin altı kopyası için uyarı verdi. K11 kararını oku. İlk commit geçmişte kaldı. Eski yayını doğrudan geri yükleme. [Yeniden oluşturulan yayın](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535684) iki URL’yi ayıkladı. Son doğrulanmış `feeds` ucu `4ab03c9`, toplam 511.431 gösterge. Önbellek kullanıldı ve kaynak imleci değişmedi. 60 dosya ve ayrı gizli bilgi taraması doğrulandı.
-- Sıradaki canlı kontrol ilk zamanlanmış artımlı taramadır. Zamanlamayı beklerken ayrıca tam tarama başlatma.
+- [İlk yayının denetimi](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50011415987) tek bir SGB URL’sinin altı kopyası için uyarı verdi. K11 kararını oku. İlk commit geçmişte kaldı. Eski yayını doğrudan geri yükleme. [Yeniden oluşturulan yayın](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50012535684) iki URL’yi ayıkladı. Bu aşamadaki `feeds` ucu `4ab03c9`, toplam 511.431 gösterge. Önbellek kullanıldı ve kaynak imleci değişmedi. 60 dosya ve ayrı gizli bilgi taraması doğrulandı.
+- [İlk canlı artımlı tarama](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50013739753) 17 Aralık 2026 08:48 UTC’de elle başlatıldı. SGB 26 geçerli kayıt döndürdü. Üç alan adı eklendi, silme olmadı. 511.434 gösterge ve 60 dosya doğrulandı. Bu oturumun son doğrulanmış `feeds` ucu `f666662`, yayın kimliği `7b426d8acaa740d7b2ee2d3596265033`.
+- [Canlı panel bağlantısı](../README.md#türkçe-panel) ve [işletim rehberi](../docs/github-actions.md) güncellendi. GitHub Pages etkin. Artımlı çalışmada paket ve dağıtım işleri otomatik geçti. Canlı Chrome kontrolünde kimlik ve manifest eşleşti, mobil görünüm ve Sophos IPv4 dosyası doğrulandı. Görünür sekme yeni sürümü dakikada bir kontrol eder.
+- Sıradaki kontrol ilk zamanlanmış çalışmadır. Son kaynak imlecinden 55 dakika geçmediyse otomatik işlem önbelleği kullanabilir. İşlem türünü ve kaynak imlecini birlikte incele. Ayrıca tam tarama başlatma.
 
 ## İlk kontroller
 
 1. `git status --short --branch`, `git log -3 --oneline`, `python3 scripts/memory.py check` çalıştır. Yerel değişiklikleri incele.
 2. [İş akışı geçmişini](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml) kontrol et. Çalışan bir tarama varsa yenisini başlatma. Başarısızsa yalnızca güvenli hata kategorisini, kayıt sayılarını ve kaynak şemasını incele.
 3. Yayın kimliği, manifest özeti ve örnek RAW dosyalarını aynı Git SHA'sında doğrula. Bağımsız istemciden en yeni durumu kontrol et. Adres içeriklerini sohbet veya hafızaya ekleme.
-4. Sonraki geliştirme için [iş listesine](progress.md) bak. Pages, gerçek cihaz ayarları ve bildirim gönderimleri ayrı kullanıcı kararı gerektirir.
+4. Sonraki geliştirme için [iş listesine](progress.md) bak. Gerçek cihaz ayarları ve bildirim gönderimleri ayrı kullanıcı kararı gerektirir.
 
 ## Devir komutları
 

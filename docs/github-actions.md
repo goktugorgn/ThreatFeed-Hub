@@ -48,7 +48,7 @@ Dağıtım başarısızsa `feeds` dalına yapılmış gönderim geçerliliğini 
 
 ## 5. Geri alma
 
-Zamanlamayı geçici durdurun. `feeds` geçmişinden son sağlam commit'in 40 haneli SHA'sını alın. Yayın iş akışında `rollback` alanına girip denemeyi kapatın. Hedefin mevcut dalın atası olması, kaynakların onaylı ve içeriğin doğrulanabilir olması gerekir. Aynı dosya ağacı yeni commit olarak eklenir. Önceki tarih ve yayın kimliği korunur. Panel eski veriyi güncel saymayabilir. Gerekiyorsa Pages'i tekrar dağıtın. Kök nedeni giderdikten sonra tam tarama ve doğrulama yapın.
+Zamanlamayı geçici durdurun. `feeds` geçmişinden son sağlam commit'in 40 haneli SHA'sını alın. Yayın iş akışında `rollback` alanına girip denemeyi kapatın. Hedefin mevcut dalın atası olması, kaynakların onaylı ve içeriğin doğrulanabilir olması gerekir. Aynı dosya ağacı yeni commit olarak eklenir. Önceki tarih ve yayın kimliği korunur. Panel eski veriyi güncel saymayabilir. Geri alma başarılı olursa panel de otomatik dağıtılır. Kök nedeni giderdikten sonra tam tarama ve doğrulama yapın.
 
 ## Yayın öncesi gizli bilgi kontrolü
 

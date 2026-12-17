@@ -9,7 +9,7 @@
 | Süreç kilitli | Başka bir yazıcının çalışmadığını doğrulayın. Zorla sonlandırılan süreçten kalan boş `var/.sync-lock` dizinini yalnızca bundan eminseniz kaldırın |
 | Bozuk durum | `threatfeed validate` çalıştırın. Auto geçersiz envanterde yeniden tam tarama dener. Yönetilmeyen Git dalı veya güvensiz bağlantı engellenir. Gerekirse [geçmişten geri alın](github-actions.md) |
 | Git gönderimi reddedildi | Yetki, dal koruması ve eşzamanlı güncellemeyi inceleyin. Yeni çalışmayı güncel dal ile başlatın. Geçmişi zorla değiştirmeyin |
-| Panel güncel değil | Kaynak zamanlarına ve Actions geçmişine bakın. Pages elle dağıtılır. Eski Pages kopyasını yeniden yayımlayın. Dosyaları doğrudan file:// üzerinden açmayın |
+| Panel güncel değil | Kaynak zamanlarına ve Actions geçmişine bakın. Senkronizasyon çalışmasında Pages paketleme ve dağıtım işlerini kontrol edin. Son başarılı liste sürümünü gerekirse Paneli yayımla iş akışıyla yeniden dağıtın. Dosyaları doğrudan file:// üzerinden açmayın |
 | Cihaz beklenenden az kayıt yükledi | İndirme kodunu, TXT bağlantısını, lisansı, kotayı, türü ve tüm parçaları karşılaştırın. Engellemeye geçmeden önce farkı açıklayın |
 
 ## Yerel işletim
