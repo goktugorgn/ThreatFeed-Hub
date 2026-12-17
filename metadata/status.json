@@ -6,39 +6,44 @@
   "changed": [
     "feeds/all.txt",
     "feeds/categories/phishing/all.txt",
-    "feeds/categories/phishing/url-hosts.txt",
-    "feeds/categories/phishing/urls.txt",
-    "feeds/url-hosts.txt",
-    "feeds/urls.txt",
-    "feeds/vendors/sophos/full/urls-001.txt"
+    "feeds/categories/phishing/domains.txt",
+    "feeds/domains.txt",
+    "feeds/vendors/sophos/full/domains-003.txt",
+    "feeds/vendors/sophos/full/domains-004.txt",
+    "feeds/vendors/sophos/full/domains-005.txt",
+    "feeds/vendors/sophos/full/domains-006.txt",
+    "feeds/vendors/sophos/full/domains-007.txt",
+    "feeds/vendors/sophos/full/domains-008.txt",
+    "feeds/vendors/sophos/full/domains-009.txt",
+    "feeds/vendors/sophos/full/domains-010.txt"
   ],
-  "duration": 738.783,
-  "finished": "2026-12-17T09:13:04.520901+00:00",
+  "duration": 26.647,
+  "finished": "2026-12-17T11:27:30.697034+00:00",
   "last_error": null,
-  "manifest_id": "805dd575fa24f55326f3dfc96f19671b2ece2fc942a1d7e32dc196939411bd2c",
-  "mode": "full",
+  "manifest_id": "d874076a5691d270a123e921f592cd6d57da24b1575c9a46b67e86abc2e1fe49",
+  "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "c870f67ce06c438bb6427f22020f0ec9",
+  "revision": "d434466732e64f109664399f8d1b4414",
   "sources": {
     "sgb": {
-      "delta": "2026-12-17T08:48:33.802408+00:00",
-      "downloaded": 512130,
+      "delta": "2026-12-17T11:27:04.050016+00:00",
+      "downloaded": 48,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-17T09:00:45.737828+00:00",
-      "invalid": 653,
-      "mode": "full",
-      "requests": 104,
+      "invalid": 0,
+      "mode": "delta",
+      "requests": 1,
       "status": "healthy",
-      "total": 511477,
-      "valid": 511477,
-      "watermark": "2026-12-17T09:00:45.737828+00:00"
+      "total": 511499,
+      "valid": 48,
+      "watermark": "2026-12-17T11:27:04.050016+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-17T09:00:45.737828+00:00",
+  "started": "2026-12-17T11:27:04.050016+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun."
   ]
