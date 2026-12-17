@@ -230,7 +230,7 @@ function overview() {
   $("actions").hidden = !s.repository;
   if (s.repository)
     $("actions").href =
-      "https://github.com/" + s.repository + "/actions/workflows/sync.yml";
+      "https://github.com/" + s.repository + "/actions?query=branch%3Amain";
   trend();
 }
 function trend() {
