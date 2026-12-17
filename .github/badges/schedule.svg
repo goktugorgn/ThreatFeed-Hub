@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="24" viewBox="0 0 105 24" role="img" aria-label="Yayın Saatlik">
+  <title>Yayın Saatlik</title>
+  <rect width="105" height="24" rx="4" fill="#0E6876"/>
+  <path d="M4 0H47v24H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z" fill="#1B2B3B"/>
+  <g fill="#fff" font-family="Verdana, Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="23.5" y="16">Yayın</text>
+    <text x="76" y="16" font-weight="bold">Saatlik</text>
+  </g>
+</svg>

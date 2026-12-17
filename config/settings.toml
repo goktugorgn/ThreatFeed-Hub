@@ -1,0 +1,48 @@
+project = "ThreatFeed Hub"
+output = "var"
+state = "inventory"
+branch = "feeds"
+level = "INFO"
+full_hours = 24
+overlap_hours = 6
+max_records = 2000000
+max_bytes = 90000000
+min_valid = 1
+max_drop = 0.25
+max_growth = 0.50
+max_invalid = 0.02
+special_ips = false
+include_url_hosts = false
+allowlist = true
+denylist = true
+min_prefix4 = 16
+min_prefix6 = 32
+dashboard = true
+stale_hours = 3
+webhook_host = ""
+
+[sources.sgb]
+enabled = true
+adapter = "sgb"
+endpoint = "https://siberguvenlik.gov.tr/api/address/index"
+terms = "https://siberguvenlik.gov.tr/yasal-uyarilar"
+redistribution = true
+types = ["domain","ipv4","ipv6","ipv4-cidr","ipv6-cidr","url"]
+min_records = 100000
+max_records = 2000000
+page_size = 5000
+max_response = 8388608
+timeout = 30
+retries = 3
+delay = 1.0
+backoff = 2.0
+interval_minutes = 55
+date_filter = true
+
+[vendors.sophos]
+profiles = ["full"]
+records = 50000
+bytes = 8000000
+shards = 64
+critical = 9
+confidence = 90

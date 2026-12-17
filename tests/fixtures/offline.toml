@@ -1,0 +1,13 @@
+project = "ThreatFeed Hub • Yerel test"
+output = "var/offline"
+special_ips = true
+
+[sources.ornek]
+adapter = "file"
+endpoint = "offline.txt"
+terms = "Yalnızca yerel test"
+enabled = true
+interval_minutes = 0
+
+[vendors.sophos]
+profiles = ["full"]

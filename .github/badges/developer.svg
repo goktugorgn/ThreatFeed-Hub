@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="24" viewBox="0 0 161 24" role="img" aria-label="Geliştirici Göktuğ Örgün">
+  <title>Geliştirici Göktuğ Örgün</title>
+  <rect width="161" height="24" rx="4" fill="#3D506F"/>
+  <path d="M4 0H66v24H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z" fill="#1B2B3B"/>
+  <g fill="#fff" font-family="Verdana, Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="33" y="16">Geliştirici</text>
+    <text x="113.5" y="16" font-weight="bold">Göktuğ Örgün</text>
+  </g>
+</svg>

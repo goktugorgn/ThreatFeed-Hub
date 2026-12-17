@@ -1,0 +1,7 @@
+one.example.org
+two.example.net
+192.0.2.1
+2001:db8::5
+198.51.100.0/24
+2001:db8:1::/48
+https://three.example.org/Aa

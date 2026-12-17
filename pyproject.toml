@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "threatfeed-hub"
+version = "0.1.0"
+description = "Doğrulamalı tehdit listeleri ve statik yönetim paneli"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["idna==3.22"]
+
+[project.scripts]
+threatfeed = "threatfeed.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/threatfeed"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/media/icon.png" = "threatfeed/web/icon.png"
+
+[tool.pytest.ini_options]
+pythonpath = ["src","."]
+testpaths = ["tests"]
+
+[tool.ruff]
+extend-exclude = [".dev","var"]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/config/settings.toml","/config/allowlist/README.md","/config/denylist/README.md","/scripts","/tests","/docs","/.github","/requirements*.txt","/README*.md","/CONTRIBUTING.md","/SECURITY.md","/CHANGELOG.md","/Dockerfile","/compose.yaml","/.dockerignore","/.env.example","/.pre-commit-config.yaml","/.gitignore"]

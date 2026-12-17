@@ -1,0 +1,200 @@
+import os
+from pathlib import Path
+
+import pytest
+from conftest import row
+
+from threatfeed.config import Source, Vendor
+from threatfeed.models import Failure
+from threatfeed.network import Client
+from threatfeed.publishing import lock, read, validate
+from threatfeed.sync import sync
+
+
+def root(cfg):
+    return Path(cfg.output) / "current"
+
+
+def test_full_delta_reconcile_and_dry(cfg, api):
+    first = sync(cfg)
+    assert first["mode"] == "full" and first["sources"]["sgb"]["requests"] == 3
+    f = root(cfg) / "feeds/domains.txt"
+    before = f.stat().st_ino
+    assert not sync(cfg, "full")["changed"]
+    assert before == f.stat().st_ino
+    initial = root(cfg).resolve()
+    api[:] = [row(5)]
+    assert sync(cfg, "delta", dry=True)["statistics"]["total"] == 5
+    assert root(cfg).resolve() == initial
+    report = sync(cfg)
+    assert report["mode"] == "delta" and report["statistics"]["added"] == 1
+    assert len(f.read_text().splitlines()) == 5
+    api.clear()
+    assert sync(cfg, "delta")["statistics"]["total"] == 5
+    api.extend(row(i) for i in range(1, 5))
+    api[0]["desc"] = "MC"
+    stats = sync(cfg, "full")["statistics"]
+    assert stats["removed"] == stats["modified"] == 1
+    assert stats["categories"] == {"c2": 1, "phishing": 3}
+    assert len(read(root(cfg) / "metadata/history.json")["points"]) == 5
+    assert validate(root(cfg).resolve(), cfg)["statistics"] == stats
+
+
+@pytest.mark.parametrize(
+    "damage",
+    [
+        "empty",
+        "duplicate",
+        "malformed",
+        "large",
+        "small",
+        "bad",
+        "partial",
+        "drift",
+        "disk",
+        "schema",
+    ],
+)
+def test_preserve(cfg, api, damage, monkeypatch):
+    sync(cfg)
+    before = root(cfg).resolve()
+    state = (before / "inventory/state.json").read_bytes()
+    previous = Client.get
+
+    def broken(self, path):
+        result = previous(self, path)
+        if result["page"] == 1:
+            if damage == "partial":
+                result["models"].pop()
+            if damage == "drift":
+                result["totalCount"] += 1
+            if damage == "schema":
+                del result["count"]
+        return result
+
+    monkeypatch.setattr(Client, "get", broken)
+    if damage == "empty":
+        api.clear()
+    elif damage == "duplicate":
+        api[-1] = api[0]
+    elif damage == "malformed":
+        del api[-1]["url"]
+    elif damage == "large":
+        api.extend(row(i) for i in range(5, 20))
+    elif damage == "small":
+        del api[1:]
+    elif damage == "bad":
+        api[0]["url"] = "invalid"
+    elif damage == "disk":
+        monkeypatch.setattr(
+            os, "replace", lambda *args: (_ for _ in ()).throw(OSError("disk full"))
+        )
+    with pytest.raises((Failure, OSError)):
+        sync(cfg, "full", approve=damage not in {"small", "large"})
+    assert root(cfg).resolve() == before
+    assert state == (before / "inventory/state.json").read_bytes()
+    validate(before, cfg)
+    if damage in {"small", "large"}:
+        assert sync(cfg, "full", approve=True)["warnings"]
+
+
+def test_policy_and_provenance(cfg, api):
+    cfg.sources["local"] = Source("file", "private.txt", "owned", enabled=True)
+    (cfg.folder / "private.txt").write_text(
+        "h1.example.org\nh1.example.org\n192.0.2.1\n192.0.2.0/24\n2001:db8::1\n"
+    )
+    api.extend(
+        [
+            row(6, "url", "https://h2.example.org/Bad"),
+            row(7, "url", "site.example.net/Path"),
+            row(8, value="h1.example.org", code="BP"),
+            row(9, value="h3.example.org", code="../../foo"),
+        ]
+    )
+    allow = cfg.folder / "allowlist"
+    deny = cfg.folder / "denylist"
+    allow.mkdir()
+    deny.mkdir()
+    (allow / "domains.txt").write_text("H2.example.org\n*.safe.example.org")
+    (allow / "ipv4.txt").write_text("192.0.2.1")
+    (deny / "domains.txt").write_text("h2.example.org\na.safe.example.org\nh5.example.org")
+    r = sync(cfg)
+    assert r["statistics"]["filtered"] == 5
+    assert len(list((Path(cfg.output) / "private").glob("*.jsonl"))) == 1
+    base = root(cfg) / "feeds"
+    for path in base.rglob("*.txt"):
+        text = path.read_text()
+        assert not any(k in text for k in ["h2.example", "safe.example", "192.0.2."])
+    assert "site.example.net" not in (base / "domains.txt").read_text()
+    assert (base / "url-hosts.txt").read_text() == "site.example.net\n"
+    assert "h5.example.org" in (base / "all.txt").read_text()
+    assert (base / "categories/financial-phishing/domains.txt").read_text() == "h1.example.org\n"
+    api[:] = [row(2), row(3), row(4)]
+    sync(cfg, "full", source="sgb", approve=True)
+    assert "h1.example.org" in (base / "domains.txt").read_text()
+    assert not any("allowlist" in p.name for p in root(cfg).rglob("*"))
+
+
+def test_state_checksum_recovery_and_lock(cfg, api):
+    sync(cfg)
+    (root(cfg) / "inventory/state.json").write_text("{}")
+    assert sync(cfg)["mode"] == "full"
+    (root(cfg) / "feeds/domains.txt").write_bytes(b"bad\r\n")
+    with pytest.raises(Failure):
+        validate(root(cfg).resolve(), cfg)
+    assert sync(cfg, approve=True)["mode"] == "full"
+    with lock(Path(cfg.output)), pytest.raises(Failure):
+        sync(cfg)
+
+
+def test_vendor(cfg, api):
+    cfg.vendors["sophos"] = Vendor(
+        ["full", "phishing", "critical", "high-confidence", "custom"], records=2, categories=["PH"]
+    )
+    api[3]["criticality_level"] = 10
+    api.append(row(5, "ip6", "2001:db8::2"))
+    r = sync(cfg)
+    assert r["warnings"]
+    vendor = root(cfg) / "feeds/vendors/sophos"
+    assert not (vendor / "full/ipv6-001.txt").exists()
+    assert (vendor / "critical/domains-001.txt").read_text() == "h4.example.org\n"
+    assert (vendor / "full/domains-001.txt").read_text().startswith("h4.")
+    assert not (vendor / "high-confidence/domains-001.txt").read_text()
+    cfg.vendors["sophos"].shards = 1
+    with pytest.raises(Failure):
+        sync(cfg, "full", approve=True)
+
+
+def test_redistribution(cfg, api, monkeypatch):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    with pytest.raises(Failure):
+        sync(cfg)
+    assert sync(cfg, dry=True)["publication"] == "dry-run"
+
+
+def test_combined_domains(cfg, api):
+    cfg.include_url_hosts = True
+    api.extend(
+        [row(9, "url", "https://path.example.org/One"), row(10, "url", "https://192.0.2.1/A")]
+    )
+    sync(cfg)
+    assert (root(cfg) / "feeds/url-hosts.txt").read_text() == "path.example.org\n"
+    assert "path.example.org" in (root(cfg) / "feeds/domains.txt").read_text()
+    cfg.include_url_hosts = False
+    sync(cfg, approve=True)
+    assert "path.example.org" not in (root(cfg) / "feeds/domains.txt").read_text()
+
+
+def test_symlink_escape(cfg, api, tmp_path):
+    path = Path(cfg.output)
+    path.mkdir()
+    (path / "current").symlink_to(tmp_path, target_is_directory=True)
+    with pytest.raises(Failure):
+        sync(cfg)
+
+
+def test_bad_id_on_invalid_row(cfg, api):
+    cfg.max_invalid = 0.5
+    api.append(row(2, value="invalid"))
+    with pytest.raises(Failure, match="kimliği"):
+        sync(cfg, "full", approve=True)

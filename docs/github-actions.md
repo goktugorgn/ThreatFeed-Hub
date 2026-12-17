@@ -1,0 +1,45 @@
+# GitHub Actions ile kurulum ve işletim
+
+## 1. Depoyu hazırlayın
+
+1. GitHub'da **New repository** ile boş bir depo açın. Ağ cihazı anonim olarak RAW dosyalarını okuyacaksa depo herkese açık olmalıdır. Böyle bir depoda envanter, geçmiş ve geri alınmış kayıtlar da herkese görünür. Yalnızca izin kapsamındaki verileri yükleyin.
+2. Bu sürümde kaynak ve zamanlama açıktır. Boş depoda `main` dalını yayın iş akışıyla birlikte oluşturan ilk gönderim, otomatik tam tarama ve yayın başlatır. Sonraki gönderimler bu taramayı tekrarlamaz. Önce deneme yapmak için ilk gönderimden önce **Settings → Secrets and variables → Actions → Variables → New repository variable** altında `ENABLE_SYNC` değerini geçici olarak `false` yapabilirsiniz. Değişken yoksa veya değeri `true` ise zamanlama çalışır.
+3. Kodunuzu `main` dalına aktarın. Proje kökünde `.github/workflows`, `config` ve `src` görünmelidir. Bir üst dizini yüklemeyin. Yerel olarak başlıyorsanız boş depo için şu adımları kendi GitHub adresinizle uygulayın. Uzak gönderimden önce dosya listesini inceleyin.
+
+```bash
+git init -b main
+git add .
+git diff --cached --stat
+git commit -m "ThreatFeed Hub kurulumu"
+git remote add origin https://github.com/KURUM/DEPO.git
+git push -u origin main
+```
+
+4. **Settings → Actions → General** altında GitHub tarafından sağlanan eylemlere izin verin. Varsayılan token iznini salt okunur tutun. Yalnızca yayın görevi `contents: write` ister. Kuruluş kısıtlarının ve dal kurallarının otomasyonun `feeds` dalına yazmasına izin verdiğini doğrulayın. Kişisel token veya PR onay yetkisi gerekmez. [GitHub izinleri](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository)
+5. `main` ve yayın dalına yazabilen kullanıcıları sınırlandırın. İş akışı, ayar ve bağımlılık değişiklikleri için inceleme isteyin. Varsayılan dalı ve yayın dalını birbirinden ayrı tutun. Önceden `feeds` dalı oluşturmayın.
+6. SGB anahtar istemez. İsteğe bağlı bildirimler için **Settings → Secrets and variables → Actions → Secrets → New repository secret** altında `THREATFEED_WEBHOOK` saklayın. [Ayarlar](configuration.md) içindeki hedef alan adını da belirtin.
+
+## 2. İlk doğrulama ve yayın
+
+İlk gönderimden sonra **Actions → Tehdit listelerini yayımla** ekranını kontrol edin. Otomatik tam tarama başladıysa bitmesini bekleyin. Başarılı bir ilk yayın varsa aynı taramayı tekrar başlatmanız gerekmez. Aşağıdaki manuel adımları otomatik başlangıcı kapattıysanız veya iş akışını var olan dala eklediyseniz uygulayın.
+
+**Actions → Tehdit listelerini yayımla → Run workflow** ekranında varsayılan dalı seçin. `mode=full`, `dry_run=true`, `approve_volume=false` ve boş `rollback` ile başlatın. Özet ekranında kaynak kayıt sayısı, geçersiz oranı, parça adedi ve değişiklikleri kontrol edin. Denemede dal oluşmaz. Canlı yayın için aynı işlemi deneme seçeneğini kaldırarak çalıştırın. Bu yeni bir tarama yapar.
+
+GitHub geçici bir Ubuntu makinesi başlatır. `GITHUB_TOKEN` checkout adımında kullanılır. Kod, ayrı bir Git dizin indeksi ile hedef dalı okur. İlk yayın bağımsız bir kök commit oluşturur. Sonrakiler son commit'i ebeveyn alır. Başka bir işlem dalı değiştirdiyse yayın durur. Geçici gönderim hatalarında üç deneme yapılır. Force push yoktur. Başarısız bir işlem son başarılı dalı değiştirmez. Ağ kopması halinde uzak dalın gerçekten hangi commit'e işaret ettiğini kontrol edin.
+
+**Code** ekranında `feeds` dalına geçin. `metadata/status.json`, `metadata/manifest.json`, `metadata/checksums.sha256` ve seçilen listeyi inceleyin. Kayıt sayısı, ürün kapasitesi ve lisansı uygunsa RAW düğmesinin bağlantısını alın. `/blob/` içeren GitHub arayüz bağlantısı liste adresi olamaz. Özel depoda URL içine token koymayın.
+
+## 3. Otomasyon, güncellik ve sınırlar
+
+- Geçici olarak duraklattıysanız `ENABLE_SYNC` değişkenini `true` yapın. Her saat UTC 17. dakikada `auto` çalışır. [GitHub zamanlaması](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows) gecikebilir. 45 dakika görev sınırı ve ortak eşzamanlılık grubu vardır. Hiç başlamayan görev bildirim gönderemez. Dış izleme ile `metadata/metrics.json` içindeki başarı zamanını ve `status.json` içindeki en eski kaynak zamanını kontrol edin.
+- RAW yanıtı önbellekten gelebilir. Sabit bir önbellek süresine güvenmeyin. Aynı dala ait ayrı istekler farklı yayınlar görebilir. Tutarlılık gereken istemci Git commit SHA'sını bir kez çözüp URL'deki ilk `feeds` yerine SHA koymalı, aynı SHA'dan manifest ve TXT indirmeli ve SHA-256 değerlerini denetlemelidir. Paneldeki yayın kimliği Git SHA'sından ayrıdır.
+- [GitHub tek dosya sınırı](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) 100 MiB üzerindeki normal Git dosyalarını engeller. Varsayılan TXT üst sınırı 90.000.000 bayttır. Sık güncellenen büyük bir envanterde depo geçmişini, [Actions kotalarını](https://docs.github.com/en/actions/reference/limits) ve trafiği izleyin. RAW hizmetinin kesin teslim süresi yoktur. Yüksek trafikte yetkili bir dağıtım sunucusu planlayın.
+- PR iş akışı salt okunur çalışır. CI test ve derlemeye ek olarak güvenlik denetimini çağırır. Güvenlik akışı pazartesileri UTC 04.31'de de çalışır. [checkout](https://github.com/actions/checkout/releases/tag/v7.0.1), [setup-python](https://github.com/actions/setup-python/releases/tag/v7.1.0), [upload-pages-artifact](https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.1) ve [deploy-pages](https://github.com/actions/deploy-pages/releases/tag/v5.0.1) sürüm commit'lerine sabitlendi.
+
+## 4. İsteğe bağlı GitHub Pages
+
+[Settings → Pages → Source → GitHub Actions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) seçin. İlk başarılı yayından sonra **Actions → Paneli yayımla → Run workflow** çalıştırın. Yalnızca panel, genel metadata ve TXT dosyaları yüklenir. Dağıtım görevi `pages: write` ve `id-token: write` alır. Bu ayrı ve elle başlatılan bir anlık görüntüdür. Yeni yayınları göstermek için yeniden çalıştırın. `feeds` dalındaki panel her başarılı senkronizasyonda güncellenir.
+
+## 5. Geri alma
+
+Zamanlamayı geçici durdurun. `feeds` geçmişinden son sağlam commit'in 40 haneli SHA'sını alın. Yayın iş akışında `rollback` alanına girip denemeyi kapatın. Hedefin mevcut dalın atası olması, kaynakların onaylı ve içeriğin doğrulanabilir olması gerekir. Aynı dosya ağacı yeni commit olarak eklenir. Önceki tarih ve yayın kimliği korunur. Panel eski veriyi güncel saymayabilir. Gerekiyorsa Pages'i tekrar dağıtın. Kök nedeni giderdikten sonra tam tarama ve doğrulama yapın.

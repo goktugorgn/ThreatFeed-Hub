@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!src/
+!src/media/
+!src/media/icon.png
+src/media/baner.jpeg
+!src/threatfeed/
+!src/threatfeed/**
+!config/
+!config/settings.toml
+config/allowlist/
+config/denylist/
+config/private*
+**/__pycache__/

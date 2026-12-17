@@ -1,0 +1,15 @@
+.venv/
+.dev/
+__pycache__/
+.*_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.env
+var/
+config/allowlist/*.txt
+config/denylist/*.txt
+config/private*
+.DS_Store

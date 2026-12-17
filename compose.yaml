@@ -1,0 +1,18 @@
+services:
+  hub:
+    build: .
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 45m
+    environment:
+      THREATFEED_WEBHOOK: ${THREATFEED_WEBHOOK:-}
+    volumes:
+      - ./config:/app/config:ro
+      - releases:/app/var
+    tmpfs:
+      - /tmp
+volumes:
+  releases:

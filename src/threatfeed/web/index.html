@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>ThreatFeed Hub</title>
+    <link rel="icon" type="image/png" href="icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#overview">
+          <img src="icon.png" alt="" width="40" height="40" />
+          <span id="brand">ThreatFeed Hub</span>
+        </a>
+        <nav>
+          <a href="#overview">Genel bakış</a
+          ><a href="#explorer">Liste gezgini</a
+          ><a href="#health">Sistem sağlığı</a>
+        </nav>
+        <div class="tools">
+          <span id="healthBadge" class="badge">Bilinmiyor</span
+          ><button
+            id="theme"
+            title="Temayı değiştir"
+            aria-label="Temayı değiştir"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <div>
+          <h1 id="title">Tehditlere genel bakış</h1>
+          <p id="subtitle">Yayın bilgileri yükleniyor…</p>
+        </div>
+        <button id="refresh">Yenile</button>
+      </div>
+      <div id="notice" role="status" hidden></div>
+      <section id="overview" hidden>
+        <div id="cards"></div>
+        <div class="grid">
+          <article>
+            <h2>Gösterge dağılımı</h2>
+            <div id="distribution"></div>
+          </article>
+          <article>
+            <h2>Tehdit kategorileri</h2>
+            <div id="categories"></div>
+          </article>
+        </div>
+        <div class="grid wide">
+          <article>
+            <div class="row">
+              <h2>Zaman içindeki değişim</h2>
+              <select id="period" aria-label="Zaman aralığı">
+                <option value="1">24 saat</option>
+                <option value="7" selected>7 gün</option>
+                <option value="30">30 gün</option>
+              </select>
+            </div>
+            <div id="series">
+              <button data-key="total">Envanter</button
+              ><button data-key="growth">Büyüme</button
+              ><button data-key="changes">Eklenen / silinen</button
+              ><button data-key="duration">Süre</button>
+            </div>
+            <div id="trend"></div>
+          </article>
+          <article>
+            <h2>Yayın bilgileri</h2>
+            <div id="release"></div>
+          </article>
+        </div>
+        <article>
+          <h2>Kaynaklara göre kayıt sayısı</h2>
+          <div id="sourceBars"></div>
+        </article>
+      </section>
+      <section id="explorer" hidden>
+        <div id="filters">
+          <input
+            id="query"
+            type="search"
+            placeholder="Listelerde ara…"
+            aria-label="Listelerde ara"
+          /><select id="category" aria-label="Kategori"></select
+          ><select id="indicator" aria-label="Gösterge türü"></select
+          ><select id="vendor" aria-label="Ürün"></select
+          ><label
+            ><input id="empty" type="checkbox" /> Boş listeleri göster</label
+          >
+        </div>
+        <article>
+          <div class="row">
+            <h2 id="matches"></h2>
+            <span id="feedback" role="status"></span>
+          </div>
+          <div id="list"></div>
+          <div class="row pager">
+            <button id="prev">Önceki</button><span id="page"></span
+            ><button id="next">Sonraki</button>
+          </div>
+        </article>
+      </section>
+      <section id="health" hidden>
+        <div class="grid">
+          <article>
+            <h2>Son yayın kontrolü</h2>
+            <div id="details"></div>
+          </article>
+          <article>
+            <h2>Kaynak bağlantıları</h2>
+            <div id="sources"></div>
+          </article>
+        </div>
+        <article>
+          <h2>Uyarılar ve hatalar</h2>
+          <div id="errors"></div>
+          <a id="actions" hidden target="_blank" rel="noopener noreferrer"
+            >İş akışı geçmişini aç ↗</a
+          >
+        </article>
+      </section>
+      <footer>ThreatFeed Hub <span id="revision"></span></footer>
+    </main>
+  </body>
+</html>
