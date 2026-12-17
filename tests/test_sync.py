@@ -198,3 +198,22 @@ def test_bad_id_on_invalid_row(cfg, api):
     api.append(row(2, value="invalid"))
     with pytest.raises(Failure, match="kimliği"):
         sync(cfg, "full", approve=True)
+
+
+def test_fixed_snapshot_time(cfg, api, monkeypatch):
+    from urllib.parse import parse_qs, urlsplit
+
+    from threatfeed.sources.sgb import SGBSource
+
+    get = Client.get
+    requests = []
+
+    def capture(self, path):
+        requests.append(parse_qs(urlsplit(path).query))
+        return get(self, path)
+
+    monkeypatch.setattr(Client, "get", capture)
+    adapter = SGBSource("sgb", cfg.sources["sgb"], "2026-12-17T11:16:30.123+03:00", False)
+    assert len(list(adapter.fetch(None))) == len(api)
+    assert [q["page"][0] for q in requests] == ["1", "2", "1"]
+    assert all(q["date_lte"] == ["2026-12-17 08:16:30"] for q in requests)

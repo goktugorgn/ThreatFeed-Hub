@@ -1,5 +1,5 @@
 from collections.abc import Iterator
-from datetime import datetime
+from datetime import UTC, datetime
 from typing import Any
 from urllib.parse import urlencode
 
@@ -23,6 +23,11 @@ class SGBSource:
     def page(self, number: int, since: datetime | None) -> dict[str, Any]:
         size = self.cfg.page_size
         params = {"page": str(number), "per-page": str(size)}
+        if self.cfg.date_filter:
+            # Keep one upper bound across pages, retries and the first-page recheck.
+            params["date_lte"] = (
+                datetime.fromisoformat(self.now).astimezone(UTC).strftime("%Y-%m-%d %H:%M:%S")
+            )
         if since:
             params["date_gte"] = since.date().isoformat()
         data = self.client.get("/api/address/index?" + urlencode(params))
@@ -86,7 +91,8 @@ class SGBSource:
             page = first if number == 1 else self.page(number, since)
             require(
                 page["totalCount"] == first["totalCount"],
-                "Tarama sırasında kayıt sayısı değişti",
+                f"Tarama sırasında kayıt sayısı değişti (sayfa {number}, "
+                f"{first['totalCount']} → {page['totalCount']})",
                 "pagination",
             )
             for item in page["models"]:
