@@ -55,7 +55,7 @@ Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzer
 
 ### Canlı panel
 
-[Panel](../README.md#türkçe-panel) GitHub Pages üzerinde etkin. Yukarıdaki taramada hem paket hazırlama hem de dağıtım adımı başarılı oldu. HTTPS yanıtı 200, panel durumu sağlıklı ve yayın kimliği aynıydı. Chrome’da 390 piksel görünüm, manifest özeti ve Sophos IPv4 indirmesi doğrulandı. Envanter durumu ve bütünlük dosyası Pages üzerinden 404 döndürdü. Yerel tarayıcı testi otomatik güncellemeyi, filtrelerin korunmasını ve hata sonrası toparlanmayı kapsıyor.
+[Panel](../README.md#dashboard) GitHub Pages üzerinde etkin. Yukarıdaki taramada hem paket hazırlama hem de dağıtım adımı başarılı oldu. HTTPS yanıtı 200, panel durumu sağlıklı ve yayın kimliği aynıydı. Chrome’da 390 piksel görünüm, manifest özeti ve Sophos IPv4 indirmesi doğrulandı. Envanter durumu ve bütünlük dosyası Pages üzerinden 404 döndürdü. Yerel tarayıcı testi otomatik güncellemeyi, filtrelerin korunmasını ve hata sonrası toparlanmayı kapsıyor.
 
 ## SGB URL’lerinin geri alınması
 

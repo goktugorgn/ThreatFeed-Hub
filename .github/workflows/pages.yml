@@ -9,6 +9,8 @@ concurrency:
 jobs:
   package:
     if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    outputs:
+      counts: ${{ steps.summary.outputs.counts }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -25,6 +27,9 @@ jobs:
           PYTHONPATH: src
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           PAGES_DIR: public
+      - id: summary
+        name: Doğrulanan paketten Dashboard sayaçlarını al
+        run: python scripts/readme_dashboard.py export >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: public
@@ -41,3 +46,27 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+  readme:
+    needs: [package, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Yalnızca değişen Dashboard sayaçlarını kaydet
+        env:
+          COUNTS: ${{ needs.package.outputs.counts }}
+        run: |
+          printf '%s\n' "$COUNTS" | python3 scripts/readme_dashboard.py update
+          if git diff --quiet -- README.md; then
+            echo "Dashboard sayaçları güncel."
+            exit 0
+          fi
+          git diff --check -- README.md
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Dashboard sayaçlarını güncelle' -- README.md
+          git push origin HEAD

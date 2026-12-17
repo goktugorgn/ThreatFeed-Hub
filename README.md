@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://goktugorgn.github.io/ThreatFeed-Hub/"><strong>Canlı panel</strong></a> ·
+  <a href="#dashboard"><strong>Dashboard</strong></a> ·
   <a href="README.tr.md">Hızlı başlangıç</a> ·
   <a href="docs/github-actions.md">GitHub Actions</a> ·
   <a href="#tehdit-listeleri">Liste adresleri</a> ·
@@ -39,19 +39,53 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
 | Güvenlik duvarına liste bağlamak | [Ürününüzün desteklediği türleri ve sınırları inceleyin](docs/vendors.md) |
 | Özel engeller veya istisnalar eklemek | [İzin ve engel listelerini düzenleyin](docs/configuration.md) |
 
-## Türkçe panel
+## Dashboard
 
-[Canlı panel](https://goktugorgn.github.io/ThreatFeed-Hub/) her başarılı liste yayınının ardından otomatik güncellenir. Açık sekme dakikada bir yeni yayın olup olmadığını kontrol eder.
-
-**Genel bakış** ekranında gösterge dağılımını ve son yayını inceleyin. **Liste gezgini** üzerinden ürün, kategori ve türe göre filtreleyin. Dosyayı indirebilir, SHA-256 değerini kontrol edebilir veya RAW adresini kopyalayabilirsiniz.
-
-[![ThreatFeed Hub panelinde gösterge dağılımı, tehdit kategorileri ve yayın bilgileri](docs/images/panel.png)](docs/images/panel.png)
-
-<p align="center">
-  <sub>Örnek verilerle oluşturulan panel</sub> ·
-  <a href="docs/images/panel-mobil.png">Mobil görünüm</a> ·
-  <a href="docs/github-actions.md">GitHub Pages kurulumu</a>
-</p>
+<table>
+  <tr>
+    <th colspan="4" align="center">
+      <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#overview">Canlı Dashboard ↗</a>
+      &nbsp; · &nbsp;
+      <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#explorer">Liste gezgini</a>
+      &nbsp; · &nbsp;
+      <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#health">Sistem sağlığı</a>
+    </th>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><sub>Toplam gösterge</sub><br><strong><!-- tfh:total -->511.436</strong></td>
+    <td align="center" width="25%"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->485.487</strong></td>
+    <td align="center" width="25%"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.022</strong></td>
+    <td align="center" width="25%"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
+  </tr>
+  <tr>
+    <td colspan="4">
+      <details>
+        <summary><strong>Tehdit kategorileri</strong></summary>
+        <table>
+          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->261.930</strong></td></tr>
+          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->114.856</strong></td></tr>
+          <tr><td>Zararlı yazılım</td><td align="right"><strong><!-- tfh:malware -->76.117</strong></td></tr>
+          <tr><td>Komuta ve kontrol</td><td align="right"><strong><!-- tfh:c2 -->57.195</strong></td></tr>
+          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.355</strong></td></tr>
+        </table>
+        <sub>Bir gösterge birden fazla kategoride yer alabilir.</sub>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4">
+      <details>
+        <summary><strong>Ağlar ve IPv6</strong></summary>
+        <p>IPv4 CIDR &nbsp; <strong><!-- tfh:ipv4-cidr -->0</strong> &nbsp; · &nbsp; IPv6 &nbsp; <strong><!-- tfh:ipv6 -->0</strong> &nbsp; · &nbsp; IPv6 CIDR &nbsp; <strong><!-- tfh:ipv6-cidr -->0</strong></p>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">
+      <sub>Başarılı dağıtımdan sonra otomatik güncellenir &nbsp; · &nbsp; <a href="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml">Çalışma geçmişi</a> &nbsp; · &nbsp; <a href="https://goktugorgn.github.io/ThreatFeed-Hub/metadata/status.json">Yayın bilgileri</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## Yerel kurulum
 

@@ -46,6 +46,12 @@ Açık ve görünür sekme dakikada bir, arka plandaki sekme yeniden görünür 
 
 Dağıtım başarısızsa `feeds` dalına yapılmış gönderim geçerliliğini korur. **Actions → Paneli yayımla → Run workflow** ile son sürümü yeniden dağıtın. Tam taramayı tekrarlamak gerekmez. Paneldeki yayın kimliği ile aynı dalın `metadata/status.json` dosyasındaki `revision` alanının ilk 12 karakterini karşılaştırın.
 
+### README’deki Dashboard
+
+[Dashboard](../README.md#dashboard) son başarılı dağıtımın sayılarını GitHub tablosunda gösterir. GitHub README içinde iframe ve betik çalıştırmaya izin vermediğinden filtreler ve grafikler [canlı Dashboard](https://goktugorgn.github.io/ThreatFeed-Hub/) üzerinde açılır. Kategoriler ve ağlar README içinde genişletilebilir.
+
+Paketleme işi doğrulanmış istatistiklerden yalnızca sayısal sayaçları çıkarır. Dağıtım tamamlanınca ayrı `readme` işi varsayılan dalın güncel README dosyasındaki `tfh` işaretlerinin yanındaki sayıları günceller. Bu iş `contents: write` kullanır. Sayılar aynıysa commit oluşmaz. Değiştiyse bot yalnızca README dosyasını gönderir. Hatalı sayaç veya eksik işaret varsa işlem durur. Zorlamalı gönderim yapılmaz. Dal koruması gönderimi engellerse Pages yayını geçerliliğini korur.
+
 ## 5. Geri alma
 
 Zamanlamayı geçici durdurun. `feeds` geçmişinden son sağlam commit'in 40 haneli SHA'sını alın. Yayın iş akışında `rollback` alanına girip denemeyi kapatın. Hedefin mevcut dalın atası olması, kaynakların onaylı ve içeriğin doğrulanabilir olması gerekir. Aynı dosya ağacı yeni commit olarak eklenir. Önceki tarih ve yayın kimliği korunur. Panel eski veriyi güncel saymayabilir. Geri alma başarılı olursa panel de otomatik dağıtılır. Kök nedeni giderdikten sonra tam tarama ve doğrulama yapın.

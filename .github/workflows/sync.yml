@@ -58,7 +58,7 @@ jobs:
     needs: sync
     if: needs.sync.result == 'success' && inputs.dry_run != true
     permissions:
-      contents: read
+      contents: write
       pages: write
       id-token: write
     uses: ./.github/workflows/pages.yml
