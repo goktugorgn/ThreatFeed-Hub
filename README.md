@@ -70,7 +70,7 @@ Windows PowerShell’de sanal ortamı `.venv\Scripts\Activate.ps1` ile etkinleş
 `check-api` iki kayıtla bağlantıyı ve yanıt şemasını denetler. Tehdit adreslerini ekrana yazmaz. İlk tam tarama ise tüm sayfaları indirir.
 
 > [!IMPORTANT]
-> Bu kurulumda SGB kaynağı ve saatlik yayın açıktır. Proje sahibi yeniden dağıtım izni olduğunu bildirmiştir. Başka bir kurulumda [SGB’nin yazılı izin ve kaynak gösterme koşullarını](https://siberguvenlik.gov.tr/yasal-uyarilar) kontrol edin. MIT lisansı yazılımı ve belgelerini kapsar. Tehdit verileri kendi kullanım koşullarına tabidir.
+> Bu kurulumda SGB kaynağı ve saatlik yayın açıktır. Başka bir kurulumda [SGB’nin yazılı izin ve kaynak gösterme koşullarını](https://siberguvenlik.gov.tr/yasal-uyarilar) kontrol edin. MIT lisansı yazılımı ve belgelerini kapsar. Tehdit verileri kendi kullanım koşullarına tabidir.
 
 ```bash
 threatfeed sync --mode full
