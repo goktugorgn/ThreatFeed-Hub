@@ -46,3 +46,45 @@ bytes = 8000000
 shards = 64
 critical = 9
 confidence = 90
+
+[vendors.fortigate]
+profiles = ["full"]
+records = 100000
+bytes = 8000000
+shards = 32
+
+[vendors.paloalto]
+profiles = ["full"]
+records = 100000
+bytes = 8000000
+shards = 16
+
+[vendors.watchguard]
+profiles = ["full"]
+records = 50000
+bytes = 1500000
+shards = 32
+
+[vendors.opnsense]
+profiles = ["full"]
+records = 50000
+bytes = 4000000
+shards = 32
+
+[vendors.pfsense]
+profiles = ["full"]
+records = 100000
+bytes = 8000000
+shards = 32
+
+[vendors.adguard]
+profiles = ["full"]
+records = 1000000
+bytes = 50000000
+shards = 16
+
+[vendors.pihole]
+profiles = ["full"]
+records = 1000000
+bytes = 50000000
+shards = 16

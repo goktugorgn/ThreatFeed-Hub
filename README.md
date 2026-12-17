@@ -163,7 +163,7 @@ https://raw.githubusercontent.com/KURUM/DEPO/feeds/feeds/categories/phishing/dom
 https://raw.githubusercontent.com/KURUM/DEPO/feeds/feeds/vendors/sophos/full/ipv4-001.txt
 ```
 
-**Sophos Firewall** profili varsayılan olarak açıktır. FortiGate, Palo Alto, WatchGuard, OPNsense, pfSense, AdGuard Home ve Pi-hole profilleri isteğe bağlıdır. Fiziksel cihaz testleri yapılmadı. Sophos URL sözdizimi ve Pi-hole düz metin uyumu için [doğrulama sınırlarını inceleyin](docs/vendors.md).
+**Sophos Firewall**, **FortiGate**, **Palo Alto**, **WatchGuard**, **OPNsense**, **pfSense**, **AdGuard Home** ve **Pi-hole** profilleri `feeds/vendors/<ürün>/full/` altında varsayılan olarak açıktır ve her biri kendi dosya boyutu ile satır sınırlarına göre parçalanır. Fiziksel cihaz testleri yapılmadı. Sophos URL sözdizimi, ürün sınırları ve Pi-hole düz metin uyumu için [doğrulama sınırlarını inceleyin](docs/vendors.md).
 
 ## Senkronizasyon nasıl çalışır?
 
