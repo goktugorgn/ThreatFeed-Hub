@@ -31,8 +31,9 @@ export async function dispatchPublication(env, fetcher = fetch, now = Date.now()
       headers.Accept = "application/vnd.github.raw+json";
     }
     if (body) headers["Content-Type"] = "application/json";
+    // Workers yalnızca manual ve follow kabul eder. 3xx yanıtları aşağıda reddedilir.
     const response = await fetcher(url, {
-      method, headers, body, redirect: "error", signal: AbortSignal.timeout(15000),
+      method, headers, body, redirect: "manual", signal: AbortSignal.timeout(15000),
     });
     if (!response.ok) throw new Error(`GitHub ${method} HTTP ${response.status}`);
     if (method === "GET") return response.json();

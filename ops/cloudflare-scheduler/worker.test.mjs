@@ -16,7 +16,7 @@ async function check(status, runs, expected, postStatus = 204) {
   const calls = [];
   const result = await dispatchPublication(env, async (url, init) => {
     calls.push(init.method);
-    assert.equal(init.redirect, "error");
+    assert.equal(init.redirect, "manual");
     assert.ok(init.headers["User-Agent"]);
     if (url.endsWith("/contents/metadata/status.json?ref=feeds")) {
       assert.equal(init.headers.Authorization, undefined);
@@ -71,6 +71,22 @@ test("yetki veya iş listesi hatasında ikinci istekle yayını zorlamaz", async
   await assert.rejects(check(stale, undefined, "dispatched"), /Invalid workflow response/);
   await assert.rejects(check(stale, [], "dispatched", 403), /POST HTTP 403/);
   await assert.rejects(dispatchPublication(env, async () => ({ ok: false, status: 401 })), /GET HTTP 401/);
+});
+
+test("Workers yönlendirmeyi izlemez ve 3xx yanıtını başarılı saymaz", async () => {
+  for (const method of ["GET", "POST"]) {
+    const methods = [];
+    await assert.rejects(dispatchPublication(env, async (url, init) => {
+      const request = new Request(url, init);
+      assert.equal(request.redirect, "manual");
+      assert.equal(new URL(request.url).origin, "https://api.github.com");
+      methods.push(request.method);
+      if (methods.length === 1) return Response.json(stale);
+      if (request.method === method) return Response.redirect("https://example.invalid/", 307);
+      return Response.json({ workflow_runs: [] });
+    }, now), new RegExp(`GitHub ${method} HTTP 307`));
+    assert.deepEqual(methods, method === "GET" ? ["GET", "GET"] : ["GET", "GET", "POST"]);
+  }
 });
 
 test("ön kontrol süreleri ve cron üretim ayarlarıyla uyumlu", () => {

@@ -25,6 +25,8 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 - 17 Aralık 2026 itibarıyla iki CI çalışmasında bakımcı onayı beklendiği GitHub arayüzünde görüldü. Yalnızca bu çalışmalar onaylandı. [50061968018](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50061968018) ve [50062366639](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50062366639) başarıyla bitti. Depo değişkeni tanımlı değil. Yayın akışı etkin ancak zamanlama sorgusu sıfır olay döndürdü. Worker ayrı bir workflow_dispatch üretir ve GitHub schedule olayının yokluğunu açıklamaz. GitHub tarafındaki kesin neden bilinmiyor.
 - K18 için 118 çevrimdışı Python testi, altı Worker testi, actionlint, Ruff ve mypy geçti. İki tetikleme sırası da sınandı. Uzak CI, Worker kurulumu ve canlı yayın doğrulaması bekliyor.
 
+- `48091c1` için [CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50067366005) geçti. Worker üretime dağıtıldı ve saatlik 57. dakika kaydı doğrulandı. 17 Aralık 2026 14.57 UTC çağrısı Workers'ın desteklemediği `redirect: "error"` nedeniyle GitHub isteğinden önce durdu. GitHub zamanlama sorgusu hâlâ boş ve son yayın `e72f41c`. Workers uyumlu `manual` seçeneği yönlendirmeyi izlemez. 3xx yanıtlar reddedilir. Yedi Worker ve 118 Python testi geçti. Düzeltilen sürümün canlı doğrulaması bekliyor.
+
 ## İlk kontroller
 
 1. `git status --short --branch`, `git log -3 --oneline`, `python3 scripts/memory.py check` çalıştır. Yerel değişiklikleri incele.
