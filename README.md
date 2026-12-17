@@ -89,7 +89,7 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
   </tr>
   <tr>
     <td colspan="3" align="center">
-      <sub>Başarılı dağıtımdan sonra otomatik güncellenir &nbsp; · &nbsp; <a href="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml">Çalışma geçmişi</a> &nbsp; · &nbsp; <a href="https://goktugorgn.github.io/ThreatFeed-Hub/metadata/status.json">Yayın bilgileri</a></sub>
+      <sub>Başarılı dağıtımdan sonra otomatik güncellenir &nbsp; · &nbsp; <a href="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/hourly.yml">Saat başı</a> &nbsp; · &nbsp; <a href="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml">Yedek ve elle başlatılan işler</a> &nbsp; · &nbsp; <a href="https://goktugorgn.github.io/ThreatFeed-Hub/metadata/status.json">Yayın bilgileri</a></sub>
     </td>
   </tr>
 </table>

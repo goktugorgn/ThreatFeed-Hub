@@ -27,6 +27,8 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 
 - `48091c1` için [CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50067366005) geçti. Worker üretime dağıtıldı ve saatlik 57. dakika kaydı doğrulandı. 17 Aralık 2026 14.57 UTC çağrısı Workers'ın desteklemediği `redirect: "error"` nedeniyle GitHub isteğinden önce durdu. GitHub zamanlama sorgusu hâlâ boş ve son yayın `e72f41c`. Workers uyumlu `manual` seçeneği yönlendirmeyi izlemez. 3xx yanıtlar reddedilir. Yedi Worker ve 118 Python testi geçti. Düzeltilen sürümün canlı doğrulaması bekliyor.
 
+- [Worker düzeltmesinin CI çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50085129819) ve [K19 CI çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50086168334) geçti. 17 Aralık 2026 15.16 UTC itibarıyla GitHub saat başı için ayrı [hourly.yml](../.github/workflows/hourly.yml) kaydı oluşturdu. Ortak [sync.yml](../.github/workflows/sync.yml) aynı kilit ile çalışır. Worker güncellendi, Cloudflare panelinde yarım saat doğrulandı. Canlı kontrol sonuçları ayrıca kaydedilecek.
+
 ## İlk kontroller
 
 1. `git status --short --branch`, `git log -3 --oneline`, `python3 scripts/memory.py check` çalıştır. Yerel değişiklikleri incele.
