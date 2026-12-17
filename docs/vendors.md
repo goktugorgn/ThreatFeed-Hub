@@ -17,6 +17,10 @@ Tabloda yer almayan kayıt ve dosya boyutu sınırları, yorum ve joker kurallar
 
 ## Lite Feed
 
+**Tam (Full)** profilinde tarih sınırı yoktur. Kaynağın hâlen sunduğu ve cihazın desteklediği kayıtlar yıllar önce yayımlanmış olabilir. **Lite 365** son 365 günle sınırlıdır.
+
+Lite için SGB’nin kaydı yayımladığı tarih esas alınır. Örneğin 200 gün önce yayımlanan bir IPv4 adresini bugün tekrar indirsek bile bu adres yalnızca 365 günlük Lite listesine ve tam listeye girer. Kaynakta kaldığı sürece 365 günü geçtiğinde de tam listede kalabilir. Yayın tarihi tek başına tehdidin bugün etkin veya etkisiz olduğunu göstermez.
+
 Tam set cihazın kapasitesini aşıyorsa [Liste gezgini → Lite Feed](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer/lite) bölümünde cihazınızı seçin. Önce 90 günlük kayıt sayısını ve boyutu kontrol edin. Kapasite uygunsa 180 veya 365 güne genişletin. Dönemler iç içedir. Aynı tür için tek bir dönem seçin. Daha eski tehditler kapsam dışında kalır. Dosya büyüklüğü yeni kayıtlarla değişebilir.
 
 | Ürün | Lite türleri |

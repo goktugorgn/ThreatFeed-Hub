@@ -41,6 +41,11 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 - Lite kapsamı sekiz ürün, 33 set ve 34 dosya. Alan adı ve IPv4 sayıları 90 gün için 15.604 ve 3.552, 180 gün için 30.045 ve 4.432, 365 gün için 58.285 ve 5.958. Sophos 365 günlük alan adı dosyaları 50.000 ve 8.285 satır. Tüm setlerin kapsamı aynı envanterden bağımsız hesaplandı. Pages ve RAW üzerindeki tüm Lite dosyalarının satır, bayt ve SHA-256 değerleri eşleşti. README sayaçları `030144a` ile güncellendi.
 - Safari ilk açılışta önceki arayüzü önbellekten gösterdi. Önbelleği atlayarak yenileme sonrası dört sekme ve üç dönem doğrulandı. Sonraki otomatik yayında dosya sayısı ve parça değişimlerini yeni manifestle karşılaştır.
 
+## 18 Aralık • Full ve Lite kapsam açıklamaları
+
+- README, kurulum ve cihaz rehberleri ile Liste gezgini Full ve Lite kapsamını örnekle açıklıyor. Lite tarihleri son taramanın başlangıcına göre TSİ olarak gösteriliyor. Üretim kuralları değişmedi. 120 Python testi ile yerel Chrome masaüstü ve mobil kontrolleri geçti.
+- Yerel testlerin ardından kullanıcı ana dala gönderim ve Pages doğrulaması istedi. Canlı tarihleri aynı yayının tarama başlangıcıyla karşılaştır.
+
 ## İlk kontroller
 
 1. `git status --short --branch`, `git log -3 --oneline`, `python3 scripts/memory.py check` çalıştır. Yerel değişiklikleri incele.

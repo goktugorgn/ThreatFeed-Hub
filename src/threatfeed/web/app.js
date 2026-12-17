@@ -536,6 +536,15 @@ function updateOptions() {
   $("category").hidden = group !== "categories";
   $("vendor").hidden = !["devices", "lite"].includes(group);
   $("liteOptions").hidden = group !== "lite";
+  $("scopeText").textContent = {
+    general:
+      "Genel listelerde tarih sınırı yoktur. Kaynağın yıllar önce yayımladığı kayıtlar da yer alabilir.",
+    categories:
+      "Kategoriler kayıtları tehdit türüne göre ayırır. Tarih sınırı yoktur.",
+    devices:
+      "Tam liste (Full) 365 günle sınırlı değildir. Cihazınızın kapasitesi yetmiyorsa Lite Feed’i seçin.",
+    lite: "Lite yalnızca seçilen dönemde kaynakta yayımlanan alan adlarını ve IPv4 adreslerini içerir. Tam listede (Full) tarih sınırı yoktur.",
+  }[group];
   filterOptions(
     "category",
     current.map((f) => f.category),
@@ -557,7 +566,24 @@ function updateOptions() {
 }
 const searchKey = (s) =>
   s.toLowerCase().replaceAll("ı", "i").replaceAll("\u0307", "");
+const rangeDate = new Intl.DateTimeFormat("tr-TR", {
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
+  timeZone: "Europe/Istanbul",
+});
 function explorer() {
+  if (group === "lite") {
+    const end = Date.parse(statusData.started);
+    $("liteRange").textContent = Number.isFinite(end)
+      ? rangeDate.format(end - days * 86400000) +
+        " – " +
+        rangeDate.format(end) +
+        " (TSİ)"
+      : "";
+  }
   for (const b of $("windows").children)
     b.setAttribute("aria-pressed", Number(b.value) === days);
   const query = searchKey($("query").value.trim());

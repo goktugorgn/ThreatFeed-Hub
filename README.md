@@ -99,6 +99,10 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
 
 [Dashboard → Liste gezgini](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer) üzerinden ihtiyacınıza uygun listeyi veya cihaz setini seçin.
 
+**Tam liste (Full) 365 günle sınırlı değildir.** Kaynağın sunduğu ve kontrollerden geçen kayıtlar arasından seçtiğiniz türe ve cihaza uyanların tamamını içerir. Yıllar önce yayımlanmış kayıtlar da listede olabilir.
+
+**Lite Feed** aynı veriyi kaynakta yayımlandığı tarihe göre süzer. Cihazınızın kapasitesi sınırlıysa tek bir dönem seçin. Örneğin 120 gün önce yayımlanmış bir alan adı 180 ve 365 günlük listelerde yer alır, 90 günlük listede yer almaz. Her güncellemede dönem ileri kayar. Kayıt tarihi, tehdidin bugün hâlâ etkin olup olmadığını göstermez.
+
 | İhtiyaç | Nereden ulaşırım? |
 |---|---|
 | Alan adı, IP, ağ veya URL listesi | [Genel listeler](https://goktugorgn.github.io/ThreatFeed-Hub/#explorer) bölümünde gösterge türünü seçin. |

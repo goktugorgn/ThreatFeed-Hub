@@ -402,9 +402,23 @@ article {
   gap: 16px;
   margin-bottom: 16px;
 }
-#liteOptions p {
-  margin: 0;
+#liteRange {
+  color: var(--muted);
   font-size: 13px;
+  font-weight: 500;
+}
+#scopeHelp {
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+#scopeHelp summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 5px;
+}
+#scopeHelp details p {
+  max-width: 90ch;
 }
 #windows {
   gap: 5px;

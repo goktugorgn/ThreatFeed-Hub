@@ -89,6 +89,10 @@ with (
         page.screenshot(path="var/mobile.png", full_page=False)
         page.click("text=Liste gezgini")
         page.set_viewport_size({"width": 1360, "height": 980})
+        assert "tarih sınırı yoktur" in page.inner_text("#scopeText")
+        page.click("#scopeHelp summary")
+        assert "120 gün" in page.inner_text("#scopeHelp details")
+        page.click("#scopeHelp summary")
         page.screenshot(path="var/explorer.png")
         page.fill("#query", "liste-yok")
         assert "bulunamadı" in page.inner_text("#list")
@@ -110,6 +114,7 @@ with (
         page.click('[data-group="devices"]')
         page.wait_for_selector('[data-group="devices"][aria-pressed="true"]')
         page.select_option("#vendor", "fortigate")
+        assert "365 günle sınırlı değildir" in page.inner_text("#scopeText")
         page.fill("#query", "domains-002")
         assert page.locator(".parts .feed").count() == 3
         page.click(".parts > .row .copy")
@@ -123,7 +128,13 @@ with (
         page.wait_for_selector('[data-group="lite"][aria-pressed="true"]')
         assert page.input_value("#vendor") == "fortigate"
         assert page.locator(".feed").count() == 2
+        assert "kaynakta yayımlanan" in page.inner_text("#scopeText")
+        first_range = page.inner_text("#liteRange")
+        assert first_range.endswith("(TSİ)")
         page.click("#windows button[value='180']")
+        second_range = page.inner_text("#liteRange")
+        assert second_range != first_range
+        assert first_range.split(" – ")[1] == second_range.split(" – ")[1]
         page.locator(".feed summary").first.click()
         assert "SHA-256" in page.locator(".feed details").first.inner_text()
         assert "/lite-180d/" in page.locator(".feed details").first.inner_text()
