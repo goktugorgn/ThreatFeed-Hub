@@ -70,6 +70,10 @@ Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzer
 | Eklenen / silinen / değiştirilen | 2 / 0 / 0 |
 | SGB imleci | `2026-12-17T09:00:45.737828+00:00` |
 
+## GitHub README Dashboard özeti
+
+[İlk kontrol](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50019721650) ve [Pages yeniden dağıtımı](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50019757778) başarılı. Bu yeniden dağıtım zaten doğrulanmış paketle elle başlatıldı. README sayılarını değiştirecek fark bulunmadı. Özet yalnızca sayısal verileri kullanır. Açılır ayrıntılar ve canlı Dashboard bağlantıları GitHub üzerinde sınandı. Satır dışındaki kullanıcı düzenlemelerini koruma, bozuk sayaç ve işaretler, sayılar değişmediğinde aynı içerik üretme testleri [test dosyasında](../tests/test_readme_dashboard.py) bulunur.
+
 ## Sıradaki doğrulamalar
 
 | Öncelik | İş ve kabul ölçütü |

@@ -41,24 +41,27 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
 
 ## Dashboard
 
+<div align="center">
 <table>
   <tr>
-    <th colspan="4" align="center">
+    <th colspan="3" align="center">
       <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#overview">Canlı Dashboard ↗</a>
       &nbsp; · &nbsp;
       <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#explorer">Liste gezgini</a>
       &nbsp; · &nbsp;
-      <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#health">Sistem sağlığı</a>
+      <a href="https://goktugorgn.github.io/ThreatFeed-Hub/#health">Sistem&nbsp;sağlığı</a>
     </th>
   </tr>
   <tr>
-    <td align="center" width="25%"><sub>Toplam gösterge</sub><br><strong><!-- tfh:total -->511.436</strong></td>
-    <td align="center" width="25%"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->485.487</strong></td>
-    <td align="center" width="25%"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.022</strong></td>
-    <td align="center" width="25%"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
+    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->511.436</strong></td>
   </tr>
   <tr>
-    <td colspan="4">
+    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->485.487</strong></td>
+    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.022</strong></td>
+    <td align="center" width="300"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="left">
       <details>
         <summary><strong>Tehdit kategorileri</strong></summary>
         <table>
@@ -73,19 +76,24 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
     </td>
   </tr>
   <tr>
-    <td colspan="4">
+    <td colspan="3" align="left">
       <details>
         <summary><strong>Ağlar ve IPv6</strong></summary>
-        <p>IPv4 CIDR &nbsp; <strong><!-- tfh:ipv4-cidr -->0</strong> &nbsp; · &nbsp; IPv6 &nbsp; <strong><!-- tfh:ipv6 -->0</strong> &nbsp; · &nbsp; IPv6 CIDR &nbsp; <strong><!-- tfh:ipv6-cidr -->0</strong></p>
+        <table>
+          <tr><td>IPv4 CIDR</td><td align="right"><strong><!-- tfh:ipv4-cidr -->0</strong></td></tr>
+          <tr><td>IPv6</td><td align="right"><strong><!-- tfh:ipv6 -->0</strong></td></tr>
+          <tr><td>IPv6 CIDR</td><td align="right"><strong><!-- tfh:ipv6-cidr -->0</strong></td></tr>
+        </table>
       </details>
     </td>
   </tr>
   <tr>
-    <td colspan="4" align="center">
+    <td colspan="3" align="center">
       <sub>Başarılı dağıtımdan sonra otomatik güncellenir &nbsp; · &nbsp; <a href="https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml">Çalışma geçmişi</a> &nbsp; · &nbsp; <a href="https://goktugorgn.github.io/ThreatFeed-Hub/metadata/status.json">Yayın bilgileri</a></sub>
     </td>
   </tr>
 </table>
+</div>
 
 ## Yerel kurulum
 
