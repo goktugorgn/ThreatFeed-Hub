@@ -39,12 +39,17 @@ export async function dispatchPublication(env, fetcher = fetch, now = Date.now()
     if (method === "GET") return response.json();
   }
 
-  try {
-    const status = await github(REPO + "/contents/metadata/status.json?ref=feeds");
-    if (fresh(status, now)) return "fresh";
-  } catch {
-    // Önbellek veya genel API kotası yedeği devre dışı bırakmasın.
-    console.warn("Yayın bilgisi okunamadı, güncelliği Actions denetleyecek.");
+  const metadata = [
+    "https://raw.githubusercontent.com/goktugorgn/ThreatFeed-Hub/feeds/metadata/status.json",
+    REPO + "/contents/metadata/status.json?ref=feeds",
+  ];
+  for (const url of metadata) {
+    try {
+      if (fresh(await github(url), now)) return "fresh";
+      break;
+    } catch {
+      console.warn("Yayın bilgisi okunamadı", new URL(url).hostname);
+    }
   }
 
   const runs = await github(REPO + "/actions/runs?branch=main&per_page=100");

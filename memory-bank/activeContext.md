@@ -29,6 +29,9 @@ ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında 
 
 - [Worker düzeltmesinin CI çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50085129819) ve [K19 CI çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50086168334) geçti. 17 Aralık 2026 15.16 UTC itibarıyla GitHub saat başı için ayrı [hourly.yml](../.github/workflows/hourly.yml) kaydı oluşturdu. Ortak [sync.yml](../.github/workflows/sync.yml) aynı kilit ile çalışır. Worker güncellendi, Cloudflare panelinde yarım saat doğrulandı. Canlı kontrol sonuçları ayrıca kaydedilecek.
 
+- 17 Aralık 2026 15.24 UTC’de kullanıcı onaylı geçici Cloudflare cron kaydı [canlı yedek çalışmasını](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50087925259) başlattı. 15.19 çağrısı gözlenmedi. SGB artımlı taramada 212 kayıt döndürdü. 164 yeni gösterge eklendi, silme ve geçersiz kayıt yok. [Yayın](https://github.com/goktugorgn/ThreatFeed-Hub/commit/36fa4601a7b3bafb293029fccb47b8e3fc49eb74) kimliği `6f7e94322de44629bdea9c5bb89aaf4c`, toplam 511.622. Sekiz ürün dahil 86 dosyada SHA-256, satır ve boyut doğrulandı. Dağıtım sürerken önceki panel görüldü. Tamamlanınca Pages ve RAW kimlikleri, manifest özetleri ve sayaçlar eşleşti. README bot commit’i `9840346`. Geçici kural kaldırıldı. Tek kalıcı Worker kuralı `30 * * * *`. GitHub kuralı `0 * * * *`.
+- İlk başarılı çağrıda genel API üzerinden durum okunamadı. Worker güncellik için önce RAW, ardından genel API kullanacak şekilde dağıtıldı. Sekiz Worker testi geçti. GitHub’ın kendi zamanlayıcısında henüz başarılı çalışma kanıtı yok. Sonraki kontrolde [saatlik akışı](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/hourly.yml) ve [yedek çağrıları](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml) ayrı incele.
+
 ## İlk kontroller
 
 1. `git status --short --branch`, `git log -3 --oneline`, `python3 scripts/memory.py check` çalıştır. Yerel değişiklikleri incele.

@@ -18,7 +18,8 @@ async function check(status, runs, expected, postStatus = 204) {
     calls.push(init.method);
     assert.equal(init.redirect, "manual");
     assert.ok(init.headers["User-Agent"]);
-    if (url.endsWith("/contents/metadata/status.json?ref=feeds")) {
+    if (url.endsWith("/contents/metadata/status.json?ref=feeds") ||
+        url === "https://raw.githubusercontent.com/goktugorgn/ThreatFeed-Hub/feeds/metadata/status.json") {
       assert.equal(init.headers.Authorization, undefined);
       return status === null ? { ok: false, status: 503 } : ok(status);
     }
@@ -36,6 +37,7 @@ async function check(status, runs, expected, postStatus = 204) {
     return { ok: postStatus < 300, status: postStatus };
   }, now);
   assert.equal(result, expected);
+  if (status === null) assert.equal(calls.shift(), "GET");
   assert.deepEqual(calls, {
     fresh: ["GET"], busy: ["GET", "GET"], dispatched: ["GET", "GET", "POST"],
   }[expected]);
@@ -44,6 +46,18 @@ async function check(status, runs, expected, postStatus = 204) {
 test("sağlıklı yayın için Actions çağrısı yapılmaz", async () => {
   await check(fresh, [], "fresh");
   await check({ ...fresh, sources: { sgb: { ...source, watermark: ago(54) } } }, [], "fresh");
+});
+
+test("RAW hatasında genel API ile güncel yayın doğrulanır, anahtar taşınmaz", async () => {
+  const hosts = [];
+  const result = await dispatchPublication(env, async (url, init) => {
+    hosts.push(new URL(url).hostname);
+    assert.equal(init.headers.Authorization, undefined);
+    if (hosts.length === 1) return new Response(null, { status: 503 });
+    return Response.json(fresh);
+  }, now);
+  assert.deepEqual(hosts, ["raw.githubusercontent.com", "api.github.com"]);
+  assert.equal(result, "fresh");
 });
 
 test("kuyruktaki veya süren işin yerine yedek başlatılmaz", async () => {
@@ -82,7 +96,7 @@ test("Workers yönlendirmeyi izlemez ve 3xx yanıtını başarılı saymaz", asy
     await assert.rejects(dispatchPublication(env, async (url, init) => {
       const request = new Request(url, init);
       assert.equal(request.redirect, "manual");
-      assert.equal(new URL(request.url).origin, "https://api.github.com");
+      assert.equal(new URL(request.url).hostname, methods.length ? "api.github.com" : "raw.githubusercontent.com");
       methods.push(request.method);
       if (methods.length === 1) return Response.json(stale);
       if (request.method === method) return Response.redirect("https://example.invalid/", 307);
