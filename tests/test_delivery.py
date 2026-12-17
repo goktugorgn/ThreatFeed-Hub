@@ -20,6 +20,8 @@ def test_git_delivery(cfg, api, tmp_path, monkeypatch):
     publish.git("remote", "add", "origin", str(tmp_path / "receiver"))
     monkeypatch.setenv("DEFAULT_BRANCH", "main")
     monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(tmp_path / "summary"))
+    output = tmp_path / "outputs"
+    monkeypatch.setenv("GITHUB_OUTPUT", str(output))
     monkeypatch.setenv("MODE", "full")
     monkeypatch.setenv("DRY_RUN", "false")
     monkeypatch.setenv("ROLLBACK", "")
@@ -32,13 +34,16 @@ def test_git_delivery(cfg, api, tmp_path, monkeypatch):
         return publish.remote("refs/heads/feeds")
 
     a = run("first")
+    assert output.read_text() == "published=true\n"
     assert publish.git("show", a + ":feeds/domains.txt").startswith("h1.")
     api[0]["url"] = "replace.example.org"
     b = run("second")
     assert a != b
     assert "replace.example.org" in publish.git("show", b + ":feeds/domains.txt")
     monkeypatch.setenv("ROLLBACK", a)
+    output.write_text("")
     c = run("third")
+    assert output.read_text() == "published=true\n"
     assert publish.git("rev-parse", c + "^") == b
     assert publish.git("rev-parse", a + "^{tree}") == publish.git("rev-parse", c + "^{tree}")
     assert not (local / "feeds").exists()
@@ -49,6 +54,70 @@ def test_git_delivery(cfg, api, tmp_path, monkeypatch):
     icon = Path(__file__).resolve().parents[1] / "src/media/icon.png"
     assert (tmp_path / "public/icon.png").read_bytes() == icon.read_bytes()
     assert not (tmp_path / "public/inventory").exists()
+
+
+def test_scheduled_publication_and_duplicate_guard(cfg, api, tmp_path, monkeypatch):
+    local = tmp_path / "code"
+    local.mkdir()
+    monkeypatch.chdir(local)
+    publish.git("init", "-b", "main")
+    publish.git("init", "--bare", str(tmp_path / "remote"))
+    publish.git("remote", "add", "origin", str(tmp_path / "remote"))
+    summary = tmp_path / "summary"
+    output = tmp_path / "outputs"
+    for key, value in {
+        "DEFAULT_BRANCH": "main",
+        "GITHUB_EVENT_NAME": "schedule",
+        "GITHUB_STEP_SUMMARY": str(summary),
+        "GITHUB_OUTPUT": str(output),
+        "MODE": "",
+        "DRY_RUN": "",
+        "ROLLBACK": "",
+    }.items():
+        monkeypatch.setenv(key, value)
+    cfg.sources["sgb"].redistribution = True
+    cfg.sources["sgb"].interval_minutes = 55
+
+    def run(name):
+        output.write_text("")
+        folder = tmp_path / name
+        folder.mkdir()
+        publish.run(cfg, folder)
+        return publish.remote("refs/heads/feeds")
+
+    first = run("new")
+    assert output.read_text() == "published=true\n"
+    with patch.object(publish, "sync", side_effect=AssertionError("Unexpected sync")):
+        assert run("fresh") == first
+    assert output.read_text() == ""
+    assert "Kaynaklar güncel" in summary.read_text()
+
+    cfg.sources["sgb"].interval_minutes = 0
+    second = run("due")
+    assert output.read_text() == "published=true\n"
+    assert second != first
+    assert json.loads(publish.git("show", second + ":metadata/status.json"))["mode"] == "delta"
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    monkeypatch.setenv("DRY_RUN", "true")
+    assert run("dry") == second
+    assert output.read_text() == ""
+    monkeypatch.setenv("DRY_RUN", "false")
+    with (
+        patch.object(publish, "push", side_effect=Failure("publishing", "failed")),
+        pytest.raises(Failure),
+    ):
+        run("failed")
+    assert output.read_text() == ""
+
+
+def test_schedule_guard_rechecks_invalid_state_and_changed_source(cfg, api, tmp_path):
+    cfg.sources["sgb"].interval_minutes = 55
+    assert not publish.sources_fresh(tmp_path, cfg)
+    publish.sync(cfg)
+    current = Path(cfg.output, "current").resolve()
+    assert publish.sources_fresh(current, cfg)
+    cfg.sources["sgb"].date_filter = False
+    assert not publish.sources_fresh(current, cfg)
 
 
 def test_push_retries():

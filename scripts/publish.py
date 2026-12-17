@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -17,7 +18,7 @@ from threatfeed.models import Failure, require
 from threatfeed.notifications import notify
 from threatfeed.publishing import PANEL_ASSETS, current, validate
 from threatfeed.scanning import scan
-from threatfeed.sync import sync
+from threatfeed.sync import choose, sync
 
 
 def git(*args: str, index: Path | None = None, tree: Path | None = None) -> str:
@@ -125,6 +126,31 @@ def scan_candidate(root: Path, cfg: Settings) -> None:
         scan(cfg, root)
 
 
+def sources_fresh(root: Path, cfg: Settings) -> bool:
+    """Use the same clock and source policy as sync, including daily reconciliation."""
+    try:
+        state = validate(root, cfg, deep=False)
+        now = datetime.now(UTC)
+        enabled = {name for name, source in cfg.sources.items() if source.enabled}
+        return (
+            bool(enabled)
+            and enabled == state["sources"].keys()
+            and all(
+                choose("auto", cfg, name, state["sources"][name], now) == "cached"
+                for name in enabled
+            )
+        )
+    except (Failure, OSError, ValueError, KeyError, TypeError, AttributeError):
+        # Let the standard recovery and quality checks handle incomplete state.
+        return False
+
+
+def mark_published() -> None:
+    if output := os.getenv("GITHUB_OUTPUT"):
+        with Path(output).open("a", encoding="utf8") as f:
+            f.write("published=true\n")
+
+
 def run(cfg: Settings, base: Path) -> None:
     require(os.getenv("GITHUB_REF_TYPE", "branch") == "branch", "Etiketlerden yayın yapılamaz")
     cfg.output = str(base)
@@ -171,6 +197,7 @@ def run(cfg: Settings, base: Path) -> None:
         )
         sha = commit(root, index, parent, "feeds: restore " + target)
         push(ref, parent, sha)
+        mark_published()
         print("Geri yüklendi", target, "as", sha)
         return
     mode = os.getenv("MODE") or "auto"
@@ -180,6 +207,21 @@ def run(cfg: Settings, base: Path) -> None:
         "Yeniden dağıtım onayı eksik",
         "configuration",
     )
+    if (
+        parent
+        and os.getenv("GITHUB_EVENT_NAME") == "schedule"
+        and mode == "auto"
+        and not dry
+        and sources_fresh(root, cfg)
+    ):
+        message = (
+            "Zamanlayıcı çalıştı. Kaynaklar güncel. API sorgusu, yeni commit ve Pages dağıtımı "
+            "gerekmedi. Mevcut yayın: " + parent
+        )
+        print(message)
+        with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8") as f:
+            f.write(message + "\n")
+        return
     report = sync(cfg, mode, dry, approve=os.getenv("APPROVE") == "true")
     if dry:
         summary(report, "Deneme")
@@ -191,6 +233,7 @@ def run(cfg: Settings, base: Path) -> None:
     title = f"feeds: sync completed | mode={report['mode']} | added={stats['added']} | removed={stats['removed']}"
     sha = commit(release, index, parent, title)
     push(ref, parent, sha)
+    mark_published()
     summary(report, "Yayınlandı " + sha)
     if report["mode"] == "full":
         notify(cfg, "full_success")

@@ -31,10 +31,19 @@ GitHub geçici bir Ubuntu makinesi başlatır. `GITHUB_TOKEN` checkout adımınd
 
 ## 3. Otomasyon, güncellik ve sınırlar
 
-- Geçici olarak duraklattıysanız `ENABLE_SYNC` değişkenini `true` yapın. Her saat UTC 17. dakikada `auto` çalışır. [GitHub zamanlaması](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows) gecikebilir. 45 dakika görev sınırı ve ortak eşzamanlılık grubu vardır. Hiç başlamayan görev bildirim gönderemez. Dış izleme ile `metadata/metrics.json` içindeki başarı zamanını ve `status.json` içindeki en eski kaynak zamanını kontrol edin.
+- Geçici olarak duraklattıysanız `ENABLE_SYNC` değişkenini `true` yapın. Her saatin 17. dakikası hedef, 47. dakikası yedek kontroldür. İki zaman da aynı GitHub zamanlayıcısını kullanır. İş akışı son sağlam yayındaki gerçek kaynak imlecini, ayar imzasını ve günlük tam uzlaştırma süresini inceler. Varsayılan SGB aralığı 55 dakikadır. Bütün etkin kaynaklar güncelse kontrol özete kaydedilir. Kaynağa istek gönderilmez, yeni commit veya Pages dağıtımı oluşmaz. Kaynak zamanı geldiyse `auto` çalışır. [GitHub zamanlaması](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows) gecikebilir. 45 dakika görev sınırı ve ortak eşzamanlılık grubu vardır. Hiç başlamayan görev bildirim gönderemez. Dış izleme ile `metadata/metrics.json` içindeki başarı zamanını ve `status.json` içindeki en eski kaynak zamanını kontrol edin.
 - RAW yanıtı önbellekten gelebilir. Sabit bir önbellek süresine güvenmeyin. Aynı dala ait ayrı istekler farklı yayınlar görebilir. Tutarlılık gereken istemci Git commit SHA'sını bir kez çözüp URL'deki ilk `feeds` yerine SHA koymalı, aynı SHA'dan manifest ve TXT indirmeli ve SHA-256 değerlerini denetlemelidir. Paneldeki yayın kimliği Git SHA'sından ayrıdır.
 - [GitHub tek dosya sınırı](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) 100 MiB üzerindeki normal Git dosyalarını engeller. Varsayılan TXT üst sınırı 90.000.000 bayttır. Sık güncellenen büyük bir envanterde depo geçmişini, [Actions kotalarını](https://docs.github.com/en/actions/reference/limits) ve trafiği izleyin. RAW hizmetinin kesin teslim süresi yoktur. Yüksek trafikte yetkili bir dağıtım sunucusu planlayın.
 - PR iş akışı salt okunur çalışır. CI test ve derlemeye ek olarak güvenlik denetimini çağırır. Güvenlik akışı pazartesileri UTC 04.31'de de çalışır. [checkout](https://github.com/actions/checkout/releases/tag/v7.0.1), [setup-python](https://github.com/actions/setup-python/releases/tag/v7.1.0), [upload-pages-artifact](https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.1) ve [deploy-pages](https://github.com/actions/deploy-pages/releases/tag/v5.0.1) sürüm commit'lerine sabitlendi.
+
+### İki dal ve botun kontrolü
+
+| Dal | Botun yaptığı işlem | Nasıl kontrol edilir? |
+| --- | --- | --- |
+| `main` | Kod, belgeler ve iş akışları. Başarılı Pages dağıtımından sonra yalnızca değişen README sayaçları için bot commit’i oluşur. | [Kod geçmişi](https://github.com/goktugorgn/ThreatFeed-Hub/commits/main/) |
+| `feeds` | Doğrulanmış liste, envanter, metadata ve panel varlıkları. Başarılı her gerçek yayında dalın ucuna bir commit eklenir. | [Yayın geçmişi](https://github.com/goktugorgn/ThreatFeed-Hub/commits/feeds/) |
+
+[Zamanlanmış çalışmaları](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml?query=event%3Aschedule) olay türüne göre inceleyin. Kod gönderimindeki atlanmış işler, elle çalıştırılan taramalar ve zamanlayıcı olayları ayrıdır. Zamanlayıcı çalıştığında önce iş özetine bakın. Yeni yayın oluştuysa `feeds` dalında `metadata/status.json` içindeki kaynak imlecini ve `revision` alanını Pages ile karşılaştırın. İlk dalın commit sayısıyla ikinci dalın commit sayısının eşit olması beklenmez. `feeds` dalını silmeyin veya kod dalına birleştirmeyin.
 
 ## 4. GitHub Pages ile canlı panel
 
