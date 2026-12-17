@@ -7,7 +7,7 @@
 | Temel işlem hattı | SGB ve yerel dosya, tam ve artımlı tarama, merkezi ayarlar, doğrulama, envanter. [Kaynak kod](../src/threatfeed) |
 | Yayın güvenliği | Tekrarlı tarama, eksik sayfa, şema hatası, disk, kilit, istisnalar, geri alma ve son sağlam yayının korunması. [Testler](../tests) |
 | Otomasyon | [İlk CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50007802927) Python 3.12 ve 3.14 için 75’er test, derleme ve güvenlik adımlarını geçti. [İkinci CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463833) sabit tarih sınırını da sınadı. |
-| Ürünler | Varsayılan Sophos, ayrı ürün profilleri, parçalar ve açık doğrulama sınırları. [Ürünler](../docs/vendors.md) |
+| Ürünler | Varsayılan tüm desteklenen profiller (Sophos, FortiGate, Palo Alto, WatchGuard, OPNsense, pfSense, AdGuard Home, Pi-hole), ürün sınırlarına göre parçalar ve açık doğrulama sınırları. [Ürünler](../docs/vendors.md) |
 | Arayüz | Türkçe panel, tema, mobil, kopyalama, indirme ve hata görünümü yerel Chrome’da sınandı. [Tarayıcı testi](../scripts/browser_test.py) |
 | Ölçüm | Sentetik tam tarama 1.000.000 kayıt, artımlı işlem 10.000 ekleme. [Koşullar ve ölçümler](../docs/report.md) |
 | Devir | [Bellek rehberi](README.md), [günlük](audit.jsonl), çevrimdışı bağlam üretimi, önceki Git sürümüne göre doğrulama ve CI. |
@@ -73,6 +73,10 @@ Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzer
 ## GitHub README Dashboard özeti
 
 [İlk kontrol](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50019721650) ve [Pages yeniden dağıtımı](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50019757778) başarılı. Bu yeniden dağıtım zaten doğrulanmış paketle elle başlatıldı. README sayılarını değiştirecek fark bulunmadı. Özet yalnızca sayısal verileri kullanır. Açılır ayrıntılar ve canlı Dashboard bağlantıları GitHub üzerinde sınandı. Satır dışındaki kullanıcı düzenlemelerini koruma, bozuk sayaç ve işaretler, sayılar değişmediğinde aynı içerik üretme testleri [test dosyasında](../tests/test_readme_dashboard.py) bulunur.
+
+## Çoklu ürün ve belge güncellemesi
+
+[17 Aralık 2026 11:29 UTC artımlı çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50041993544) sonrasında `feeds` ucu `e72f41c547b07a74e4d1bc61cce8fa5baa38ce03` (`revision` `d434466732e64f109664399f8d1b4414`, `511.458` gösterge), `main` üzerinde `pages / readme` commit’i `661e2d8` olarak doğrulandı. Ardından `01d7f6a` ile 8 ürün profilinin tamamı ürün bazlı dosya/satır sınırlarıyla etkinleştirildi ve [GitHub CI çalışması](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50045675572) (`ci.yml` + güvenlik) `success` olarak tamamlandı.
 
 ## Sıradaki doğrulamalar
 
