@@ -1,0 +1,26 @@
+# Güncel devir • 17 Aralık 2026
+
+## Hedef ve iş durumu
+
+ThreatFeed Hub’ın ilk canlı SGB yayını ve farklı dil modelleri arasında kesintisiz devir. Çalışma ana dalı `main`. Kullanıcının talebiyle SGB, yeniden dağıtım ve saatlik zamanlama açık. GitHub bağlantısı kuruldu. Yeni bir oturumda işlem yetkisini güncel kullanıcı isteğinden al.
+
+- İlk sürüm `74d9ec0` GitHub’a gönderildi. Test rozeti gerçek GitHub Actions iş akışına bağlı. Ana README, panel, hızlı kurulum ve marka dosyaları Türkçe dağıtımın parçasıdır.
+- İlk tam tarama sırasında kaynak sayısı değişti. Sistem eksik yayını engelledi. `3123e01` düzeltmesi ile başlangıç zamanı tüm SGB sayfalarında üst sınır oldu. Sayfa kontrolleri korunuyor.
+- [İkinci tam tarama](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463882) ilk canlı yayını üretti. 17 Aralık 2026 08:29 UTC itibarıyla 512.127 kayıt indirildi, 653 geçersiz kayıt ayrıldı, 511.433 gösterge yayımlandı. [Yayın commit’i](https://github.com/goktugorgn/ThreatFeed-Hub/commit/e26dd01f8843ee370fd92938d69f748a7de48a02) üzerinde 60 dosyanın tümü doğrulandı. [Düzeltmenin CI sonucu](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463833) başarılıdır.
+- Proje hafızası, devir komutu, eklemeli işlem günlüğü ve bütünlük kontrolleri eklendi. Kararların gerekçesi [karar kaydında](decisions.md). Yerel 88 test geçti. Bu kayıt ilk tam yayına aittir. Sıradaki canlı kontrol ilk zamanlanmış artımlı taramadır. Zamanlamayı beklerken ayrıca tam tarama başlatma.
+
+## İlk kontroller
+
+1. `git status --short --branch`, `git log -3 --oneline`, `python3 scripts/memory.py check` çalıştır. Yerel değişiklikleri incele.
+2. [İş akışı geçmişini](https://github.com/goktugorgn/ThreatFeed-Hub/actions/workflows/sync.yml) kontrol et. Çalışan bir tarama varsa yenisini başlatma. Başarısızsa yalnızca güvenli hata kategorisini, kayıt sayılarını ve kaynak şemasını incele.
+3. Yayın kimliği, manifest özeti ve örnek RAW dosyalarını aynı Git SHA'sında doğrula. Bağımsız istemciden en yeni durumu kontrol et. Adres içeriklerini sohbet veya hafızaya ekleme.
+4. Sonraki geliştirme için [iş listesine](progress.md) bak. Pages, gerçek cihaz ayarları ve bildirim gönderimleri ayrı kullanıcı kararı gerektirir.
+
+## Devir komutları
+
+```bash
+python3 scripts/memory.py context
+python3 scripts/memory.py context --full --json > handoff.json
+```
+
+Bu komutlar ağ kullanmaz. Envantere, özel liste ve sırlara erişmeleri gerekmez. Döküm harici bir modele kendiliğinden gönderilmez.

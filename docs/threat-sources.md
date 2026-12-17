@@ -25,7 +25,9 @@ Canlı kategori sözlüğündeki PH oltalamayı, BP finansal oltalamayı, MD/MI/
 
 Örnek yanıtta `Cache-Control: private, max-age=3600` gözlendi. Sayfaların ortak bir veri görüntüsünden geldiğine ilişkin garanti bulunmadı. Sayfa numarası, toplam, sayfa boyutu, benzersiz kimlikler ve çok sayfalı sorgularda ilk sayfanın tekrar okunması kontrol edilir. Aynı sayıda kayıtla meydana gelen tüm eşzamanlı değişiklikler saptanamayabilir.
 
-Artımlı tarama, işlem başlangıcından örtüşme süresini çıkararak UTC gününü `date_gte` ile gönderir. Bu tarih tüm geriye dönük düzeltmeleri kapsamayabilir. Günlük tam tarama eski değişiklikleri ve silmeleri uzlaştırır. Güvenilir sonuç alınamazsa `date_filter=false` ile tam taramaya dönün ve `interval_minutes` aralığını artırın.
+Tarih filtresi açıkken tam ve artımlı tarama, başlangıç anını UTC olarak saniye hassasiyetinde `date_lte` ile her sayfada ve ilk sayfa kontrolünde gönderir. Bu sınır, tarama devam ederken daha yeni tarihli kayıtların sayfalara girmesini önlemeye yardımcı olur. Geri tarihli değişiklikler hâlâ sonuçları etkileyebilir.
+
+Artımlı tarama, önceki başarılı işlem imlecinden örtüşme süresini çıkararak UTC gününü `date_gte` ile gönderir. Bu tarih tüm geriye dönük düzeltmeleri kapsamayabilir. Günlük tam tarama eski değişiklikleri ve silmeleri uzlaştırır. Güvenilir sonuç alınamazsa `date_filter=false` ile tam taramaya dönün ve `interval_minutes` aralığını artırın.
 
 ## Haklar
 

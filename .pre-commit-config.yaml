@@ -13,6 +13,12 @@ repos:
         types: [python]
       - id: typing
         name: Types
-        entry: mypy src
+        entry: mypy src scripts/memory.py
         language: system
         pass_filenames: false
+      - id: project-memory
+        name: Proje hafızası ve işlem günlüğü
+        entry: python scripts/memory.py check --base HEAD
+        language: system
+        pass_filenames: false
+        always_run: true

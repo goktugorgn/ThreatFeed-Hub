@@ -13,3 +13,5 @@ config/allowlist/*.txt
 config/denylist/*.txt
 config/private*
 .DS_Store
+/handoff.json
+/memory-bank/audit.lock/

@@ -1,0 +1,43 @@
+# İlerleme, kanıtlar ve açık işler
+
+## Tamamlanan uygulama
+
+| Kapsam | Gözlenen sonuç ve kanıt |
+| --- | --- |
+| Temel işlem hattı | SGB ve yerel dosya, tam ve artımlı tarama, merkezi ayarlar, doğrulama, envanter. [Kaynak kod](../src/threatfeed) |
+| Yayın güvenliği | Tekrarlı tarama, eksik sayfa, şema hatası, disk, kilit, istisnalar, geri alma ve son sağlam yayının korunması. [Testler](../tests) |
+| Otomasyon | [İlk CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50007802927) Python 3.12 ve 3.14 için 75’er test, derleme ve güvenlik adımlarını geçti. [İkinci CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463833) sabit tarih sınırını da sınadı. |
+| Ürünler | Varsayılan Sophos, ayrı ürün profilleri, parçalar ve açık doğrulama sınırları. [Ürünler](../docs/vendors.md) |
+| Arayüz | Türkçe panel, tema, mobil, kopyalama, indirme ve hata görünümü yerel Chrome’da sınandı. [Tarayıcı testi](../scripts/browser_test.py) |
+| Ölçüm | Sentetik tam tarama 1.000.000 kayıt, artımlı işlem 10.000 ekleme. [Koşullar ve ölçümler](../docs/report.md) |
+| Devir | [Bellek rehberi](README.md), [günlük](audit.jsonl), çevrimdışı bağlam üretimi, önceki Git sürümüne göre doğrulama ve CI. |
+
+## Canlı yayın kanıtı
+
+[İlk tam tarama](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50007802908) kaynak toplamı değiştiğinde güvenli biçimde durdu. [İkinci çalışma](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463882) kalite denetimlerinden geçti. İlk yayının karşılaştırma değerleri aşağıdadır.
+
+| Ölçüm | Değer |
+| --- | --- |
+| `feeds` commit | `e26dd01f8843ee370fd92938d69f748a7de48a02` |
+| Yayın kimliği | `421963eb6184493fa1409e0934d3aedd` |
+| Manifest SHA-256 | `93391de333c44905c279b108652357c7f8828f82d669a1317ffd7873a0f53329` |
+| SGB imleci | `2026-12-17T08:16:55.800007+00:00` |
+| İndirilen / geçerli / geçersiz | 512.127 / 511.474 / 653 |
+| Alan adı / IPv4 / URL | 485.484 / 19.022 / 6.927 |
+| Bağımsız kontrol | 60 dosyanın tamamında SHA-256, bayt ve satır sayısı eşleşti. Alan adı, IPv4 ve ilk Sophos IPv4 parçası RAW üzerinden de doğrulandı. |
+
+Sonraki yayınlarda bu sayılar değişebilir. Güncel sonucu aynı commit üzerinden incele.
+
+## Sıradaki doğrulamalar
+
+| Öncelik | İş ve kabul ölçütü |
+| --- | --- |
+| 1 | İlk zamanlanmış artımlı taramayı izle. Kaynak imleci yalnızca başarıda ilerlemeli. Silme olmayan artımlı taramada önceki kayıtların kaybolmadığını, aynı SHA üzerindeki dosya ve manifest uyumunu denetle. |
+| 2 | Günlük tam uzlaştırmayı ve beklenmeyen hacim hata akışını izle. Değişen veri miktarını anlamadan hacim onayı verme. Saatlik görevin gecikmesini gerçek başarısızlıktan ayır. |
+| 3 | Yetkili test ortamında SFOS 22.0 için URL satırını, Pi-hole düz metin alımını, kapasiteyi ve yenilemeyi ölç. Belgelenmemiş uyumluluk etiketini ancak kanıtla değiştir. |
+| 4 | Docker bulunan ortamda imajı derle. Sağlık kontrolü, UID 10001, kalıcı birim ve SIGTERM davranışını kontrol et. Windows yerel kullanımını ayrıca doğrula. |
+| 5 | İstenirse Pages dağıtımı ve genel webhook teslimini ayrı doğrula. Sonraki seçenekler imzalı manifest, disk saklama politikası ve dış güncellik izlemesidir. |
+
+## Bilinen işletim sınırları
+
+GitHub RAW önbelleği eski bir sürümü döndürebilir. Karşılaştırma için commit'e sabitlenmiş adres kullanın. SGB tek zamanlı görüntü garantisi sunmaz. Yayın tarihi eski kayıt düzeltmelerini göstermeyebilir. Taramanın bütünlük denetimlerini gevşetmeyin. Durum hatasında son tutarlı yayın korunmalı, hata bilgisi Actions geçmişinden alınmalıdır.

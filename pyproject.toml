@@ -37,4 +37,4 @@ strict = true
 python_version = "3.12"
 
 [tool.hatch.build.targets.sdist]
-include = ["/src", "/config/settings.toml","/config/allowlist/README.md","/config/denylist/README.md","/scripts","/tests","/docs","/.github","/requirements*.txt","/README*.md","/CONTRIBUTING.md","/SECURITY.md","/CHANGELOG.md","/Dockerfile","/compose.yaml","/.dockerignore","/.env.example","/.pre-commit-config.yaml","/.gitignore"]
+include = ["/AGENTS.md", "/memory-bank/*.md", "/memory-bank/audit.jsonl", "/.gitattributes", "/src", "/config/settings.toml","/config/allowlist/README.md","/config/denylist/README.md","/scripts","/tests","/docs","/.github","/requirements*.txt","/README*.md","/CONTRIBUTING.md","/SECURITY.md","/CHANGELOG.md","/Dockerfile","/compose.yaml","/.dockerignore","/.env.example","/.pre-commit-config.yaml","/.gitignore"]

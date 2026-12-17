@@ -4,7 +4,17 @@
 
 ## Sonuç
 
-Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam ve artımlı senkronizasyon, kategori ve ürün çıktıları, Türkçe panel ve Git otomasyonu oluşturuldu. Kaynak, zamanlama ve dağıtım ayarları proje sahibinin izin beyanına göre açıktır. Yerel Git deposu main dalında başlatıldı. Uzak depo bağlanmadı, dışarıya gönderim veya üretim cihazı değişikliği yapılmadı.
+Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam ve artımlı senkronizasyon, kategori ve ürün çıktıları, Türkçe panel ve Git otomasyonu oluşturuldu. Kaynak, zamanlama ve dağıtım ayarları proje sahibinin izin beyanına göre açıktır. [GitHub deposunda](https://github.com/goktugorgn/ThreatFeed-Hub) kod ve proje hafızası `main`, yayınlar `feeds` dalındadır. Üretim cihazlarında değişiklik yapılmadı.
+
+## Canlı yayın ve oturum devri
+
+[İlk tam taramada](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50007802908) kaynak toplamı değişti. Denetimler tutarsız yayını durdurdu. Tüm sayfalara sabit `date_lte` üst sınırı eklendi. [Düzeltmenin CI süreci](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463833) ve [yeniden çalıştırılan tam tarama](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50008463882) başarıyla tamamlandı.
+
+17 Aralık 2026 saat 11:29 TRT’de ilk tam tarama 104 istekle 512.127 kayıt okudu. 653 kayıt geçersizdi. 511.433 gösterge yayımlandı. [Yayın kanıtlarında](../memory-bank/progress.md) ilk sürümün kimliği, manifest özeti ve dağılımı yer alır. Ayrı bir Git kopyasında 60 dosyanın tamamı satır sayısı, bayt sayısı ve SHA-256 kontrolünü geçti. RAW üzerinden üç dosya ayrıca denetlendi. Sabit IPv4 bağlantısı ile ilgili commit'in içeriği eşleşti.
+
+[Proje hafızası](../memory-bank/README.md) eklendikten sonra 88 yerel test geçti. GitHub Actions test rozeti `main` gönderimlerini izler. [Geliştirme rehberi](development.md) ve [yayın rehberi](github-actions.md) çalıştırma adımlarını içerir.
+
+## İlk yerel sürümün ölçümleri
 
 | Kontrol | Gözlenen sonuç |
 |---|---|
@@ -31,14 +41,14 @@ Python paketi, SGB ve yerel TXT adaptörleri, SQLite çalışma envanteri, tam v
 ## Üretim öncesi kontrol listesi
 
 - [ ] Yazılı izin kapsamının hedef depo, geçmiş, veri dönüştürme ve dağıtım yöntemini kapsadığını kurum içinde teyit edin. Atıf bilgilerini koruyun.
-- [ ] [Depo ve izin adımlarını](github-actions.md) tamamlayın. İlk kontrollü çalışmadan önce zamanlamanın açık olduğunu hesaba katın.
-- [ ] Tam denemede örnek sayıları, alanları, geçersiz oranını ve parça sayısını inceleyin. Tam yayın sonrasında SHA-256 değerlerini ve bağımsız bir istemciden RAW erişimini doğrulayın.
+- [x] [GitHub Actions](github-actions.md) ile ilk canlı yayını tamamlayın.
+- [x] Tam yayın sonrasında sayıları, dosya özetlerini ve bağımsız bir istemciden RAW erişimini doğrulayın.
 - [ ] Artımlı güncelleme ve günlük uzlaştırmayı izleyin. İstisnaları ve önceki sürüme dönüşü bir test deposunda sınayın.
 - [ ] Cihazın firmware, lisans ve kapasitesini [ürün matrisinden](vendors.md) kontrol edin. Önce izleme moduyla doğrulayın.
 - [ ] Güncellik için harici izleme, disk takibi, hata bildirimi ve müdahale sorumlusu belirleyin.
 
 ## Doğrulanmamış alanlar ve sonraki adımlar
 
-Canlı tam tarama veya bütün SGB filtreleri sınanmadı. Değişiklik ve silme imleci ile tek zamanlı görüntü garantisi yoktur. GitHub-hosted Actions, Pages, gerçek webhook teslimi, fiziksel güvenlik ürünleri, Windows ve Python 3.12 çalıştırılmadı. Docker bu makinede kurulu değildi. Compose YAML sözdizimi incelendi. İmaj derlemesi ve konteyner sağlığı doğrulanmadı.
+Bazı SGB filtrelerinin davranışı canlı ortamda sınanmadı. Değişiklik ve silme imleci ile tek zamanlı görüntü garantisi yoktur. GitHub Actions üzerinde Python 3.12 ve 3.14 sınandı. Pages, gerçek webhook teslimi, fiziksel güvenlik ürünleri ve Windows doğrulanmadı. Docker bu makinede kurulu değildi. Compose YAML sözdizimi incelendi. İmaj derlemesi ve konteyner sağlığı doğrulanmadı.
 
-İlk öncelikler test deposunda canlı tam ve artımlı çalışma, SFOS 22.0 URL satırı doğrulaması, Pi-hole ayrıştırma testi ve gerçek kota ölçümüdür. Daha sonra imzalı manifest, dışarıdan güncellik alarmı, saklama politikası, daha kapsamlı genel son ek denetimi ve izinleri bağımsız doğrulanmış ek adaptörler değerlendirilebilir.
+İlk öncelikler ilk zamanlanmış artımlı taramayı izleme, SFOS 22.0 URL satırı doğrulaması, Pi-hole ayrıştırma testi ve gerçek kota ölçümüdür. Daha sonra imzalı manifest, dışarıdan güncellik alarmı, saklama politikası, daha kapsamlı genel son ek denetimi ve izinleri bağımsız doğrulanmış ek adaptörler değerlendirilebilir.

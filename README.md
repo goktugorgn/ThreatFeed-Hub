@@ -191,6 +191,15 @@ Test rozeti, `main` dalına yapılan son gönderimin [GitHub Actions sonuçları
 | Kurulum | [Ayarlar](docs/configuration.md) · [GitHub Actions ve geri alma](docs/github-actions.md) · [Sorun giderme](docs/troubleshooting.md) |
 | Veri ve ürünler | [SGB API](docs/threat-sources.md) · [Ürün matrisi](docs/vendors.md) · [Sophos Firewall](docs/sophos.md) |
 | Geliştirme | [Mimari](docs/architecture.md) · [Geliştirici rehberi](docs/development.md) · [Test raporu](docs/report.md) · [Değişiklikler](CHANGELOG.md) |
+| Proje hafızası | [Yeni oturuma başla](AGENTS.md) · [Son durum](memory-bank/activeContext.md) · [Kararlar](memory-bank/decisions.md) · [İşlem günlüğü](memory-bank/audit.jsonl) |
+
+### Farklı bir modelle devam etmek
+
+Depoyu okuyabilen bir asistana önce [AGENTS.md](AGENTS.md) dosyasını okutun. Sohbet geçmişi gerekmez. Depoya erişemeyen bir model için aşağıdaki komutla tek dosyalık bir [devir paketi](memory-bank/README.md) oluşturun. İçeriği paylaşmadan önce gözden geçirin.
+
+```bash
+python3 scripts/memory.py context --full --json > handoff.json
+```
 
 ---
 

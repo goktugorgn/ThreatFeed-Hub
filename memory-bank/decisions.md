@@ -1,0 +1,16 @@
+# Karar günlüğü
+
+Kararları sabit numarayla ekle. Değişiklikte eski kaydı kaybetmeden yerine geçen kararı ve etkisini belirt. İlk kayıtlar 17 Aralık 2026 tarihli uygulama ve testlerden derlendi.
+
+| No | Karar ve gerekçe | Bedeli ve kontrol |
+| --- | --- | --- |
+| K01 | GitHub Actions, ayrı veri dalı ve statik panel sürekli sunucuyu gereksiz kılar. | Zamanlama ve RAW önbelleği gecikebilir. Çoklu dosya okurken commit’e sabitle. |
+| K02 | SQLite geçici, JSONL kalıcıdır. Kaynak ilişkileri korunur ve binary veritabanı geçmişe girmez. | Artımlı işlem de envanteri okur. Yerel sürüm ve Git boyutunu izle. |
+| K03 | URL yolunu koru, tam alan adını varsayılan listeye taşıma. İzin kuralları özel engeller dahil önceliklidir. | Alan adını tümden engellemek için ayrı inceleme gerekir. |
+| K04 | Adayı eksiksiz doğruladıktan sonra yerel işaretçiyi değiştir. Uzak dalı yalnızca ileri taşı. | Disk kesintileri ve DAG geçmişi için bağımsız yedek ve dal koruması gerekir. |
+| K05 | SFOS 22.0 öncelikli. Ürün parçaları kritik seviye, güven ve değere göre sıralanır. | Parça bölme toplam cihaz kapasitesini artırmaz. Onaysız biçimleri işaretle. |
+| K06 | SGB ve yeniden dağıtım proje sahibinin izin beyanı ile açık. Atıf durum ve panelde korunur. | İzin farklı depolara taşınamaz. Hassas içerik açık Git geçmişinde kalır. |
+| K07 | Türkçe belgeler, kullanıcı görselleri ve gerçek CI sonucuna bağlı rozet kullanılır. | SVG sürüm rozeti ve paket sürümü birlikte güncellenir. |
+| K08 | İlk taramada kaynak kayıt sayısı değişti. Tüm sayfalara işlem başlangıcıyla sabit tarih üst sınırı eklendi. | API anlık görüntü garantisi vermiyor. Sayfalama kontrolleri devam eder. İlk düzeltme `3123e01`. |
+| K09 | Model bağımsız Markdown ve SHA-256 zincirli JSONL günlük aynı depoda tutulur. | Elle özet gerekir. Git geçmişi ile karşılaştırma yapılmalıdır. Özet zinciri dijital imza değildir. |
+| K10 | İlk tam yayını tekrar denemek için kullanılan geçici commit mesajı tetikleyicisi kaldırıldı. | Yeni depoda ilk gönderim, saatlik zamanlama ve elle çalıştırma korunur. Sonraki kod gönderimleri tarama başlatmaz. |
