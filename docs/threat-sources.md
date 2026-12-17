@@ -4,7 +4,7 @@ Kaynak T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı [Zararlı Bağla
 
 ## 17 Aralık 2026 tarihli kontroller
 
-`GET https://siberguvenlik.gov.tr/api/address/index` TLS doğrulaması ile çalıştı. Kimlik doğrulama istenmedi. İlk iki örnekle çalışan paket kontrolünde toplam 512.125 kayıt bildirildi. Bu anlık toplam bir alt sınır değildir. Gerçek zararlı adresler depoya eklenmedi ve bu adreslere istek gönderilmedi.
+`GET https://siberguvenlik.gov.tr/api/address/index` TLS doğrulaması ile çalıştı. Kimlik doğrulama istenmedi. İlk iki örnekle çalışan paket kontrolünde toplam 512.125 kayıt bildirildi. Bu anlık toplam bir alt sınır değildir. Gerçek zararlı adresler `main` kod dalına eklenmedi ve bu adreslere istek gönderilmedi; üretilen canlı engel listeleri ayrı `feeds` dalında yayımlanır.
 
 | Parametre | Sözleşme ve gözlem |
 |---|---|
