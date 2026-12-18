@@ -1,3 +1,10 @@
+t3akademi.leadpages.co
+t3akademi.lpages.co
+t3akademi.noticeable.news
+t3akademi.reserve-online.com
+t3akademi.resindevice.io
+t3akademi.rocky.page
+t3akademi.siteleaf.net
 t3akademi.streamlitapp.com
 t3akademi.taveusercontent.com
 t3akademi.telebit.app
@@ -3820,6 +3827,7 @@ ucuz-obilet.online
 ucuz-urunler-burada.biz.tr
 ucuz-urunler-burada.com
 ucuz-urunler-burada.info
+ucuz-urunler-burada.org
 ucuz-urunler-burada.org.tr
 ucuz.obilet-mobil.uk
 ucuz.obilet-tr.uk
@@ -5836,6 +5844,7 @@ www-maptb-cepteyiz-ayrica.myonlineportal.ch
 www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
 www-memorization-cptb-vpay.myonlineportal.ch
+www-memoryweb-organizationtb-cpt.myonlineportal.ch
 www-mobilcepteteb-com-tr.my-homeip.de
 www-nerde-cepte-tbayrica.myonlineportal.ch
 www-nerdecepte-tb-ayricalik.myonlineportal.ch
