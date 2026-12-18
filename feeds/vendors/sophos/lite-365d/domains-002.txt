@@ -1,4 +1,3 @@
-t3akademi.siteleaf.net
 t3akademi.streamlitapp.com
 t3akademi.taveusercontent.com
 t3akademi.telebit.app
@@ -4985,7 +4984,6 @@ vulidaronme-cedere.lol
 vulihipolse-sedere.lol
 vulimuralra-venere.lol
 vulipilongo-katore.lol
-vupizau.com
 vurnakol.live
 vurnezak.com
 vutariso-melekane.lol

@@ -33940,7 +33940,6 @@ konut-basvurusutoki.com
 konut-firsatlari.sbs
 konut-toki-firsat.sbs
 konut.2026teslimsel.cyou
-konut.konut-ilk.cyou
 konutbilgirehberi.online
 konutlar-tok.com
 konutmerkezi.site
@@ -49998,3 +49997,4 @@ t3akademi.noticeable.news
 t3akademi.reserve-online.com
 t3akademi.resindevice.io
 t3akademi.rocky.page
+t3akademi.siteleaf.net

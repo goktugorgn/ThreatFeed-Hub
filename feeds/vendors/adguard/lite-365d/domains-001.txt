@@ -33940,7 +33940,6 @@ konut-basvurusutoki.com
 konut-firsatlari.sbs
 konut-toki-firsat.sbs
 konut.2026teslimsel.cyou
-konut.konut-ilk.cyou
 konutbilgirehberi.online
 konutlar-tok.com
 konutmerkezi.site
@@ -54985,7 +54984,6 @@ vulidaronme-cedere.lol
 vulihipolse-sedere.lol
 vulimuralra-venere.lol
 vulipilongo-katore.lol
-vupizau.com
 vurnakol.live
 vurnezak.com
 vutariso-melekane.lol
