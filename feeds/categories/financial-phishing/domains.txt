@@ -198803,6 +198803,7 @@ sahibinden-param-guvende.ilan-detayi-tr.online
 sahibinden-param-guvende.ilan-guvenli.online
 sahibinden-param-guvende.ilan-onay-tr.online
 sahibinden-param-guvende.ilan-onay.online
+sahibinden-param-guvende.ilan-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
 sahibinden-param-guvende.islemonaylatr.online
 sahibinden-param-guvende.islemonaytr.online
