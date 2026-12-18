@@ -29492,6 +29492,7 @@ aslindaguzelkampanya.sbs
 asliyearabuluculuk.org
 asliyeceza.org
 asliyecezagov.org
+asliyecezasorgu.com
 asliyedava.org
 asliyegov.org
 asliyemahkeme.org
@@ -129829,6 +129830,7 @@ idaridenetleme.com
 idaridosya.org
 idaridosyasistemi.org
 idaridosyatakibi.org
+idaridosyatakip.org
 idarigise.xyz
 idarikamu.org
 idarikamudosya.org
@@ -185523,6 +185525,7 @@ pazarama.hizlikargolar.com
 pazarama.hizlionline.com
 pazarama.hizlisiparishizmeti.com
 pazarama.ikinciel-sepet.com
+pazarama.ikinciel-urun.com
 pazarama.ilan-havale-odemem.com
 pazarama.ilan-ikinciel.com
 pazarama.ilan-magaza.com
