@@ -47530,6 +47530,7 @@ siparis-baglantisi-kisa-link.com
 siparis-cekme.pages.dev
 siparis-detaylari.com
 siparis-extra-online-mobil.click
+siparis-firsatim.com
 siparis-get-ilan.online
 siparis-get-servis.online
 siparis-guvende.online
@@ -49997,4 +49998,3 @@ t3kys.tuxfamily.org
 t3kys.utwente.io
 t3kys.val.run
 t3kys.vercel.app
-t3kys.vercel.run
