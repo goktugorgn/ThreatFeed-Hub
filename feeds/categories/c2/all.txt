@@ -737,6 +737,7 @@
 104.198.35.203
 104.200.72.6
 104.200.73.237
+104.207.65.209
 104.217.163.61
 104.217.254.20
 104.218.165.253
@@ -1764,6 +1765,7 @@
 128.241.26.252
 128.242.115.131
 128.254.146.183
+128.254.195.93
 128.254.207.82
 128.49.100.57
 128.90.141.158
@@ -3531,6 +3533,7 @@
 159.198.32.222
 159.198.36.115
 159.198.36.181
+159.198.75.197
 159.203.113.25
 159.203.122.42
 159.203.141.208
@@ -6603,6 +6606,7 @@
 199.19.95.66
 199.19.95.67
 199.19.95.68
+199.192.16.96
 199.192.22.207
 199.192.29.202
 199.193.127.231
@@ -6650,6 +6654,7 @@
 1brainfix.ddns.net
 1bucukkabin.xyz
 1c6706c3d3e47cd1.com
+1cb1532c.doc-expired.pages.dev
 1cchat.blogspot.com
 1cv2f3d5s6a9w.ddnsfree.com
 1day.live
@@ -6896,7 +6901,10 @@
 203.160.133.172
 203.160.52.95
 203.160.68.12
+203.161.44.206
 203.161.50.145
+203.161.52.116
+203.161.62.196
 203.175.72.105
 203.176.135.102
 203.189.234.24
@@ -7158,6 +7166,7 @@
 209.58.186.197
 209.58.186.240
 209.59.216.75
+209.74.64.63
 209.74.71.168
 209.74.77.201
 209.74.85.120
@@ -23761,6 +23770,7 @@ decentral.business
 decenttoy.top
 dechefamsterdam.com
 decisive422.xyz
+deck-luck.com
 deck.31ventures.info
 declaration.linkpc.net
 declared786.xyz
@@ -27349,6 +27359,7 @@ fenerhabcedenizhaseteyeson.site
 fenerilaclamasifeyzi.net
 fenerissosdenissos.site
 feneyisdenigenis.site
+fenimoraxu.com
 fenomeno.gq
 fentq.org
 fenvefizikdusunceler.xyz
@@ -29775,6 +29786,7 @@ gq1h856599gqh538acqn.appsync-api.us-west-2.avsvmcloud.com
 gqaoxbpozicjt.xyz
 gqfdjkw.com
 gqidu.com
+gqitipysyn.xavofflence.com
 gqjpkrwoe.com
 gqlgzcvnggaxsqunk8.com
 gqmasbdc.com
@@ -29936,6 +29948,7 @@ grstcj.com
 grtoe.xyz
 grudge547.xyz
 grupobudeguer.com
+grupocapp.com
 grvyj.ml
 grxfrp.info
 grylh.com
@@ -35132,6 +35145,7 @@ kvadratm-2.ru
 kvaladrigrosdrom.top
 kvamuvsju.ru
 kvhaawwgaqkyyvh.cn
+kvmfindr.xyz
 kvngnelson007.hopto.org
 kvruid.com
 kvvddmeafkkowej.ru
@@ -43777,6 +43791,7 @@ puzzle.plackspato.com
 pvbjnkr.com
 pvbpuvfkudqvdqd.su
 pvcfsltqvvcffob.cn
+pvfzfufzek.plandekl.pl
 pvgoguknuggailg.cn
 pvhbwlvdxr.aircompsp.ru
 pvjrkgcm.com
@@ -46102,6 +46117,7 @@ samiseto.ru
 samknut.click
 sammorisok55.ddns.net
 sammy-joingram767.top
+samoaworshipcentre.shop
 samoe-interesnoe-video.ru
 samoloangu.com
 samopotele.yachts
@@ -47247,6 +47263,7 @@ shejipxw.com/wp-content/azFBYGxY/
 shekerbura24hours.website
 sheldonhoffman67.xyz
 shellmob.fun
+shelngroup.com
 sheltercapsicum-old.com
 shelternode18.com
 shengming.uqauv.cn
@@ -50129,6 +50146,7 @@ thatwascringe.com
 thbio.kozow.com
 thceshi.healthsave.net
 thcwolfs.ddns.net
+thdferjgfq.zimageeditor.com
 thdykungsb2gotchttht.dns.army
 the2pac4life.website
 the532le224bas235lar147ve258biter.ml
@@ -56385,6 +56403,7 @@ yjhiw.com
 yjhqcimnpy.duckdns.org
 yjij4bpade.nslookup.club
 yjmbeitqk.com
+yjmssdxcsi.jacobsncompany.com
 yjnaovikmdhxeor.su
 yk1i988x5av6dyz0ks.1jp5.ru
 ykdaxtiauiwxkbm.su

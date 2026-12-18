@@ -1,3 +1,14 @@
+t3akademi.telebit.io
+t3akademi.utwente.io
+t3akademi.val.run
+t3akademi.w-staticblitz.com
+t3akademi.wixsite.com
+t3akademi.zone.id
+t3bilimturkiye.aem.page
+t3bilimturkiye.aem.reviews
+t3bilimturkiye.barsy.bg
+t3bilimturkiye.barsy.online
+t3bilimturkiye.barsyonline.com
 t3bilimturkiye.botda.sh
 t3bilimturkiye.botdash.gg
 t3bilimturkiye.boutir.com
@@ -2020,7 +2031,6 @@ toplukonut1klb9ahn.com
 toplukonut2026-toki2026.vercel.app
 toplukonut2777059834.vercel.app
 toplukonut2d1214cc.com
-toplukonut2d1214dd.com
 toplukonut2d1214ee.com
 toplukonut2d1214kk.com
 toplukonut2d1214nn.com
@@ -7487,7 +7497,6 @@ yudumflrsatlariburada.me
 yudumkampanya.online
 yudumkampanya.store
 yudummyum65.dns.navy
-yudumsponsorlugundakampanya.icu
 yudumtoptan.site
 yudumyag.site
 yudumyudum.online
