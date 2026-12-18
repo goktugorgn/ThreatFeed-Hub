@@ -1,3 +1,5 @@
+sorgulama-aktiflestirildi.sbs
+sorgulama-asp.com
 sorgulama-cimer-gov-tr.com
 sorgulama-cimer.com
 sorgulama-devlet.top
@@ -29157,6 +29159,7 @@ tvrtksv.com
 tvrtrkrndvmyne.com
 tvrtruk.b-cdn.net
 tvrturkrandvu.com
+tvs-randvenuz.com
 tvsbimcell.com
 tvsmarcmynserln.net
 tvsnsvsz.net

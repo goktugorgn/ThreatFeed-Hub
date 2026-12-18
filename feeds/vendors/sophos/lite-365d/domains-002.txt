@@ -1,14 +1,3 @@
-t3kys.ngrok.app
-t3kys.ngrok.dev
-t3kys.ngrok.pizza
-t3kys.ngrok.pro
-t3kys.nog.community
-t3kys.noticeable.news
-t3kys.notion.site
-t3kys.now.sh
-t3kys.official.academy
-t3kys.official.ec
-t3kys.omg.lol
 t3kys.omniwe.site
 t3kys.on-web.fr
 t3kys.pages.gay
@@ -1313,7 +1302,6 @@ themeltoxa.site
 thenextplanet.cfd
 thenovara.site
 theopntrk.com
-theoriesmaster.sbs
 theoutfit.digital
 thephase.shop
 theport.site
@@ -3533,6 +3521,7 @@ tvrkrsnzhdsmsvc.store
 tvrkrtsandsavsc.com
 tvrktshdabzursd.store
 tvrtksdnskrds.com
+tvs-randvenuz.com
 tvtr-randevu.web.app
 tvtrarcmynb.sbs
 tvtrkaramuayene.net
