@@ -35079,6 +35079,7 @@ limit-var-kredin.biz
 limitbbva.online
 limitbozum.com
 limithq.shop
+limitsizavm.com
 limon.click
 limoncubakie.lat
 limuzindamat.lol
@@ -41335,6 +41336,7 @@ otoplusaraclar.com
 otoplusaracsatis.com
 otopluseskisehir.com
 otopluskampanya.com
+otopluskampanyalari.com
 otoplusonlinesatis.com
 otoplusrent.com
 otoplussatis.com
@@ -49996,5 +49998,3 @@ t3akademi.resindevice.io
 t3akademi.rocky.page
 t3akademi.siteleaf.net
 t3akademi.streamlitapp.com
-t3akademi.taveusercontent.com
-t3akademi.telebit.app

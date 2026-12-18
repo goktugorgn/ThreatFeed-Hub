@@ -18797,6 +18797,7 @@ limitozel.online
 limitprey.top
 limitpro.xyz
 limitsiz-evinternetiabonelikvebasvurumerkezi.site
+limitsizavm.com
 limitsizevinterneti-abonelikkampanyalari.site
 limitsizinternet-abonelikvebasvurumerkezi.site
 limitsizinternetabonelikvebasvurumerkezi.site
@@ -52089,6 +52090,7 @@ otoplusaraclar.com
 otoplusaracsatis.com
 otopluseskisehir.com
 otopluskampanya.com
+otopluskampanyalari.com
 otoplusonlinesatis.com
 otoplusrent.com
 otopluss.site
@@ -99996,5 +99998,3 @@ soqmarkqletlr.shop
 soqmlarklt.online
 sor-bekle-aktar.cyou
 sor-gu.nicepage.io
-sor-odemeler.online
-sor-ogren-aktar.sbs

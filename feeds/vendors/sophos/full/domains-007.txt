@@ -18797,6 +18797,7 @@ limitozel.online
 limitprey.top
 limitpro.xyz
 limitsiz-evinternetiabonelikvebasvurumerkezi.site
+limitsizavm.com
 limitsizevinterneti-abonelikkampanyalari.site
 limitsizinternet-abonelikvebasvurumerkezi.site
 limitsizinternetabonelikvebasvurumerkezi.site
@@ -49997,4 +49998,3 @@ onlineyapicepavanjtajbasvurusu.vercel.app
 onlineyapicepbasvuruular.vercel.app
 onlineyapigiris.com
 onlineyapikredi-tr.com
-onlineyapikredisubesi.com
