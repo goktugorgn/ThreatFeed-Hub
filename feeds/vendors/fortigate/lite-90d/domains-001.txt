@@ -695,6 +695,7 @@ data-xbn2bvt.net
 data-zt.newpayapp.com
 datamons.org
 daww3420.myddns.me
+db8j2zrjsjpve.cloudfront.net
 deadhub.org
 debian-update-system.servehttp.com
 deepveindrilling.com
@@ -922,6 +923,7 @@ googlet.icu
 gouling.eu.org
 gov.zapto.org
 gover.top
+govs-services-in-default-rtdb.firebaseio.com
 gp.bit728.eu.cc
 gptbot.sytes.net
 greedycat.oss-cn-hongkong.aliyuncs.com
@@ -959,6 +961,7 @@ hao.tesoji.com
 hao546.com
 haole.cloudns.be
 happybrandlane.top
+hcisupport.in
 hdfdsi84j3h.top
 hdojbt.info
 hdy.me
@@ -1353,6 +1356,7 @@ muvb.net
 mvnrepo.net
 mylvarion.vip
 mypdfsoftware.com
+mystuporatal.com
 mzpo30.cam
 n0n-cases.net
 n0n.to
@@ -1519,6 +1523,8 @@ ptshu.cloudns.be
 ptshu.cloudns.ch
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
+pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
+pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
 pub.futsalbandung.org
 px000.shop
 px001.shop
@@ -1873,6 +1879,7 @@ thailisting.net
 thecalmdogguide.com
 thecovnresation.com
 thecovnresation.net
+theprints.org
 thesoftwarerepo.com
 thisisafalsepositive.ru
 tid5nkb77919bid.icu
@@ -2092,6 +2099,7 @@ wealthnode.vip
 wealthy2019.com.strangled.net
 wealthyme.ddns.net
 webcast-lou-operating-fellowship.trycloudflare.com
+webdevurl-cc389-default-rtdb.firebaseio.com
 webmail.cabelenet.com
 webpdfinstallerstudio.com
 webshell.lol
@@ -3246,7 +3254,6 @@ xfuaxlw4-afs.icu
 89339912834.sbs
 8945646489.sbs
 8952142.sbs
-89856974prmsynnlmkmpnyaabasvur.pro
 89999993.sbs
 8kasmartw.blogspot.com
 8zx8zc89ds8.duckdns.org
@@ -4304,6 +4311,7 @@ avantajsepet-tr.online
 avantajsepeti.sbs
 avaregtb-thang-ceptetb.myonlineportal.ch
 avazazkirkanka.linkpc.net
+avbbaervc.giize.com
 ave-art-alk.myonlineportal.ch
 aveliwili.online
 avellaris.com
@@ -4391,7 +4399,6 @@ avsfilokiralarentacar.com
 avsfilokiralik.com
 avsfilokurumsal.net
 avsfilokurumsalrentacar.com
-avsfilom.net
 avsfilomkirala.com
 avsfilomkiralama.com
 avsfilomkurumsal.net
@@ -4562,7 +4569,6 @@ basvrrkmpnya12372138.info
 basvrrkmpnya12372138.pro
 basvrrkmpnyaprmsynn.info
 basvrrkmpnyaprmsynn.pro
-basvrrrkmpnyaasda13105439.online
 basvrszzlerlesmmz.cfd
 basvrurrrprsmynnkmpnyaaaa9183219.info
 basvrurrrprsmynnkmpnyaaaa9183219.pro
@@ -6019,7 +6025,6 @@ ebertsoft.com
 ebilgiceza.com
 ebilgidava.com
 ebilgidosya.com
-ebilisimceza.com
 ebilisiminfaz.com
 ebilisimteblig.com
 eblgirndv.cfd
@@ -7957,6 +7962,7 @@ hemenotorentacar.net
 hemenotorentacar.online
 hemenrentacarfilo.net
 hemenrentacartr.net
+hemenrentfilo.com
 hemensiparis.online
 hemensiparisver.com
 hemngvmhc.net
@@ -8617,6 +8623,8 @@ id45780.com
 id74824.cfd
 idariadliye.org
 idaridosyatakip.org
+idariemaliye.org
+idariesorgu.org
 idarimahkeme.org
 idata.lat
 idenfexi.com
@@ -10863,6 +10871,7 @@ navbvbwercx.giize.com
 navelo.cyou
 navikry.com
 nawntawt.blogspot.com
+nberavcvr.giize.com
 nbnvjdasd.shop
 nbrknkaglrcd.duckdns.org
 nbvndhxnsj.shop
@@ -11259,7 +11268,6 @@ nvirandevular.xyz
 nvirandevumvar.online
 nvirandevuncep.com
 nvirandevuonline.xyz
-nvirandevutek.xyz
 nvirandevutr.xyz
 nvirandevvu.xyz
 nvlrtndvushhzm.web.app
@@ -12231,6 +12239,7 @@ renkc.boyala.shop
 renklicicek.net
 renkliticaret.com
 renooffliva.com
+rensoratravelturizm.com
 rentgom.com
 repeated-probe-desperate-liability.trycloudflare.com
 reportlify.com
@@ -13935,6 +13944,7 @@ tkrbonline.com
 tlaknasan.net
 tlaknasma.net
 tlkker.web.app
+tllanalnktam.net
 tllkanktam.net
 tltlankan.net
 tm9q2x7v3.lol
@@ -14820,6 +14830,7 @@ webqr.org
 websimdi-alisveriskapinda.sbs
 websimdi-sipariskapinda.sbs
 website6691572.nicepage.io
+website6691779.nicepage.io
 websubayrntlrimizirstl4.xyz
 webteislembbva.fun
 webtr-islemler-getalisveris.online
@@ -15653,6 +15664,7 @@ zotasawe.com
 zozopuguv.world
 zr8v3n6t1.lol
 zraatbank.netlify.app
+zratgrlser.duckdns.org
 ztrrest.giize.com
 ztrrestes.giize.com
 zuccaciyekarca.store

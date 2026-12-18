@@ -11095,6 +11095,7 @@ dayspiselec.quest
 dayzilons.pw
 dayzim.org
 dazzl.vip
+db8j2zrjsjpve.cloudfront.net
 dbclave.info
 dbenx.com
 dbep.duckdns.org
@@ -17091,6 +17092,7 @@ govm.tk
 govmm.org
 govnobomja333.ddns.net
 govnp.org
+govs-services-in-default-rtdb.firebaseio.com
 govtop.one
 govtrd.store
 gowno.ddns.net
@@ -17820,6 +17822,7 @@ hc-solution.com
 hcbsft.com
 hcctivfnkhir.xyz
 hcflkrtiy.com
+hcisupport.in
 hcivp9p1.live
 hcm-paycor.org
 hcm.vietbaonam.com
@@ -26212,6 +26215,7 @@ mysteryquickchunkstreet.top
 mystorrpageee.rf.gd
 mystrylust.pw
 mystudyup.com
+mystuporatal.com
 mytaxclientcopy.com
 mythtime.xyz
 mytraderstore.com
@@ -30684,7 +30688,9 @@ pub-b7ce0512b9744e2db68f993e355a03f9.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub-cc0734481ae445c58ee69b19c44d315d.r2.dev
 pub-ce02802067934e0eb072f69bf6427bf6.r2.dev
+pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
 pub-e5188baf56eb4ce5838c8d44834aa001.r2.dev
+pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
 pub-fc1fe0dfd0df4d40ba86939a346b918c.r2.dev
 pub.culture-quest.shop
 pub.futsalbandung.org
@@ -37150,6 +37156,7 @@ theparrotlounge.com
 thepleasurelive.com
 theprepair.top
 theprintingmuseum.com
+theprints.org
 thepsaokhue.com
 therapyofsound.com
 therashelter.azurewebsites.net
@@ -40819,6 +40826,7 @@ webcrystal.sbs
 webdatapanel.xyz
 webdatatrace.com
 webdemo.biz
+webdevurl-cc389-default-rtdb.firebaseio.com
 webdiskwebdisk.webprocediweb.com
 webdmonitor.io
 webdot.ddns.net
@@ -99990,11 +99998,3 @@ whatsapgo.hopto.org
 whatsapgrup.hopto.org
 whatsapp-aile.tk
 whatsapp-grubinvite.duckdns.org
-whatsapp-grup-bokep02.duckdns.org
-whatsapp-huberfenster.ddns.net
-whatsapp.ddns.net
-whatsapp.zapto.org
-whatsapp13.xyz
-whatsapp18hot43.hopto.org
-whatsapp719.duckdns.org
-whatsappa.xyz
