@@ -11529,6 +11529,7 @@ zynds.com
 121586sssrdabs.xyz
 121690.duckdns.org
 12182188182343.webredirect.org
+1218818128127177.webredirect.org
 1218913778.duckdns.org
 121firsatlar2313.com
 122026.quest
@@ -45105,6 +45106,7 @@ aralik-hemenbasvuru.com.tr
 aralik-iinkkolay.com
 aralik-kampanyalari-basladi.shop
 aralik-kampanyalari-yine-basladi.shop
+aralik-lndirimleri-buradan.duckdns.org
 aralik-lndrimleri.com
 aralik-senesonu-sonfirsat.shop
 aralik-son-firsatiniz.com
@@ -49996,5 +49998,3 @@ axyvyra.xyz
 axyxo.xyz
 ay-pak.online
 ay-pttgov.top
-ay0nl3ndiriliy0rs0n.duckdns.org
-ay101s.com
