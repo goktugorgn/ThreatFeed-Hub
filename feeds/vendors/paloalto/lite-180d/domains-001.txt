@@ -4453,7 +4453,6 @@ xfuaxlw4-afs.icu
 2026konut-tok-i.duckdns.org
 2026onayli2026.duckdns.org
 2026play-app.store
-20bintanekonutaciksatisda.vercel.app
 2106867239335.cloud
 210facebook-login-facebook-win-extrabigwinverify.ph
 21145542224555546668988290.xyz
@@ -9429,8 +9428,6 @@ cryvnovanix.world
 csb-govtr.site
 csdf.rauzmiklimlendirme.com
 csgb-gov-ct.com
-csgb-gov-tr.app
-csgb-gov-tr.com
 csgbgovtr.me
 csis-scrs.ru
 csiscontact.ru
@@ -16858,7 +16855,6 @@ kgkkgkgskkfgfgf.nicepage.io
 kgm-25.vercel.app
 kgm-gom.cfd
 kgm-gopv.com
-kgm-gov-tt.me
 kgm-gov.biz
 kgm-gov.mobi
 kgm-gov.onl
@@ -16890,7 +16886,6 @@ kgmborcsorgulamaodeme.ddnsgeek.com
 kgmgom.cfd
 kgmgov.cfd
 kgmgov.info
-kgmgov.sbs
 kgmgovhelp.cc
 kgmgovi.cfd
 kgmgovm.cfd
@@ -16971,7 +16966,6 @@ kinovialun.duckdns.org
 kinveralis.online
 kipdownon.net
 kira-sozlesmesi-sistemi.vercel.app
-kira-yardim-edevlet-tr-gov.ph
 kirala.astrafilo.net
 kiralamago.online
 kiralamayabugunbasla.com
@@ -21123,6 +21117,7 @@ orblynxora.info
 orbsync.top
 orbwavenet.com
 orcamento.evsahibibasvuru.com
+orchidmist.gifts
 orentacar.org
 organix.hizmetler.temizlik.firma.korosnfnso.click
 organizeislers.click
@@ -23513,7 +23508,6 @@ saglam-seyahatim.pages.dev
 saglamsorgupaneli.xyz
 sagligakavusmakicinbiradim.digital
 saglik-182.com
-saglik-gov.sbs
 saglik-rhbr.cfd
 saglik-rnd.cfd
 sagliklibilgi.duckdns.org
@@ -26674,7 +26668,6 @@ toplam-talip-eden.myonlineportal.ch
 toplu-konut-idaresi-basvurunh.vercel.app
 toplu-konut-idaresi-basvurunuzu.vercel.app
 toplu-konut-idaresi-basvurusu.vercel.app
-toplu-konut-projesi-toki-gov-tr.ph
 toplu-konut.com
 toplu-konut.gravitycl.app
 toplubloklar.vercelserver.com
@@ -28688,7 +28681,6 @@ www-ontb-web-ayrica.myonlineportal.ch
 www-oran-yakintr-webcpt.myonlineportal.ch
 www-orancpt-tb-webten.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
-www-osym-gov-tr.nproxy.org
 www-othertb-justweb-cepte.myonlineportal.ch
 www-out-linetb-weptan.myonlineportal.ch
 www-oytb-extend-ayrica.myonlineportal.ch
