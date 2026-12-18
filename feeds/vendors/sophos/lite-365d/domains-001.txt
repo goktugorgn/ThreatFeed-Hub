@@ -10028,7 +10028,6 @@ aksube.click
 aksutelcarsi.com
 aksutelfirsatlarim.xyz
 akszvm-gaedphsd-hredsggdsp.sbs
-akt.17aralik-101.art
 aktar-iletisimsorgu-ekrani.sbs
 aktarimekranim.duckdns.org
 aktarimsorgurkranlariniz.sbs
@@ -15039,7 +15038,6 @@ brighttrend.shop
 brightupdates.info
 brika.surf
 brilliancefragment.shop
-briloria.com
 brily.org
 brimarto.gifts
 brindleap.click
@@ -30057,7 +30055,6 @@ istanbuladliyesorgu.org
 istanbulakvaryumu.com
 istanbulanasayfa.shop
 istanbulandlum.shop
-istanbulanlikhaberler.com
 istanbulanne.com
 istanbularaconarimbakim.store
 istanbulasli.org
@@ -33789,7 +33786,6 @@ konut-ilk.cyou
 konut-toki-firsat.sbs
 konut.2026teslimsel.cyou
 konut.81il.sbs
-konut.bsvrkn.sbs
 konut.e-isl3m.cyou
 konut.konut-ilk.cyou
 konutbasvuruaktifsongun.vercel.app
@@ -46325,7 +46321,6 @@ sanslihediyeburada.online
 sanslisponsorlu.online
 sanslisponsorluk-burada.online
 sanslisponsorlukburada.online
-santanderperu.com
 santaskagsaen.online
 santyonaxa.xyz
 santysnewy.buzz
@@ -49998,3 +49993,8 @@ t3kys.taveusercontent.com
 t3kys.telebit.app
 t3kys.telebit.io
 t3kys.tests.cx
+t3kys.tuxfamily.org
+t3kys.utwente.io
+t3kys.val.run
+t3kys.vercel.app
+t3kys.vercel.run
