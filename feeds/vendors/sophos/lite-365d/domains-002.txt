@@ -1,18 +1,3 @@
-t3kys.pagexl.com
-t3kys.paynow.cx
-t3kys.pythonanywhere.com
-t3kys.qoto.io
-t3kys.reserve-online.com
-t3kys.resindevice.io
-t3kys.rocky.page
-t3kys.rt.ht
-t3kys.same-app.com
-t3kys.shoparena.pl
-t3kys.siteleaf.net
-t3kys.square.site
-t3kys.srht.site
-t3kys.srv.us
-t3kys.streamlit.app
 t3kys.streamlitapp.com
 t3kys.surveys.so
 t3kys.taveusercontent.com
@@ -1823,7 +1808,6 @@ tomsturkiye.com
 tonan.duckdns.org
 tonanozim.duckdns.org
 tonaro.shop
-tonllinemis1emenutrapp.online
 tony-actress-maintenance-frozen.trycloudflare.com
 toofish.shop
 tookkibasvrum.cfd
@@ -2680,7 +2664,6 @@ trmaliyekurum.net
 trmaliyekurum.org
 trmaliyeportal.com
 trmaliyesorgu.net
-trmarketaralik.com.tr
 trmarketaralik.org.tr
 trmarketfirsatlari.shop
 trmarketw.shop
