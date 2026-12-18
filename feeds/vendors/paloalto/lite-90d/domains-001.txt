@@ -1457,6 +1457,7 @@ oss.aibigdatausa.com
 oss.pansy.pw
 ota.aibigdatausa.com
 otaupdate.szbboys.com
+ouler.cc
 outlook3650.com
 outsourcingwise.net
 overlord.milky1337.ru
@@ -2428,7 +2429,6 @@ xfuaxlw4-afs.icu
 101-extra-online-ozel-indirim-alisveris-sepeti-mobil-ozel-tr.eceptra-tr.online
 101-extra-online-ozel-urun-shop-alisveris-sepet-bilgileri-tr.shoptrcep.site
 101-extra-online-ozel-urun-shop-alisveris-sepet-bilgileri-tr.sponsorurun.online
-101-extra-online-sadece-bugune-ozel-alisveris-indirim-sepeti.bilgi-indirim-tr.online
 101-extra-online-shop-ozel-alisveris-urun-ve-sepet-bilgileri-tr.shopingers.online
 101-extra-online-shop-ozel-alisveris-urun-ve-sepet-bilgileri-tr.shopsetr.site
 101-extra-ozel-sadece-bugune-ozel-sepette-indirim-tr.extradacep.online
@@ -2438,7 +2438,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-mobilde.alisverix-tr.online
 101-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-tr.sepetimde-tr.online
 101-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-tr.zam070504.site
-101-extra-sadece-bugune-ozel-alisveris-indirim-tr.extra-trend.online
 101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.links36.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-mobil-tr.nz030201.site
 101-extra-sadece-bugune-ozel-alisveris-indirimi-online-tr.e-mails-tr.com
@@ -8338,7 +8337,6 @@ hizli-giris-basvuru-bbvva.sbs
 hizli-girisgrnti523.sbs
 hizli-girisim-cepte34523.sbs
 hizli-kargolar.com
-hizli-yapgecisin-yk.web.app
 hizlianlikserilkampanyalarimburada.xyz
 hizliarabakirala.com.tr
 hizliarabakirala.net
@@ -8669,7 +8667,6 @@ ilan-detay106.com
 ilan-detay109.com
 ilan-get-onayi.online
 ilan-getonayi.online
-ilan-getsiparis.online
 ilan-islem.online
 ilan-islemi.online
 ilan-mobil.com
@@ -9223,6 +9220,7 @@ kajkasfnasn.com
 kalakaldimdyorbirbasisma.sbs
 kalbimdesaklibirisin.xyz
 kalemmonst.duckdns.org
+kalimeraaliihsan.duckdns.org
 kalskemnsner.duckdns.org
 kalwndkwn.gotdns.ch
 kameran5459.duckdns.org
@@ -12634,7 +12632,6 @@ sahibinden-param-guvende.get-siparis.online
 sahibinden-param-guvende.guvenli-alisveris-hizmet.online
 sahibinden-param-guvende.guvenli-alisveris-tr.online
 sahibinden-param-guvende.ilan-detayi-tr.online
-sahibinden-param-guvende.ilan-getsiparis.online
 sahibinden-param-guvende.ilan-islem.online
 sahibinden-param-guvende.ilan-satisi.online
 sahibinden-param-guvende.ilan-servisi.online
