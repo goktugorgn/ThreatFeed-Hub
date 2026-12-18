@@ -12197,6 +12197,7 @@ avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
 avsgroupfilo.online
+avsgroupgo.online
 avsgroupkirala.com
 avsgrouprent.com
 avsgrouprentcar.com
@@ -20006,7 +20007,6 @@ efssbnqis.duckdns.org
 efsxibnsk.gleeze.com
 efsxsbkqw.sbs
 eftal.club
-eftal101harcaharcabitmez.sbs
 egebek.com.tr
 egersendeyoksancikmamhickaralara.org
 egibavukat.com
@@ -25055,7 +25055,6 @@ gun-gunbu18811-cd127ff5bd69.herokuapp.com
 gun-gunbu18812-3285633b6e8e.herokuapp.com
 gun-gunbu1881p3-cbfa42d863fb.herokuapp.com
 gun-gunbu1881p4-336652d64b42.herokuapp.com
-gunahlardankaleler.org
 gunayrestaurantsss.com.tr
 gunbirlikveberaberlikgunudur.sbs
 guncel-aktuel-urunkataloglari.cfd
@@ -28058,6 +28057,7 @@ hizlisiparislerini20n.cloud
 hizlisiparisolusturr.cloud
 hizlisorgu.org
 hizlispeteeklemengerek.net
+hizlitak1p.duckdns.org
 hizlitaoplabasvurlar.sbs
 hizlituvturkaracmuayne.web.app
 hizlivekolaysorgulamam.shop
@@ -31439,7 +31439,6 @@ kaitoxroleastt.sbs
 kaittametoofline.cfd
 kajkasfnasn.com
 kajuadam.click
-kalacakyuzunvarmi.click
 kalakaldimdyorbirbasisma.sbs
 kalakaldimorsdlrk.click
 kalamis.pakaoakgmna.cfd
@@ -45292,7 +45291,6 @@ sadeoscmslfirsatlartftrybtght.blogspot.com
 sadeosolsprisatlaybftrk11.blogspot.com
 sadeosolsprisatlaybftrk112.blogspot.com
 sadeosolsprisatlaybftrk112111.blogspot.com
-saderceonmfirsatlarstsctvp.blogspot.com
 saderete-teredesede.lol
 saderscosnfirsatrfrsalt.blogdns.com
 sadersocnsfrisatlartrr.blogdns.com
@@ -45342,7 +45340,6 @@ sadscoscnsfrsdirastlartb.blogdns.com
 sadscoscscnffirsatlartv.blogdns.com
 sadscoscscsfrisatsd.blogdns.com
 sadscosnfsfydfirsatlaty.blogdns.com
-sadscsccofrisatlartcv.blogdns.com
 sadsdcsortfrisatlartrc.blogspot.com
 sadsdcsortfrisatlartrcbv.blogspot.com
 sadsdcsortfrisatlartrcbvyt.blogspot.com
@@ -46195,7 +46192,6 @@ salcrfdebuyil.cfd
 saldalibizker.online
 saldalibizker.sbs
 saldsaldsaldsadpoool.net
-saldxi.click
 salealert.vu
 salecraft.store
 salegrid.store
@@ -46846,7 +46842,6 @@ seninle.kampanyaboyunca.cloud
 seniseviyorumyadaichliebe5.click
 seniseviyorumyadaichliebe6.click
 seniseviyorumyadaichliebe9.click
-senistanbulsunmusunmu.mooo.com
 senisteyaptiririm.shop
 sennerdesncabkgelbasvr81.info
 sennorion.com
@@ -48085,7 +48080,6 @@ sok-market-com-22abbbdsok-mar-ket.cfd
 sok-market-online-com11firsatlarxx.cfd
 sok-market-online.com.tr
 sok-market-online.online
-sok-market-sinirda.cfd
 sok-marketler-kampanyasi-stoklarla52052052.sbs
 sok-marketler-magazacilik.cfd
 sok-martta.sbs
@@ -49998,3 +49992,9 @@ t3kys.telebit.io
 t3kys.tests.cx
 t3kys.tuxfamily.org
 t3kys.utwente.io
+t3kys.val.run
+t3kys.vercel.app
+t3kys.vercel.run
+t3kys.w-corp-staticblitz.com
+t3kys.w-credentialless-staticblitz.com
+t3kys.w-staticblitz.com

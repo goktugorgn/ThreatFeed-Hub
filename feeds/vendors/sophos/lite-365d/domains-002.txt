@@ -1,9 +1,3 @@
-t3kys.val.run
-t3kys.vercel.app
-t3kys.vercel.run
-t3kys.w-corp-staticblitz.com
-t3kys.w-credentialless-staticblitz.com
-t3kys.w-staticblitz.com
 t3kys.wal.app
 t3kys.web.app
 t3kys.webflowtest.io
@@ -2905,7 +2899,6 @@ tuncelisubesndyz.giize.com
 tunehuban.com
 tunexia.gifts
 tupras-islamictradings.com
-tuprasmenkul.com
 turanpanel.xyz
 turansorgupanel.xyz
 turansystems2.xyz

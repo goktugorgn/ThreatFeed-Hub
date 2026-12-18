@@ -2981,7 +2981,6 @@ xfuaxlw4-afs.icu
 360arabam.com
 360aracim.vercel.app
 36186619578.cloud
-3635627262.sbs
 365214789prmsynnbsvrrkmpnyyyy.online
 365214789prmsynnbsvrrkmpnyyyy.pro
 365214snfrlstarrkmpnyaabasvrr.info
@@ -4402,6 +4401,7 @@ avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
 avsgroupfilo.online
+avsgroupgo.online
 avsgroupkirala.com
 avsgrouprent.com
 avsgrouprentcar.com
@@ -8367,6 +8367,7 @@ hizlirentacarkirala.net
 hizlirnvdu.duckdns.org
 hizliservis-35bca7801b37.herokuapp.com
 hizlisgecisnayolsyukleyn.art
+hizlitak1p.duckdns.org
 hizliyapiyoruzherseyi.duckdns.org
 hizlkmsorgu.web.app
 hizmet-akbank.ph
@@ -11626,7 +11627,6 @@ paysaklik.live
 paytrodemetoken843758974385787878787.netlify.app
 pazarama-bireysel-siparisim.com
 pazarama-hemen-siparis.com
-pazarama-online-siparis.com
 pazarama.alisveris-detayi.com
 pazarama.alisverisfirsati.com
 pazarama.alisverisfirsatlari.com
@@ -11920,7 +11920,6 @@ pttavm-hemenogrenin.web.app
 pttavm-hizli-gecisyklemsiyap.web.app
 pttavm-kilometredetaykolayca.web.app
 pttavm-kmsxrgulama.web.app
-pttavm-online-siparis.com
 pttavm-siparis.ile-guvenlice-web-tr.com
 pttavm-siparisim.ile-guvenlice-web-tr.com
 pttavm.bireysel-ilan.com
