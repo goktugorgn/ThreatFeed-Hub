@@ -4910,12 +4910,10 @@ bircan.22web.org
 bireysel-basvur.my-homeip.de
 bireysel-basvuru.my-homeip.de
 bireysel-basvurum.com
-bireysel-bireysel-ziraat.my-homeip.de
 bireysel-cebte.my-homeip.de
 bireysel-cepte.my-homeip.de
 bireysel-giris-cepteb.my-homeip.de
 bireysel-indirim.online
-bireysel-zirai-tarim.my-homeip.de
 bireysel.top
 bireysel.ziraat.a-cn.com
 bireyselbasvurum.blogspot.com
@@ -5170,6 +5168,7 @@ bumuhugufe-rererpoli.lol
 bumuhuguferede-desedede.lol
 buncaeacsdv.duckdns.org
 bundansonrasahalar.duckdns.org
+bunlarsana.abrdns.com
 bunuarayanburada.sbs
 bunuduyandayanamaz.xyz
 bunuencoksenisters.sbs
@@ -5409,7 +5408,6 @@ cepteteb-ayricalikli.myonlineportal.at
 cepteteb-com-tr-emekli-kampanya.myonlineportal.ch
 cepteteb-com-tr-emekli-ozel.my-homeip.de
 cepteteb-com-tr-emekliler.myonlineportal.ch
-cepteteb-com-tr-emekliye-ozell.my-homeip.de
 cepteteb-den.my-homeip.de
 cepteteb-emekli-teb.my-homeip.de
 cepteteb-emeklinin-yaninda.my-homeip.de
@@ -6065,6 +6063,7 @@ dymensiontalents.xyz
 dynamicsailboat.com
 dynexly.com
 dyref.com
+dyson.one
 dysoreli.com
 e-alisveris-kampanyalar.sbs
 e-alisveris.sbs
@@ -6998,6 +6997,7 @@ filemobil.com.tr
 filemobil.cyou
 filemobil.duckdns.org
 filemobil.tr
+filemrketindirimlerisz.com
 filemrktm.click
 filenwgun.giize.com
 fileonline365market.shop
@@ -11080,6 +11080,7 @@ newapi.pro
 newbooker.com
 newehv.mariehv7.qzz.io
 newly1-iste64.cfd
+newsbandelandersa.duckdns.org
 newsbox-2026.co.com
 newsbrightglow.digital
 newsdigestdesk.com
@@ -14535,6 +14536,7 @@ tuwwtukr.govt.hu
 tvmfjndj.shop
 tvs-randvenuz.com
 tvs-randvenuz.net
+tvs-randvenuz.site
 tvtr-randevu.web.app
 tvtrarcmynb.sbs
 tvtrkkkrdnvvvuu.duckdns.org
@@ -15189,11 +15191,8 @@ www-cepteteb-com-tr-firsatlar.my-homeip.de
 www-cepteteb-com-tr-online-kampanya.myonlineportal.ch
 www-cepteteb-com-tr-online-kampanya.myonlineportal.de
 www-cepteteb-com-tr-promosyon.my-homeip.de
-www-cepteteb-emekli-kampanyalari.my-homeip.de
-www-cepteteb-emekliye.my-homeip.de
 www-cepteteb-li-com.myonlineportal.ch
 www-cepteteb.my-homeip.de
-www-ceptetebden-ayricalik.my-homeip.de
 www-ceptetebliye-ayricalikli.my-homeip.de
 www-ceptetebmobil-com-tr.my-homeip.de
 www-ceptetep-com-kampanya.my-homeip.de
