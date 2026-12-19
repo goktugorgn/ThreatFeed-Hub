@@ -13045,6 +13045,7 @@ basvuru-odeme.online
 basvuru-sayfasi.duckdns.org
 basvuru-sistem.com
 basvuru-sistemleri.site
+basvuru-ssonuc.servehttp.com
 basvuru-techbance.tech
 basvuru-tse.org
 basvuru-yap.online
@@ -110254,6 +110255,7 @@ www-webactry-cptetbde.myonlineportal.ch
 www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
+www-wptecpte-vertizy-tptan.myonlineportal.ch
 www-yapi-kredi-cekiliskatilim.gq
 www-yapikredi-cekilisworld.tk
 www-yapikredi77yilindahediyeler.com

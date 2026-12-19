@@ -1,6 +1,3 @@
-t3bilimturkiye.telebit.app
-t3bilimturkiye.telebit.io
-t3bilimturkiye.utwente.io
 t3bilimturkiye.val.run
 t3bilimturkiye.w-staticblitz.com
 t3bilimturkiye.wixsite.com
@@ -5939,6 +5936,7 @@ www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
+www-wptecpte-vertizy-tptan.myonlineportal.ch
 www-ziraat-bank-com-tr-internet-islemleri.my-homeip.de
 www-ziraatbank-com-tr-mobil-ekran.my-homeip.de
 www.5mp.eu
