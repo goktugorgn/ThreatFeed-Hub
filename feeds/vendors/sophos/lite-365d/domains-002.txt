@@ -1,3 +1,4 @@
+t3akademi.keliweb.cloud
 t3akademi.leadpages.co
 t3akademi.lpages.co
 t3akademi.noticeable.news
@@ -2631,6 +2632,7 @@ trendyol-poc.ommateum.ninja
 trendyol-siparistamamla.com
 trendyol-siparistamamla.com.tr
 trendyol-siparistamamla.online
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.e-guvende-alisverim.com
 trendyol.e-hizmetler-35.sbs
 trendyol.eonaylihizmetin.com
