@@ -1,3 +1,6 @@
+t3bilimturkiye.aem.reviews
+t3bilimturkiye.barsy.bg
+t3bilimturkiye.barsy.online
 t3bilimturkiye.barsyonline.com
 t3bilimturkiye.botda.sh
 t3bilimturkiye.botdash.gg
@@ -1801,7 +1804,6 @@ toggodeme.online
 toggotomobil.com
 toggotomobil.net
 toggotoyedek.com
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com

@@ -4454,6 +4454,7 @@ avsbireyselkirala.com
 avsbireyselkiralama.com
 avscarfilogom.com
 avscarsfilo.com
+avscarturkey.net
 avscomtr.com
 avseasecsae.opik.net
 avsfiiloarackirala.com
@@ -4485,6 +4486,7 @@ avsfilorentkirala.com
 avsfilorentkiralama.com
 avsfilorezervasyon.net
 avsfiloturkey.net
+avsgoarac.com
 avsgocar.com
 avsgroupcar.com
 avsgroupcar.online
@@ -8073,6 +8075,7 @@ hemenotomobilkirala.com
 hemenotomobilkirala.net
 hemenotomobilkiralama.com
 hemenotomotiv.com
+hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
 hemenrentacarfilo.net
@@ -11702,7 +11705,6 @@ pazarama.odeme-onay-1293.com
 pazarama.odemeguvende.com
 pazarama.onayda-sepet-7185.com
 pazarama.onayda-sepet-7186.com
-pazarama.onlineservisler.com
 pazarama.param-guvende.org
 pazarama.sepet-odemeler-2211.com
 pazarama.sepet-odemeler-2212.com
@@ -13963,7 +13965,6 @@ toggkampanya.com
 toggkredibasvurum.netlify.app
 toggmobilite.autos
 toggmobilite.com
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com

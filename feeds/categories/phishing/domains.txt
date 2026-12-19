@@ -11759,6 +11759,7 @@ avscarfilom.com
 avscarrent.genel-merkez.com.tr
 avscarrental.net
 avscarsfilo.com
+avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
 avseasecsae.opik.net
@@ -11781,6 +11782,7 @@ avsfilorent.com
 avsfilorental.com
 avsfiloturkey.net
 avsglobalkiralama.xyz
+avsgoarac.com
 avsgocar.com
 avsgroupcar.com
 avsgroupcar.online
@@ -46605,6 +46607,7 @@ hemenolsnn.xyz
 hemenotoarackiralama.com
 hemenotomobilkirala.com
 hemenotomotiv.com
+hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
 hemenozelbasvurubinnce.tech
@@ -98521,7 +98524,6 @@ toggonkayit.com.tr
 toggonsatis.com.tr
 toggonsatis.site
 toggotomobil.net
-toggprodcdn.blob.core.windows.net
 toggreserve.com
 toggresmitr.com
 toggrezerv.com
