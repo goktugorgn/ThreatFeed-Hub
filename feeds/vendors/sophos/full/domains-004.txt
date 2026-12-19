@@ -1,3 +1,4 @@
+axesfirsat.net.tr
 axesfirsat.org.tr
 axesfirsatlari.com.tr
 axesfirsatlari.net.tr
@@ -27580,6 +27581,7 @@ btcturk.cm
 btcturk.co.in
 btcturk.com.de
 btcturk.com.mx
+btcturk.digital
 btcturk.kampanyadetay.app
 btcturk.kriptom.cc
 btcturk.kriptom.info
@@ -49996,5 +49998,3 @@ denizbnkmobiss.duckdns.org
 denizbnknaolinemoblile-com.net
 denizbnkonaaay.net
 denizbnkonline.com
-denizbnkonlineisjemler-com.net
-denizbnkonlineislemler-com.net

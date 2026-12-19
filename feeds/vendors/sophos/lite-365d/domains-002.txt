@@ -1,11 +1,3 @@
-t3bilimturkiye.aem.reviews
-t3bilimturkiye.barsy.bg
-t3bilimturkiye.barsy.online
-t3bilimturkiye.barsyonline.com
-t3bilimturkiye.botda.sh
-t3bilimturkiye.botdash.gg
-t3bilimturkiye.boutir.com
-t3bilimturkiye.buyshop.jp
 t3bilimturkiye.canva-apps.cn
 t3bilimturkiye.cloudns.club
 t3bilimturkiye.cloudns.eu
@@ -549,6 +541,7 @@ tarimkoop.com
 tarimkooparatif.vercel.app
 tarimkooperatif-market.blogdns.com
 tarimkoopmarket.sbs
+tarimkoopmsfc.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperetifarket.blogdns.com
@@ -1827,9 +1820,7 @@ token-merkezi.online
 tokenmerkezi.online
 tokgirisilerimgovtr.sbs
 tokgirisislemleredevlet.cfd
-tokgirislerimgovtr.cyou
 tokgirislerimgovtr.sbs
-tokgirislerimizgovtr.sbs
 tokgirisresmibakanlikgovtr-sosyalgov.sbs
 tokgovtrkurumsal.cyou
 toki-2026-basvuru.sbs
@@ -4804,7 +4795,6 @@ vividtcabin.com
 vivineia.com.tr
 viwixeu.digital
 vixmenor.com
-vixolita.sbs
 vixor.qpon
 viyau.cn
 vizyona.gifts
@@ -4958,6 +4948,7 @@ vueriok.live
 vufyqa.asia
 vugca.cn
 vugufere-filospdere.lol
+vugufueredesedelilosede.pics
 vuguhudere-redesede.lol
 vuguhuferedelilosed.lol
 vuguhufuere-redesedeli.lol
@@ -6614,7 +6605,6 @@ yapimobille.org.tr
 yapimobilsenin.com
 yapisalkonutlar.baby
 yapisalkonutlar.lat
-yapisalkonutlar.lol
 yapisalkonutlar.mom
 yapisalkonutlar.pics
 yapisalseyler.co
@@ -6704,7 +6694,6 @@ yatirim-finansman.com
 yatirim-firsatsss.melone.fun
 yatirim-fonu.com
 yatirim-fonu.live
-yatirim-guncel-bilgiler.info
 yatirim-guncel.info
 yatirim-gunlugu.pro
 yatirim-haberleri.world
