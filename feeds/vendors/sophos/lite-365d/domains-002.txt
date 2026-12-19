@@ -1,16 +1,3 @@
-t3bilimturkiye.cloudns.in
-t3bilimturkiye.cloudns.info
-t3bilimturkiye.codeberg.page
-t3bilimturkiye.cyon.link
-t3bilimturkiye.ddns-ip.net
-t3bilimturkiye.definima.net
-t3bilimturkiye.fastly-terrarium.com
-t3bilimturkiye.filegear.me
-t3bilimturkiye.firebaseapp.com
-t3bilimturkiye.gitpage.si
-t3bilimturkiye.grayjayleagues.com
-t3bilimturkiye.hatenablog.com
-t3bilimturkiye.hf.space
 t3bilimturkiye.is-a-fullstack.dev
 t3bilimturkiye.is-cool.dev
 t3bilimturkiye.jouwweb.site
@@ -6331,7 +6318,6 @@ xn--tebbankas-online-iqc.my-homeip.de
 xn--temmuzfrsatlaragatbbvaslennmenuler-hcfhim.site
 xn--temmuzfrsatlarbvagarantsslemmenulermn-nrfhjbalb.shop
 xn--toki-twc.com
-xn--tokibavur-52b.com
 xn--trendyol-ylmaz-ticaret-ile-siparisi-tamamla-2mg.com
 xn--turkiyevarlkfonu-kqc.com
 xn--tuvtrkarac-deb.com

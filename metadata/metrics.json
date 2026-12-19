@@ -1,7 +1,7 @@
 {
   "threatfeed_invalid_records_total": 0,
-  "threatfeed_last_success_timestamp": 1797705092.064629,
+  "threatfeed_last_success_timestamp": 1797708694.526559,
   "threatfeed_records_total": 512209,
-  "threatfeed_sync_duration_seconds": 23.745,
+  "threatfeed_sync_duration_seconds": 38.784,
   "threatfeed_sync_success": 1
 }
