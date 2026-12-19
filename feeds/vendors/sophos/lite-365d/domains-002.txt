@@ -1,6 +1,3 @@
-t3akademi.leadpages.co
-t3akademi.lpages.co
-t3akademi.noticeable.news
 t3akademi.reserve-online.com
 t3akademi.resindevice.io
 t3akademi.rocky.page
@@ -1922,7 +1919,6 @@ tokibasvuru.myonlineportal.eu
 tokibasvuru.pages.dev
 tokibasvuru.shop
 tokibasvurularim.info
-tokibasvurulr.my
 tokibasvurum.sbs
 tokibasvurun.xyz
 tokibasvuruonay.com
@@ -2631,6 +2627,7 @@ trendyol-poc.ommateum.ninja
 trendyol-siparistamamla.com
 trendyol-siparistamamla.com.tr
 trendyol-siparistamamla.online
+trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107310.pages.dev
 trendyol-two-arts-kadin-925-ayar-gumus-kugu-kolye-p-107335.pages.dev
 trendyol.e-guvende-alisverim.com
 trendyol.e-hizmetler-35.sbs
@@ -2761,6 +2758,7 @@ trezorstart.net
 trfabrikadanhalka.info.tr
 trfabrikadanhalka.org.tr
 trftx.cfd
+trgarantix.win
 trgirisacikdenizkayit.vercel.app
 trgonlirneislemmenurnbonusum.space
 trguncel.vip
@@ -6607,7 +6605,6 @@ yapikredi.com.ph
 yapikredi.giris.2g0c.com
 yapikredibireyselmobileorgtr.vercel.app
 yapikredidijitalkampanya.vercel.app
-yapikrediemekliler.unaux.com
 yapikredifaizsiz.urganltd.com
 yapikredikampanya.vercel.app
 yapikredimiran.duckdns.org
