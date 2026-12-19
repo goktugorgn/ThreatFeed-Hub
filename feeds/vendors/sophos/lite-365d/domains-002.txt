@@ -1,5 +1,3 @@
-t3bilimturkiye.aem.page
-t3bilimturkiye.aem.reviews
 t3bilimturkiye.barsy.bg
 t3bilimturkiye.barsy.online
 t3bilimturkiye.barsyonline.com
