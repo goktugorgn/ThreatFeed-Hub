@@ -7951,6 +7951,7 @@ bilgilendirme-shop.online
 bilgilendirme-tr.online
 bilgilendirmearayuzu.abrdns.com
 bilgilendirmebasvurus12343123.com
+bilgilendirmebasvurus12352334.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
@@ -23062,7 +23063,6 @@ rakvtxsdn.cc
 rallyhollow.com
 ralphlaurenturkiye.me
 ralphslaurenturkiye.com
-ramsparkgirisi.sbs
 randbevhszlsd.online
 randbevhszlsd.store
 randeuvhziosdmbrus.store
@@ -26873,7 +26873,6 @@ toplukonutdetayli.verceljs.com
 toplukonutdetayli.vercelsh.com
 toplukonutevdetaylari.vercelhost.com
 toplukonuthh.verceldomain.com
-toplukonutidareleri358122.vercel.app
 toplukonutidaresi.gravitycl.app
 toplukonutidaresibabygangsubesi.vercel.app
 toplukonutidaresigungecmiyoryenibiseyolmasin.vercel.app
@@ -28891,6 +28890,7 @@ www-page-cpte-ayrica.myonlineportal.ch
 www-parttb-cepte-ayrica.myonlineportal.ch
 www-partytb-web-live.myonlineportal.ch
 www-paylasimweb-cpttb-veptn.myonlineportal.ch
+www-pblcvb-vepcept-ayrca2.myonlineportal.ch
 www-pertb-page-cepte.myonlineportal.ch
 www-pirantech.com
 www-pirantech.net

@@ -14074,6 +14074,7 @@ bilgilendirme-tr.online
 bilgilendirme-trxx.xyz
 bilgilendirmearayuzu.abrdns.com
 bilgilendirmebasvurus12343123.com
+bilgilendirmebasvurus12352334.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmelerimiz.abrdns.com
@@ -49997,4 +49998,3 @@ t3bilimturkiye.is-a-fullstack.dev
 t3bilimturkiye.is-cool.dev
 t3bilimturkiye.jouwweb.site
 t3bilimturkiye.keliweb.cloud
-t3bilimturkiye.leadpages.co
