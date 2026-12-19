@@ -1,13 +1,3 @@
-t3akademi.siteleaf.net
-t3akademi.streamlitapp.com
-t3akademi.taveusercontent.com
-t3akademi.telebit.app
-t3akademi.telebit.io
-t3akademi.utwente.io
-t3akademi.val.run
-t3akademi.w-staticblitz.com
-t3akademi.wixsite.com
-t3akademi.zone.id
 t3bilimturkiye.aem.page
 t3bilimturkiye.aem.reviews
 t3bilimturkiye.barsy.bg
@@ -7177,7 +7167,6 @@ yilsonupromosyonlari-teb.my-homeip.de
 yinebilir.com
 yinecrfsaaylrm.cfd
 yinegolecokyaklastik.cfd
-yinenerdesin.click
 yineyeniyenden.cfd
 yinveyang.sbs
 yinveyang10.sbs
