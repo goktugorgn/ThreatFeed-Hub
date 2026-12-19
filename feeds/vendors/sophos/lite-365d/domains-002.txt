@@ -1,3 +1,4 @@
+t3akademi.zone.id
 t3bilimturkiye.aem.page
 t3bilimturkiye.aem.reviews
 t3bilimturkiye.barsy.bg
@@ -1243,7 +1244,6 @@ teksancesbrdasance.cfd
 teksenbilisimn.com
 teksicse.net
 teksoksiparisi.cloud
-teksozlnscsfirsatcvst.com
 tektikileelindee.me
 tektikileevinegelsin.com
 tektikilesanagelsin.com
@@ -7141,7 +7141,6 @@ yildizlaradogrubakiye.lat
 yildizlardabuhafta.duckdns.org
 yildizlardasecili.sbs
 yildizlarraftagel.duckdns.org
-yildizlarsepeti.sbs
 yildizlarsscd.cfd
 yildizpazartesiurunleri.duckdns.org
 yildizvarburafta.duckdns.org
@@ -7379,6 +7378,7 @@ yonlendiriliyorjssyhsb.duckdns.org
 yonlendiriliyors314.duckdns.org
 yonlendiriliyorsundawea.duckdns.org
 yonlendiriliyorsundj.duckdns.org
+yonlendiriliyorsunuz-amp.icu
 yonlendiriliyorsuuzsea2.duckdns.org
 yonlendiriliyorusyairan.duckdns.org
 yonlendiriliyrsundunz.duckdns.org
