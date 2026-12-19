@@ -1,12 +1,3 @@
-t3akademi.zone.id
-t3bilimturkiye.aem.page
-t3bilimturkiye.aem.reviews
-t3bilimturkiye.barsy.bg
-t3bilimturkiye.barsy.online
-t3bilimturkiye.barsyonline.com
-t3bilimturkiye.botda.sh
-t3bilimturkiye.botdash.gg
-t3bilimturkiye.boutir.com
 t3bilimturkiye.buyshop.jp
 t3bilimturkiye.canva-apps.cn
 t3bilimturkiye.cloudns.club
@@ -4871,7 +4862,6 @@ voidcipher.vip
 voidravenstorm.top
 voidreaver.pro
 voidsec.vip
-voidturk.com
 voitry.com
 vokcarti.tr
 vokmerqa.gifts
@@ -6851,7 +6841,6 @@ yengzlis2026.com
 yeni-bm-yenifirsatlarim.vercel.app
 yeni-gorus-acisi.sbs
 yeni-kampanya-cepte-sok.duckdns.org
-yeni-nesil-bilim.digitalkick.cfd
 yeni-onlnesrgula-ekrani.sbs
 yeni-parti-bagis.com
 yeni-parti.uk
