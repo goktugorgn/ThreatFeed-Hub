@@ -1,9 +1,3 @@
-t3bilimturkiye.aem.reviews
-t3bilimturkiye.barsy.bg
-t3bilimturkiye.barsy.online
-t3bilimturkiye.barsyonline.com
-t3bilimturkiye.botda.sh
-t3bilimturkiye.botdash.gg
 t3bilimturkiye.boutir.com
 t3bilimturkiye.buyshop.jp
 t3bilimturkiye.canva-apps.cn
@@ -1888,7 +1882,6 @@ toki-toplukonut.gravitycl.app
 toki-toplukonut.vercel.app
 toki-toplukonutlar.vercel.app
 toki.fastbsvuru.click
-toki.fastbsvuru.life
 toki2006-vercel.vercel.app
 toki2025basvuru.online
 toki2025basvuru.wuaze.com
@@ -5841,6 +5834,7 @@ www-only-tb-ceptewby.myonlineportal.ch
 www-ontb-web-ayrica.myonlineportal.ch
 www-oran-yakintr-webcpt.myonlineportal.ch
 www-orancpt-tb-webten.myonlineportal.ch
+www-organizationtb-cpt-vptn2.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
 www-osym-gov-tr.nl
 www-osym-gov-tr.nproxy.org
@@ -6610,7 +6604,6 @@ yapimobille.com.tr
 yapimobille.org.tr
 yapimobilsenin.com
 yapisalkonutlar.baby
-yapisalkonutlar.click
 yapisalkonutlar.lat
 yapisalkonutlar.lol
 yapisalkonutlar.mom
@@ -7424,7 +7417,6 @@ youtubechannelcopyright.help
 youtubecopyright.help
 youtubefind.top
 yoxjsensordkzb.com
-yoyohuhuferde.myonlineportal.de
 yozatw.buzz
 yozgat.fun
 yphizlimobil.click

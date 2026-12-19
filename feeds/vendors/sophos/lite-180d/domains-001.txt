@@ -621,10 +621,7 @@ bakeit.lat
 balonx.online
 bananafastfile.com
 bancaporinternetbbmx.online
-baoxis.cc
-baoyuw2s.s3.ap-southeast-1.amazonaws.com
 bartsen284.online
-baskwms.top
 bbs.km.vc
 bbs.wlzx.link
 bbsteknoloji.com
@@ -2073,7 +2070,6 @@ msdn.ajax-microsoft.com
 msedge-api-cdp-microsoft.serveftp.com
 mslearn.online
 mslivetest.duckdns.org
-msopsa.top
 msws-updates.ddns.me
 msxf.info
 msxfweb.net
@@ -2771,7 +2767,6 @@ scontent.storys.top
 screenly.cam
 screenserv.com
 scriptdemo.top
-sdcwww.oss-ap-southeast-1.aliyuncs.com
 sdhqrj.com
 sdk.dl.wel1.ru
 sdkmob.org
@@ -2862,7 +2857,6 @@ site.vietnam852.com
 sitin.ai
 sitmarks.xyz
 sitmarx.site
-sjdkjj23.s3.ap-southeast-1.amazonaws.com
 sk.4n6wgt.info
 sk.7yp9nc.info
 skeegulduz.blog
@@ -3549,7 +3543,6 @@ xfxvnb.info
 xiaofei.life
 xiaoxiaosu.asia
 xic054u2oib8qo6.icu
-xijkwm2.s3.ap-southeast-1.amazonaws.com
 xinq1.com
 xiongmaodaxia.top
 xj39k2update.pythonanywhere.com
@@ -3594,7 +3587,6 @@ yffmt7eb4kclzmh.icu
 yg2gh9erfyh5f4g.top
 ygo2f0xzm2qmun3.icu
 yibncwaixwewai.top
-yifubafu.s3.ap-southeast-1.amazonaws.com
 yilishe.com
 yimxg25tiy.com
 yiwen.hk
@@ -5032,6 +5024,7 @@ xfuaxlw4-afs.icu
 5896328bsrrprsmynnkmpny.click
 59000124.sbs
 59127768203882.cloud
+59353prmsykmpnyabsvr.online
 5943kmpnyasadprsmyn.online
 5959snfprsmasdj.info
 5959snfprsmasdj.pro
@@ -8697,7 +8690,6 @@ buzzflixra.com
 buzzlancing.com
 bva-appbonus.shop
 bva-bsvrs.lat
-bva-bsvru.lat
 bva-click.lat
 bva-customer.sbs
 bva-digital.shop
@@ -12191,6 +12183,7 @@ fisios2-delectus26.sbs
 fisios2-qui70.sbs
 fisios3-velit95.sbs
 fisios5-amet89.sbs
+fissler-turkiye.com
 fitluma.xyz
 fivemsevmeyenerkekler.xyz
 fixstuanceos.xyz
@@ -22909,7 +22902,6 @@ qbknrsprmsynsr.xyz
 qbvn83748.click
 qelmarku.com
 qelomarix.eu
-qelpazar.gifts
 qelretio.gifts
 qelunatrix.capital
 qelvaxo.gifts
@@ -23697,6 +23689,7 @@ safcdzxg.art
 safety-languag-gr-web.myonlineportal.ch
 safety-mcc.com
 safezmnhmn.net
+safirpasta.com
 safjafjsafjfassafjkasfjk.duckdns.org
 safksafsafkjasfjkfssssfasafasafkj.com
 safokascnawknwe.giize.com
@@ -25501,7 +25494,6 @@ sosylkiralamabsvr.xyz
 soulyoga.icu
 source-management.myonlineportal.ch
 south-shoulder-tags-construct.trycloudflare.com
-sovaro.online
 sowixpro.tr
 soxzr300xbsvruzrt0xf423sadvc.click
 soylebisaat.duckdns.org
@@ -28935,6 +28927,7 @@ www-only-tb-ceptewby.myonlineportal.ch
 www-ontb-web-ayrica.myonlineportal.ch
 www-oran-yakintr-webcpt.myonlineportal.ch
 www-orancpt-tb-webten.myonlineportal.ch
+www-organizationtb-cpt-vptn2.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
 www-othertb-justweb-cepte.myonlineportal.ch
 www-out-linetb-weptan.myonlineportal.ch
