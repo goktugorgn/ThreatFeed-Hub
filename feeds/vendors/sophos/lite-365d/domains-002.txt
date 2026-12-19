@@ -1,6 +1,3 @@
-t3bilimturkiye.canva-apps.cn
-t3bilimturkiye.cloudns.club
-t3bilimturkiye.cloudns.eu
 t3bilimturkiye.cloudns.in
 t3bilimturkiye.cloudns.info
 t3bilimturkiye.codeberg.page
@@ -1922,7 +1919,6 @@ tokikonut10000000146.vercel.app
 tokikonut20giris.vercel.app
 tokikonutbasvurulari2.vercel.app
 tokikonuthamurabi.vercel.app
-tokikonutlari.com
 tokikonutumbasvur.click
 tokikurasonuc.org
 tokikurasorgulama.com
@@ -2445,6 +2441,7 @@ trainhub.site
 trainhub.store
 trakd6620.nicepage.io
 traktor65dsaf.nicepage.io
+traktorfamlla.duckdns.org
 tralalero-user.bandit.wtf
 tralkegr.duckdns.org
 tramdarsa.net
@@ -3444,6 +3441,7 @@ tuv.12855w652.forum
 tuvaracmuaynelerimizinyeri.com.ph
 tuvaslaturtuv.com
 tuvastuvastuv.com
+tuvastuvlaaatuv.com
 tuvexlo.cfd
 tuvgturk.digital
 tuvhizlihizmetmobil.site
@@ -6611,6 +6609,7 @@ yapisalseyler.co
 yapisubeekranim.duckdns.org
 yapizamaniyapizamani81.site
 yapkrdl40000-swkekwdskdks.com
+yapkredi-tr.com
 yaplkredl.sbs
 yaplkredlsubem.duckdns.org
 yapmakicinyapanlardadavar.sbs
@@ -6837,7 +6836,6 @@ yengunyenheyecanherseyburdaesenedersn.click
 yengzlis2026.com
 yeni-bm-yenifirsatlarim.vercel.app
 yeni-gorus-acisi.sbs
-yeni-kampanya-cepte-sok.duckdns.org
 yeni-onlnesrgula-ekrani.sbs
 yeni-parti-bagis.com
 yeni-parti.uk
