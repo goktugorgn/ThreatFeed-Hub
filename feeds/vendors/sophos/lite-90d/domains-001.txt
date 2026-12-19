@@ -2424,7 +2424,6 @@ xfuaxlw4-afs.icu
 101-29kasimdaonir.org
 101-29kasimdaonlg.org
 101-alisveris-extra-cebinde-tr.sepetindevar.online
-101-bugune-ozel-extra-indirim-sadece-online-tr.marketplus-tr.online
 101-bugune-ozel-mobil-alisveris-extra-indirimleri-tr.shopmax-tr.online
 101-cebinde-alisveris-extra-tr.bilgicepte.online
 101-cep-alisveris-mobil-tr.indirim-cepte.blog
@@ -2460,7 +2459,6 @@ xfuaxlw4-afs.icu
 101-extra-bugune-ozel-online-alisveris-sepeti-mobilde-tr.bireyselcep-mobilde.online
 101-extra-bugune-ozel-online-alisveris-tr.cepsvar.online
 101-extra-bugune-ozel-online-mobil-indirim.mooo.com
-101-extra-cepte-online-siparis-onay-bugune-ozel-indirim-tr.mobils-tr.online
 101-extra-mobil-alisveris-bugune-ozel-indirim-tr.shoplas-tr.online
 101-extra-mobil-alisveris-cep.trendburdacep.online
 101-extra-mobil-alisveris-mobil.trendextracep.online
@@ -2517,7 +2515,6 @@ xfuaxlw4-afs.icu
 101-extra-mobil-sadece-online-ozel-indirim-bilgilendirme-tr.albox-tr.online
 101-extra-mobil-sadece-online-ozel-sepet-indirimleri.bilgilendir-sepet.online
 101-extra-mobilde-sadece-online-ozel-urunler-alisveris-sepeti.trendde-tr.online
-101-extra-mobile-ozel-indirim-sadece-bugune-ozel-tr.prime-store-tr.online
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-alisveris-tr.onlinetrde.click
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
@@ -2560,7 +2557,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-bugune-ozel-indirim-sepete-ekle-tr.mobils-bilgide.online
 101-extra-sadece-bugune-ozel-indirim-sepeti-cepte-tr.b70004.site
 101-extra-sadece-bugune-ozel-indirim-sepeti-tr-shop.tr-sepettex.online
-101-extra-sadece-bugune-ozel-indirim-shop-sepet-indirimi-tr.buy-tr.online
 101-extra-sadece-bugune-ozel-indirimli-sepet-shop-tr.onlinecep-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-shops.shops-trendtr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
@@ -2591,7 +2587,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-bugune-ozel-shop-sepet-indirimi-tr.hesapta-tr.online
 101-extra-sadece-bugune-ozel-shop-sepet-indirimleri-tr.vipde-indirim.online
 101-extra-sadece-internete-bugune-ozel-alisveris-indirimi-tr.alisveris-sepeti.online
-101-extra-sadece-mobil-online-shop-indirim-sepeti-tr.store-ceptr.online
 101-extra-sadece-online-alisveris-tr.alisverisburada.top
 101-extra-sadece-online-bugune-ozel-alisveris-indirim-sepeti-tr.shops-alisveris-tr.online
 101-extra-sadece-online-bugune-ozel-alisveris-indirimi-tr.extrago-tr.online
@@ -2600,7 +2595,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-online-bugune-ozel-alisveris-mobil-indirimleri.shop-cep-sepet-tr.online
 101-extra-sadece-online-bugune-ozel-alisveris-sepeti-tr.bizimsepet-tr.site
 101-extra-sadece-online-bugune-ozel-alisveriste-indirim.shps-cep.online
-101-extra-sadece-online-bugune-ozel-indirim-sepeti-tr.carts-tr.online
 101-extra-sadece-online-bugune-ozel-online-sepet-alisveris-tr.shopta-tr.online
 101-extra-sadece-online-ozel-alisveris-indirim-bilgi-tr.cebindeki.online
 101-extra-sadece-online-ozel-alisveris-indirim-sepeti-tr.4111z.site
@@ -2612,9 +2606,7 @@ xfuaxlw4-afs.icu
 101-extra-sadece-online-ozel-indirim-alisveris-sepette.cepindeki-indirim.online
 101-extra-sadece-online-ozel-indirimli-alisveris-sepette-mobil.sepetss-tr.online
 101-extra-sadece-online-ozel-indirimli-alisveris-sepette-tr.mobilcitr.online
-101-extra-sadece-online-ozel-mobil-indirim-sepeti-tr.services-cep.online
 101-extra-sadece-online-ozel-mobil-tr.shopinger.top
-101-extra-sadece-online-ozel-mobilde-indirim-sepette-tr.elektro-tr.online
 101-extra-sadece-online-ozel-sepet-indirimleri-mobilde-tr.cepteburda.online
 101-extra-sadece-online-ozel-shop-urun-bilgileri-alisveris.bilgiselshopier.site
 101-extra-sepette-indirim-sadece-bugune-ozel-tr.getshop-tr.online
@@ -2633,7 +2625,6 @@ xfuaxlw4-afs.icu
 101-mobil-extra-bugune-ozel-indirim-alisveris-sepeti-tr.zz771718.site
 101-mobil-extra-bugune-ozel-online-alisveris-cep-sepeti-tr.trendbox-tr.online
 101-mobil-extra-bugune-ozel-sepet-indirimi-mobilde-tr.ceptiko.online
-101-mobil-extra-online-siparis-ozel-sepet-indiirmli-tr.web-shop-tr.online
 101-mobil-extra-sadece-bugune-ozel-alisveris-indirim-sepeti-cep.bilgi-ceptevar.site
 101-mobil-extra-sadece-bugune-ozel-alisveris-indirimi-cepte-tr.marketx-tr.online
 101-mobil-extra-sadece-bugune-ozel-alisveris-sepeti-indirim.vzz4777.site
@@ -2647,12 +2638,10 @@ xfuaxlw4-afs.icu
 101-mobil-extra-sadece-bugune-ozel-asveris-indirimleri-tr.e-shopta-mobils-tr.online
 101-mobil-extra-sadece-bugune-ozel-indirim-online-alisverisde.mix-shop.online
 101-mobil-extra-sadece-bugune-ozel-indirim-sepeti-alisveris-tr.ceptex.online
-101-mobil-extra-sadece-bugune-ozel-indirimler-tr.shops-mobil.online
 101-mobil-extra-sadece-bugune-ozel-indirimli-alisveris-sepette.shopinger-tr.online
 101-mobil-extra-sadece-bugune-ozel-mobil-indirimler-cepte.vip
 101-mobil-extra-sadece-bugune-ozel-mobil-indirimler-cepte.vip-shop-tr.online
 101-mobil-extra-sadece-bugune-ozel-online-alisveris-sepeti.links1333.site
-101-mobil-extra-sadece-bugune-ozel-online-indirim-sepette-tr.plus-tr.online
 101-mobil-extra-sadece-bugune-ozel-online-indirimler-alisveris.hemenmagaza-tr.online
 101-mobil-extra-sadece-bugune-ozel-online-siparis-ver-tr.cepspts.online
 101-mobil-extra-sadece-bugune-ozel-sepet-indirimi-tr.indirimsepeticep.online
@@ -2673,11 +2662,8 @@ xfuaxlw4-afs.icu
 101-mobilde-extra-sadece-bugune-ozel-alisveris-indirimi-tr.extraplus-tr.online
 101-mobilde-sadece-online-ozel-alisveris-indirimleri-tr.payssepet.site
 101-online-alisveris-tr.cebinde-giris.online
-101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-sepet-extra-alisveris-tr.strangled.net
-101-online-sadece-bugune-ozel-indiirm-sepeti-mobil-tr.shopextra.online
-101-online-siparis-ver-sadece-bugune-ozel-tr.blogers.online
 101-sadece-bugune-ozel-alisveris-indirim-sepeti-tr.sepetindevar-tr.online
 101-sadece-bugune-ozel-alisveris-indirimi-mobil-sepette.hostextra.online
 101-sadece-bugune-ozel-extra-mobil-indirim-sepeti-tr.onlinesiparis.online
@@ -2685,10 +2671,7 @@ xfuaxlw4-afs.icu
 101-sadece-bugune-ozel-online-alisveris-cep-indirimleri-tr.shopstore-tr.online
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
 101-sadece-bugune-ozel-online-indirim-alisveris-sepeti-tr.bilgishop.online
-101-sadece-bugune-ozel-online-siparis-mobil-indirimleri-tr.carts-tr.site
 101-sadece-online-ozel-sepete-ekle.online-mobil-cep-tr.com
-101-tr-mobile-ozel-sadece-online-sepet-indirimi-shop.bilgilendirme.online
-101-tr-sadece-online-ozel-sepet-indirimleri-tr.secure-tr.online
 1010010000020045.webredirect.org
 1010010177200.bounceme.net
 101001310177200.bounceme.net
@@ -3138,7 +3121,6 @@ xfuaxlw4-afs.icu
 45431231231.cfd
 4582754752578545.duckdns.org
 463712341432.sbs
-468416515654451232.duckdns.org
 47859632prmsynnbsvrrkmpnyyyy.online
 47859632prmsynnbsvrrkmpnyyyy.pro
 47859snfrsltarredi.online
@@ -3182,7 +3164,6 @@ xfuaxlw4-afs.icu
 5169426237609.cloud
 524125213.sbs
 5258232snfrstlarkmpnya.online
-52727281727.duckdns.org
 5312211422245222224552245590.xyz
 5312211422245222224552245591.xyz
 5312211422245222224552245593.xyz
@@ -3233,7 +3214,6 @@ xfuaxlw4-afs.icu
 61726172615.servebeer.com
 6172626262.myftp.org
 620617625.cloud
-625671717116.duckdns.org
 62616608764.cloud
 626262mn.duckdns.org
 6312211422245222224552245590.xyz
@@ -3404,7 +3384,6 @@ a-101-bireysel-sadece-bugune-ozel-tr.sponsor-extra-mobil-tr.click
 a-101-bireysel-sepete-ekle-tr.mobilde-siparis-tr.blog
 a-101-bugune-ozel-firsatlar.mobile-ozel-tr.lat
 a-101-bugune-ozel-indirimler-burada.internet-sponsor-mobil-tr-cep.online
-a-101-bugune-ozel-online-sepet-indirimleri-mobilde-indirim.gunu-tr.online
 a-101-bugune-ozel-sepete-ekle-tr.online-store-mobil-tr.site
 a-101-cep-extr.mobil-ozel-tr.site
 a-101-cep-extra-bugune-ozel.bilgi-mobil-shop-ozel-tr.site
@@ -3469,23 +3448,18 @@ a-101-extra-sponsor-bugune-ozel-tr.online-sepet-sponsor-tr.lol
 a-101-extra-tr-sadece-bugune-ozel-mobilde.mobil-sepet-shop.click
 a-101-extra.bilgi-mobil-shop-ozel-tr.click
 a-101-indirim-firsatlari.duckdns.org
-a-101-mobil-extra-online-ozel-sepette-siparis-tr.incele.online
 a-101-mobil-internete-ozel-tr.online-web-store.online
-a-101-mobil-sadece-online-ozel-sepette-indirim-var-tr.magaza.online
 a-101-mobile-ozel-indirimler-online-tr-de.mobil-ozel-tr.online
 a-101-online-sadece-bugune-ozel.mobil-stores-tr.com
 a-101-online-sepette-bugune-ozel-indirim-tr.siparis-online-ozel-tr.site
 a-101-perakendemarket.duckdns.org
-a-101-sadece-bugune-ozel-extra-sepette-indirim-mobil.avantaj-tr.online
 a-101-sadece-bugune-ozel-extra-tr.bireysel-shop-tr.click
 a-101-sadece-bugune-ozel-indi.mobil-ozel.site
 a-101-sadece-bugune-ozel-indirim-sepeti-tr.shop-tr-ozel.online
 a-101-sadece-bugune-ozel-indirim-tr.online-siparis-mobilde-tr.online
-a-101-sadece-bugune-ozel-online-indirimli-siparis-tr.al-tr.online
 a-101-sadece-bugune-ozel-sepet-indirimi-mobil-shop-tr.pay-mobil.online
 a-101-sadece-bugune-tr-ozel.mobildetr-online.site
 a-101-sadece-internete-ozel-indirimler-mobil-shop-tr.indirimli-sepet-mobilde-tr.online
-a-101-sadece-online-bugune-ozel-sepet-indirimleri-tr.shop-bilgi-tr.online
 a-101-sadece-online-ozel-extra-indirim-tr.cepte-shop.online
 a-101-sadece-online-ozel-extra-mobil-indirim-tr.bilgilendirme-tr.online
 a-101-sadece-online-ozel-sepet-indirimleri-mobilde-tr.shop-mobilde-tr.online
@@ -4584,7 +4558,6 @@ aynnnnnn.duckdns.org
 ayrica-cepteteb.my-homeip.de
 ayrica-ceptetebde.my-homeip.de
 ayricalik-cepte.myonlineportal.ch
-ayricalik-ceptetebde.my-homeip.de
 ayricalik-tepte.my-homeip.de
 ayricalikl-ceptetebde.my-homeip.de
 ayricalikla-ceptetebde.my-homeip.de
@@ -5010,7 +4983,6 @@ bntr-arabacekilisi.online
 bntrarabacekilis.online
 bntrarabacekilisi.online
 bntrbntrn.click
-bntrhediyecarki.duckdns.org
 bntrurls.duckdns.org
 bo6ntcc4ck.heartless-knight.com
 bogaz-yatirim-tr.online
@@ -5304,7 +5276,6 @@ caydemligi.online
 caydemlikleri.shop
 cayisletmeleri.online
 caylindiriml.shop
-caysponsorlari.online
 cayyemekleri.evyemekleritarifleri.lol
 caza995.site
 cbsdosya.com
@@ -5817,7 +5788,6 @@ devamet1o1.click
 development.diyanetisleribakanligi.vercel.app
 devlet.lovestoblog.com
 devrancicekcilik.com
-devvcepptesokkfirrsaatttlarii.live
 devvcepptesokkfirrsaatttlarii.online
 dewaltturkiye.com
 dezadove.com
@@ -7890,7 +7860,6 @@ haberler2352341.sbs
 haberler23675428.sbs
 haberler242312.sbs
 haberler242325654.sbs
-haberler26734554.sbs
 haberler274556.sbs
 haberler311534.com
 haberler323534.com
@@ -11191,8 +11160,6 @@ nnvirandevubilgilendirme73.blogspot.com
 nnvirandevubilgilendirme74.blogspot.com
 nnvirandevubilgilendirme75.blogspot.com
 nnvirandevubilgilendirme76.blogspot.com
-nnvirandevubilgilendirme94.blogspot.com
-nnvirandevubilgilendirme95.blogspot.com
 noblehart.shop
 node8.dijital-turkiye.com
 noelcarfilogom.com
@@ -11279,12 +11246,10 @@ nviirandevubilgilendirme73.blogspot.com
 nviirandevubilgilendirme74.blogspot.com
 nviirandevubilgilendirme75.blogspot.com
 nviirandevubilgilendirme76.blogspot.com
-nviirandevubilgilendirme95.blogspot.com
 nviraandevubilgilendirme73.blogspot.com
 nviraandevubilgilendirme74.blogspot.com
 nviraandevubilgilendirme75.blogspot.com
 nviraandevubilgilendirme76.blogspot.com
-nviraandevubilgilendirme95.blogspot.com
 nvirandevu.xyz
 nvirandevubilgilendirme100.blogspot.com
 nvirandevubilgilendirme73.blogspot.com
@@ -11298,7 +11263,6 @@ nvirandevubilgilendirme742.blogspot.com
 nvirandevubilgilendirme743.blogspot.com
 nvirandevubilgilendirme74can.blogspot.com
 nvirandevubilgilendirme74tr.blogspot.com
-nvirandevubilgilendirme75.blogspot.com
 nvirandevubilgilendirme751.blogspot.com
 nvirandevubilgilendirme752.blogspot.com
 nvirandevubilgilendirme7521.blogspot.com
@@ -11308,24 +11272,15 @@ nvirandevubilgilendirme752tr.blogspot.com
 nvirandevubilgilendirme753.blogspot.com
 nvirandevubilgilendirme75can.blogspot.com
 nvirandevubilgilendirme75tr.blogspot.com
-nvirandevubilgilendirme76.blogspot.com
 nvirandevubilgilendirme761.blogspot.com
 nvirandevubilgilendirme762.blogspot.com
 nvirandevubilgilendirme763.blogspot.com
 nvirandevubilgilendirme76can.blogspot.com
 nvirandevubilgilendirme76tr.blogspot.com
-nvirandevubilgilendirme77.blogspot.com
 nvirandevubilgilendirme771.blogspot.com
 nvirandevubilgilendirme772.blogspot.com
 nvirandevubilgilendirme773.blogspot.com
 nvirandevubilgilendirme77tr.blogspot.com
-nvirandevubilgilendirme78.blogspot.com
-nvirandevubilgilendirme79.blogspot.com
-nvirandevubilgilendirme80.blogspot.com
-nvirandevubilgilendirme8311.blogspot.com
-nvirandevubilgilendirme8312.blogspot.com
-nvirandevubilgilendirme8313.blogspot.com
-nvirandevubilgilendirme831tr.blogspot.com
 nvirandevubilgilendirme834.blogspot.com
 nvirandevubilgilendirme835.blogspot.com
 nvirandevubilgilendirme836.blogspot.com
@@ -11335,16 +11290,6 @@ nvirandevubilgilendirme839.blogspot.com
 nvirandevubilgilendirme840.blogspot.com
 nvirandevubilgilendirme841.blogspot.com
 nvirandevubilgilendirme842.blogspot.com
-nvirandevubilgilendirme941.blogspot.com
-nvirandevubilgilendirme942.blogspot.com
-nvirandevubilgilendirme943.blogspot.com
-nvirandevubilgilendirme94can.blogspot.com
-nvirandevubilgilendirme94tr.blogspot.com
-nvirandevubilgilendirme951.blogspot.com
-nvirandevubilgilendirme952.blogspot.com
-nvirandevubilgilendirme953.blogspot.com
-nvirandevubilgilendirme95can.blogspot.com
-nvirandevubilgilendirme95tr.blogspot.com
 nvirandevubilgilendirme96.blogspot.com
 nvirandevubilgilendirme97.blogspot.com
 nvirandevubilgilendirme98.blogspot.com
@@ -13835,7 +13780,6 @@ teb-bank-promosyon-emekli.myonlineportal.ch
 teb-bankas-login.my-homeip.com
 teb-basvuru.mobil-bankacilik.site
 teb-com-tr-emekli-promosyon.myonlineportal.de
-teb-com-tr-mobil-onayli.myonlineportal.ch
 teb-com-tr-promo.internet-subesi.site
 teb-com-tr.internet-subesi.site
 teb-com-tr.mobil-bankacilik.site
