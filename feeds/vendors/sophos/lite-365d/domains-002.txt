@@ -1,8 +1,3 @@
-t3bilimturkiye.is-a-fullstack.dev
-t3bilimturkiye.is-cool.dev
-t3bilimturkiye.jouwweb.site
-t3bilimturkiye.keliweb.cloud
-t3bilimturkiye.leadpages.co
 t3bilimturkiye.lpages.co
 t3bilimturkiye.mircloud.ru
 t3bilimturkiye.mircloud.us
@@ -568,6 +563,7 @@ tarmkoopmarkgcvc.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
+tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
