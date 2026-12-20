@@ -1,3 +1,4 @@
+axesevent.digital
 axesfirsat.com.tr
 axesfirsat.net.tr
 axesfirsat.org.tr
@@ -35115,6 +35116,7 @@ cepkontorpakettlyukleme.com
 cepkontoryuklemeci.net
 cepkotnroykleme.net
 cepledirekal.com
+ceplesokyanlnda.com
 ceplicepgirisi.com
 ceplte-sok.lol
 cepltesolkmalrktl.lol
@@ -49996,5 +49998,3 @@ denizbnkgirisonline-com.net
 denizbnkhediyesi.com
 denizbnkiadelerbasvurusu.com
 denizbnkkampanyaml.com
-denizbnkkmm.4-246-164-34.plesk.page
-denizbnkkmpybsvr.com
