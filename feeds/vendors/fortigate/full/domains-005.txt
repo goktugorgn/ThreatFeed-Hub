@@ -1,3 +1,5 @@
+sonziraat.vercel.app
+sonziraatekran.vercel.app
 sonziraatg.vercel.app
 sonziraatgiris.vercel.app
 sonziraatgiriss.vercel.app
@@ -47986,6 +47988,7 @@ www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
 www-cpte-tb-on.myonlineportal.ch
 www-cpttb-customer-web.myonlineportal.ch
+www-cptweby-vertizy-tptan.myonlineportal.ch
 www-ctbde-cepte-default.myonlineportal.ch
 www-cumhburskanligi.com
 www-cumhrurbaskanligi.com

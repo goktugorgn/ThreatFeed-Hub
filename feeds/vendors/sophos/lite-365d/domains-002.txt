@@ -1,3 +1,4 @@
+t3bilimturkiye.val.run
 t3bilimturkiye.w-staticblitz.com
 t3bilimturkiye.wixsite.com
 t3bilimturkiye.zone.id
@@ -690,7 +691,6 @@ taxidermyprotubtterant.info
 taxmontecristo.com
 tays.sayatatata.xyz
 tazecicekaltrgn.com
-tazecicekler.site
 tazeyazilar.com
 tazmanyagod.duckdns.org
 tazmanyax.duckdns.org
@@ -5717,6 +5717,7 @@ www-cpte-mark-tbde.myonlineportal.ch
 www-cpte-porty.myonlineportal.ch
 www-cpte-tb-on.myonlineportal.ch
 www-cpttb-customer-web.myonlineportal.ch
+www-cptweby-vertizy-tptan.myonlineportal.ch
 www-ctbde-cepte-default.myonlineportal.ch
 www-customtb-extend-ayrica.myonlineportal.ch
 www-dailytb-cept-wepty.myonlineportal.ch
