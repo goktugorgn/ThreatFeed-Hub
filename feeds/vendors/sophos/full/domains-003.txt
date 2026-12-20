@@ -40233,6 +40233,7 @@ alisveris-market.online
 alisveris-marketi.online
 alisveris-marketplace.online
 alisveris-merkezi.com
+alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
@@ -45237,6 +45238,7 @@ aralik-iinkkolay.com
 aralik-kampanyalari-basladi.shop
 aralik-kampanyalari-yine-basladi.shop
 aralik-lndirimleri-buradan.duckdns.org
+aralik-lndirimleriburadannn.duckdns.org
 aralik-lndrimleri.com
 aralik-senesonu-sonfirsat.shop
 aralik-son-firsatiniz.com
@@ -49996,5 +49998,3 @@ axes-arti-para-seni-bekliyor.xyz
 axes-arti-para.xyz
 axes-artipara-basvur.xyz
 axes-artipara.xyz
-axes-dunyam.xyz
-axes-dunyasi.info.tr
