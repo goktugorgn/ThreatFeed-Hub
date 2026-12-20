@@ -1,3 +1,4 @@
+axesburda.click
 axesdijital.click
 axesegel.click
 axesevent.digital
@@ -11060,6 +11061,7 @@ bilgilendirmeamaclikurulansitemizdir.eth3.me
 bilgilendirmearayuzu.abrdns.com
 bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus12352334.sbs
+bilgilendirmebasvurus125433.sbs
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmebasvurus43534334.sbs
@@ -49996,5 +49998,3 @@ denizbnkdigital.tk
 denizbnkdijital.tk
 denizbnkdijitall.tk
 denizbnkenflsyngiris.tk
-denizbnkgenelmrkz.tk
-denizbnkgirisonline-com.net
