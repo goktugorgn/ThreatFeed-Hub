@@ -1,11 +1,3 @@
-t3bilimturkiye.streamlitapp.com
-t3bilimturkiye.taveusercontent.com
-t3bilimturkiye.telebit.app
-t3bilimturkiye.telebit.io
-t3bilimturkiye.utwente.io
-t3bilimturkiye.val.run
-t3bilimturkiye.w-staticblitz.com
-t3bilimturkiye.wixsite.com
 t3bilimturkiye.zone.id
 t3kys.123website.lu
 t3kys.12hp.ch
@@ -4499,7 +4491,6 @@ velfrey.digital
 velinforge.com
 velirapolse-pudore.lol
 velkor.surf
-vellnaro.in
 vellnoro.store
 velmantoa.icu
 velnaro.cyou
@@ -7079,7 +7070,6 @@ yilbasinda-sizlerle.web.tr
 yilbasininflrsati.me
 yilbasionlnneee.dns.navy
 yilbasiozelaksam.dns.navy
-yilbasiozelbbva.com
 yilbasiozelfirsatlar.biz.tr
 yilbasiozelfirsatlar.com.tr
 yilbasiozelfirsatlar.org.tr
