@@ -49596,6 +49596,7 @@ avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
 avsbireyselarac.com
+avsbireyselfilo.com
 avsbireyselkirala.com
 avsbireyselkiralama.com
 avscar.kiralamaonlinee.com.tr
@@ -49997,4 +49998,3 @@ axes-artipara.xyz
 axes-dunyam.xyz
 axes-dunyasi.info.tr
 axes-ileakillimobilin.shop
-axes-size-ozel-arti.xyz
