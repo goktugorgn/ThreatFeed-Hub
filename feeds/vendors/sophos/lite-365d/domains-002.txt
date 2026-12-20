@@ -1,3 +1,15 @@
+t3bilimturkiye.cyon.link
+t3bilimturkiye.ddns-ip.net
+t3bilimturkiye.definima.net
+t3bilimturkiye.fastly-terrarium.com
+t3bilimturkiye.filegear.me
+t3bilimturkiye.firebaseapp.com
+t3bilimturkiye.gitpage.si
+t3bilimturkiye.grayjayleagues.com
+t3bilimturkiye.hatenablog.com
+t3bilimturkiye.hf.space
+t3bilimturkiye.is-a-fullstack.dev
+t3bilimturkiye.is-cool.dev
 t3bilimturkiye.jouwweb.site
 t3bilimturkiye.keliweb.cloud
 t3bilimturkiye.leadpages.co
@@ -1472,7 +1484,6 @@ thykampanyalari.cyou
 thykampanyalari.rest
 thynovia.blog
 tibbtkkontrol.com
-tic-gn-b-tr.my-homeip.com
 ticaret-tr.online
 ticaretbakanligidestek.click
 ticaretdestekleri.click
@@ -5867,6 +5878,7 @@ www-saatweb-cept-ayrica.myonlineportal.ch
 www-sahibinden-com.online
 www-sametb-trnsfervb-vptn.myonlineportal.ch
 www-sayfatb-cepte-ayricalik.myonlineportal.ch
+www-screent-loyimvb-tbcpt2.myonlineportal.ch
 www-seritbde-ayricalik-web.myonlineportal.ch
 www-sinetb-minh-auxcepte.myonlineportal.ch
 www-sourcetb-weptan-ayrica.myonlineportal.ch
