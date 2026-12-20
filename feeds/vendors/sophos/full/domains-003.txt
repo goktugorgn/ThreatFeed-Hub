@@ -26508,6 +26508,7 @@ a1o1indir.duckdns.org
 a1o1indirim.blogspot.com
 a1o1indirim.com.tr
 a1o1indirim.online
+a1o1indirim.vercel.app
 a1o1indirimburada.shop
 a1o1indirimburalardadir.click
 a1o1indirimkapinda.com
@@ -49997,4 +49998,3 @@ axes-artipara-basvur.xyz
 axes-artipara.xyz
 axes-dunyam.xyz
 axes-dunyasi.info.tr
-axes-ileakillimobilin.shop
