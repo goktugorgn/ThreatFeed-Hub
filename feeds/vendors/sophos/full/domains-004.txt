@@ -27597,6 +27597,7 @@ btcturk.online
 btcturk.site
 btcturk.teknoloji.cc
 btcturk.us.com
+btcturk.vip
 btcturk9yilozel-eth.com
 btcturkapp.com
 btcturkb.com
@@ -35802,6 +35803,7 @@ ceptesokkampanyalari.online
 ceptesokkfirsatlari.cloud
 ceptesokkoonnllliinefiirsatlaarr.com.tr
 ceptesoklarile.online
+ceptesoklndirimleri.com
 ceptesoklu.com
 ceptesokluindirim.com
 ceptesokmarket-indirim.online
@@ -49996,5 +49998,3 @@ denizbnkkampanyaml.com
 denizbnkkmm.4-246-164-34.plesk.page
 denizbnkkmpybsvr.com
 denizbnkkmpybsvru.com
-denizbnkmobil.com
-denizbnkmobilsayfa.duckdns.org
