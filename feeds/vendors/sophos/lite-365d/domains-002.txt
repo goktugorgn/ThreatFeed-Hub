@@ -1,9 +1,3 @@
-t3bilimturkiye.zone.id
-t3kys.123website.lu
-t3kys.12hp.ch
-t3kys.12hp.de
-t3kys.2ix.at
-t3kys.2ix.ch
 t3kys.4lima.at
 t3kys.aem.page
 t3kys.aem.reviews
@@ -505,6 +499,7 @@ tarimkooparatif.vercel.app
 tarimkooperatif-market.blogdns.com
 tarimkoopmarket.sbs
 tarimkoopmsfc.blogspot.com
+tarimkoopmsfcfff.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperetifarket.blogdns.com
@@ -792,7 +787,6 @@ teampulsynk.team
 teams-cloud.live
 teams.livemeet.us
 teapot-sale.xyz
-teaspiritnet.com
 teasunfurlmount.net
 teaword.club
 teb-ayrica.my-homeip.de
@@ -3060,7 +3054,6 @@ turk-otomobil.com
 turk-piyasa-analizi.site
 turk-tog.com
 turk.googlai.net
-turkailesi.online
 turkakil.icu
 turkanadoluixtur.cyou
 turkbank.net.ph
@@ -4069,7 +4062,6 @@ usps.xupqnqz.one
 ust-go-statik.myonlineportal.ch
 ust-kurulusweby.myonlineportal.ch
 ustadjmagaza.duckdns.org
-ustaseti.com
 ustaseti.sbs
 ustkoanicaken.xyz
 ustumuzeyokbualemdeeee.digital
@@ -5725,6 +5717,7 @@ www-detail-cptb-ayrica.myonlineportal.ch
 www-detailtb-seeweb-cepte.myonlineportal.ch
 www-detaycepte-ayrica.myonlineportal.ch
 www-detaytb-cepte-gir.myonlineportal.ch
+www-devicetb-operatveb-ayrca1.myonlineportal.ch
 www-dialogweb-newcepte-tb.myonlineportal.ch
 www-dot-turkiye-dot-gov-dot-tr.jp.gmproxy.org
 www-ediltb-luo-cepte.myonlineportal.ch
