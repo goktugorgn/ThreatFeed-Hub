@@ -2051,6 +2051,7 @@
 101-aldinaldin.online-internet-alisverisi.com.tr
 101-aldinaldinn.online-internet-alisverisi.com.tr
 101-alisveris-extra-cebinde-tr.sepetindevar.online
+101-alisveris-online-siparis-tr.alisveristrendly.store
 101-alisveris.name.tr
 101-altusgunleri.com.tr
 101-altuskampanyasi.com
@@ -2531,6 +2532,7 @@
 101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-kampanya-tr.mooo.com
+101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
 101-online-mobil-sepet-extra-alisveris-tr.strangled.net
 101-online-mobile-ozel.online-sepet-tr.com
 101-online-ozel.ooguy.com
@@ -27663,6 +27665,7 @@ a1o1desizdekazaninbizde.duckdns.org
 a1o1desonlndirmlerikacirma.blogspot.com
 a1o1destanleydefirsatlar.duckdns.org
 a1o1devamet.click
+a1o1dunyasi.vercel.app
 a1o1dysonla.com
 a1o1e.com
 a1o1e.net
@@ -45739,6 +45742,7 @@ alivelibir.site
 alivelikrdokuselli4950.online
 alivenow.tv
 aliveri234s-promo.click
+aliveris-sadece-mobile-ozel-tr.alisverisdeyiz.store
 aliverisguvende-get.com
 aliverispromo54.xyz
 alivesensational.top
@@ -49412,6 +49416,8 @@ anothonesevenfivesecsned.ddns.net
 anouardzk.ddns.net
 anoukdelecluse.nl
 anoy.zapto.org
+anpagros.com
+anpayilbasi.com
 anpmnmxo.biz
 anpost.com-pay.online
 anpost.id-39732.info
@@ -93686,6 +93692,7 @@ bugune-ozel-market-firsatlari-var-tr.online
 bugune-ozel-market-indirimleri-tr.online
 bugune-ozel-mobil-alisveris-tr.mobilim.store
 bugune-ozel-mobil-sepet-tr.sepetimmobil.store
+bugune-ozel-online-tr.alisverisshop.store
 bugune-ozel-sepette-indirim-var-tr.online
 bugune-ozel-urunler-mobilde-tr.online
 bugunegecerlikampanyafirsatlaribance.tech
@@ -131324,6 +131331,7 @@ dijital-erisim-sayfaniz.com
 dijital-erisim.website
 dijital-esubem-cep.com
 dijital-etkilesim.website
+dijital-finans.online
 dijital-firsatlarim.online
 dijital-garantibank.ml
 dijital-garantibankasi.ml
@@ -135976,6 +135984,7 @@ domlarkes.duckdns.org
 domlarkestasdasheajk.duckdns.org
 domlavergodelsl.com
 dommemnsda.wiki
+dommhdke.cfd
 dommusic-kassa.ru
 domnicpeter.in.net
 domodmokkff.com
@@ -170290,6 +170299,7 @@ fileonlineteslimat.com
 filepartallfunclub.com
 fileparteveryfun24.com
 filepazarison.giize.com
+fileperakendealisverismerkezi.cyou
 filepremium24market.shop
 filerubyfolder.sbs
 files-8ie.pages.dev
@@ -211189,6 +211199,7 @@ hep-dstk-tam-dstek.com
 hep-ileri-giden.com
 hep-online.com
 hep-si-bu-ra-da.online
+hep-size-gore-buralar.com
 hep-sizler-icin-ktelfi-buradas.store
 hep-teklfiebr-bruad.store
 hep-ucuz-tr-com.sbs
@@ -268970,12 +268981,15 @@ kooperatiftenhalka.sbs
 kooperatifweb.sbs
 kooperttarim.dnsalias.com
 kooperttarimd.dnsdojo.com
+koopgunremy.duckdns.org
 koopguntkmey.duckdns.org
 koophandelregister.ddns.net
 koophandelweb.ddns.net
 koopmarket.sbs
 koopmarkett2024.com
+koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
+koopremygunlr.duckdns.org
 koopt.cyou
 koopt.tr
 kooptkabsntremy.duckdns.org
@@ -273782,6 +273796,7 @@ kz4ztzg5.duckdns.org
 kz8535821521.shop
 kz9909rt.duckdns.org
 kz9zwc.duckdns.org
+kza32.site
 kzagniw.es
 kzancmilionario.store
 kzancmillionario.store
@@ -277947,7 +277962,10 @@ lkoinim.com
 lkonelxuvmlk.in
 lkonutbasvurukapisi.cyou
 lkonutbasvurukapisi.xyz
+lkoparatifmarlkeld.blogdns.com
+lkopearatmfked.from-la.net
 lkopppgfpp.duckdns.org
+lkopratflmarkeld.blogspot.com
 lkpost-gov.top
 lkpswrd.ga
 lkpswrd.tk
@@ -364904,6 +364922,7 @@ sadeccceonlyynnnydaffrs.blogdns.org
 sadeccceonlyyynnnydaffrs.blogdns.org
 sadece-birazhizliyizokadar.fun
 sadece-bizlerde-bunlari-sizlere-aktaririz.com
+sadece-bugune-ozel-online-alisveris-tr.alisverismobil.store
 sadece-bugune-ozel-son-saatlerde-sakin-kacirma-ayni-gun-teslim.com
 sadece-bugune-ozel-son-saatlerde-sakin-kacirma-ayni-gun-teslim.com.tr
 sadece-bugune-ozel-son-saatlerde-sakin-kacirma.com.tr
@@ -384005,6 +384024,7 @@ sima-land.xyz
 simacotex.com
 simadialdinaldin.shop
 simaltoond.xyz
+simaycicekcilik.online
 simaytalaz.xyz
 simaytalaz21.com
 simclipquartz.cfd
@@ -404698,6 +404718,7 @@ tarimmarketindirimleri.cfd
 tarimmarketmobil.cfd
 tarimmoalis.com.tr
 tarimmoalis.xyz
+tarimmrketkoop.giize.com
 tarimmsqae.net
 tarimmssqe.com
 tarimorman-gov.weebly.com

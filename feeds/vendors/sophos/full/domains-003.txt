@@ -9613,6 +9613,7 @@ zynds.com
 101-aldinaldin.online-internet-alisverisi.com.tr
 101-aldinaldinn.online-internet-alisverisi.com.tr
 101-alisveris-extra-cebinde-tr.sepetindevar.online
+101-alisveris-online-siparis-tr.alisveristrendly.store
 101-alisveris.name.tr
 101-altusgunleri.com.tr
 101-altuskampanyasi.com
@@ -10092,6 +10093,7 @@ zynds.com
 101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-siparis.mobilservisde.online
 101-online-mobil-kampanya-tr.mooo.com
+101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
 101-online-mobil-sepet-extra-alisveris-tr.strangled.net
 101-online-mobile-ozel.online-sepet-tr.com
 101-online-ozel.ooguy.com
@@ -26421,6 +26423,7 @@ a1o1desizdekazaninbizde.duckdns.org
 a1o1desonlndirmlerikacirma.blogspot.com
 a1o1destanleydefirsatlar.duckdns.org
 a1o1devamet.click
+a1o1dunyasi.vercel.app
 a1o1dysonla.com
 a1o1e.com
 a1o1e.net
@@ -40647,6 +40650,7 @@ aliveli.site
 alivelibir.site
 alivelikrdokuselli4950.online
 aliveri234s-promo.click
+aliveris-sadece-mobile-ozel-tr.alisverisdeyiz.store
 aliverisguvende-get.com
 aliverispromo54.xyz
 alivesensational.top
@@ -42990,6 +42994,8 @@ anonymousallocation.top
 anonymouscomet.top
 anotherepidemic.top
 anotherrpq.com
+anpagros.com
+anpayilbasi.com
 anpost.com-pay.online
 anpost.id-39732.info
 anrloy.a0001.net
@@ -49992,9 +49998,3 @@ axenta.cc
 axeratron.com
 axery.fun
 axery.site
-axes-76-yil-gunleri.xyz
-axes-76-yili-seninle-kutluyor.lol
-axes-arti-para-seni-bekliyor.xyz
-axes-arti-para.xyz
-axes-artipara-basvur.xyz
-axes-artipara.xyz
