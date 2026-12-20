@@ -28921,7 +28921,6 @@ ibbsirinus.shop
 ibbsosyaltesisler.com.tr
 ibbwebislemler.org
 ibbwebportalers.webredirect.org
-ibbwebportaling.webredirect.org
 ibbwebportals.gleeze.com
 ibbwebservis.webredirect.org
 ibflkf.buzz
@@ -49998,3 +49997,4 @@ t3bilimturkiye.taveusercontent.com
 t3bilimturkiye.telebit.app
 t3bilimturkiye.telebit.io
 t3bilimturkiye.utwente.io
+t3bilimturkiye.val.run

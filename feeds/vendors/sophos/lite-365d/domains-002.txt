@@ -1,4 +1,3 @@
-t3bilimturkiye.val.run
 t3bilimturkiye.w-staticblitz.com
 t3bilimturkiye.wixsite.com
 t3bilimturkiye.zone.id
