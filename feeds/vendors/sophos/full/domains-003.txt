@@ -49739,8 +49739,10 @@ avsotokiralama.online
 avsotokiralik.com
 avsotokoc.net
 avsotokockiralama.com
+avsotomobil.net
 avsotomobilkirala.com
 avsotomobilkiralama.com
+avsotomobiltr.com
 avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
@@ -49996,5 +49998,3 @@ axes-dunyam.xyz
 axes-dunyasi.info.tr
 axes-ileakillimobilin.shop
 axes-size-ozel-arti.xyz
-axesbizim.click
-axesbonus.digital

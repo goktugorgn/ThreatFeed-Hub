@@ -7287,7 +7287,6 @@ xlabslover.lol
 1o1burdagel.shop
 1o1deislemdesin.space
 1o1firsat.com
-1o1frstlarfburdtukenyr.homes
 1o1frstlarhemnkapnda.xyz
 1o1haftaninfrslatri.duckdns.org
 1o1haftaninyldizlari.com
@@ -7836,7 +7835,6 @@ xlabslover.lol
 359165592.cloud
 35c195e4-7.b-cdn.net
 360-pro-tr.com
-360-tr-mobil.com
 360162179.cloud
 360arabam.com
 360aracim.vercel.app
@@ -12361,8 +12359,10 @@ avsotokiralama.online
 avsotokiralik.com
 avsotokoc.net
 avsotokockiralama.com
+avsotomobil.net
 avsotomobilkirala.com
 avsotomobilkiralama.com
+avsotomobiltr.com
 avsotomotivkirala.com
 avsotomotivturkiye.com
 avsotorentacar.com
@@ -14270,6 +14270,7 @@ bir-sigortam-nas-check-20261018.birsigortam-net-tr.workers.dev
 bir074.site
 biralanabirharikaekmekveriyorum.space
 biramodi-folepara.lol
+birances.shop
 biraskaesirolmus.click
 birasude-foledepo.lol
 birazyolumvar.click
@@ -16584,6 +16585,7 @@ cep-tebde-emekli.myonlineportal.ch
 cep-tr-mobilde-online-sepet.cfd
 cep-tr-mobilde-online-sepet.sbs
 cep.my-homeip.de
+cep.teb.com.se
 cepaninda.sbs
 cepapsdpasd.duckdns.org
 cepc4b1scepc4b1sburda84.live
@@ -18042,6 +18044,7 @@ dashboard.asteara.org
 dashboard.cklomino.ink
 dashboard.gaganata.ink
 dashboards.onl
+dasjdbnasdas.store
 daspcz.help
 daspino.vu
 daspol.surf
@@ -18634,6 +18637,7 @@ dijiitaalbbvvaa325125.top
 dijiitaalbbvvaa45613.top
 dijiitaalbbvvaa4658.top
 dijiitaallbbvaa24562.top
+dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitallbbvvaa2351235.top
@@ -18791,6 +18795,7 @@ dijitalonline-kampanyalar.duckdns.org
 dijitalonline-kampanyaliurunler.duckdns.org
 dijitalonline-kapinda.duckdns.org
 dijitalonline-sepetsiparis.sbs
+dijitalpara.online
 dijitalportal.pages.dev
 dijitalportalgiris.com
 dijitalreklarnencleritr.space
@@ -22789,6 +22794,7 @@ flashbasvurugiris1533235bs.sbs
 flashbasvurugiris234633243.sbs
 flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
+flashbasvurular1212356.sbs
 flashbasvurular1254356.sbs
 flashbasvurular89456.sbs
 flashbasvurularceptehemenbasvur1237512.sbs
@@ -22950,6 +22956,7 @@ formbasvuruev.com
 formbasvurum.com
 formentor.klasna.solm.batrakossvkad.click
 formlartokibasvuru.info
+formlartokievleri.org
 formsayfasi.netlify.app
 forncasoanc.ooguy.com
 forpeople.space
@@ -29329,7 +29336,6 @@ in-fovarlik.com
 in-foyatirimhesap.com
 in-grn-b-v-tra.my-homeip.com
 in-tr-gbv.my-homeip.net
-in-tr-gr-web.my-homeip.com
 inarovex.com
 inatbbox.com.tr
 inatboox.com.tr
@@ -29498,7 +29504,6 @@ infazcezamaliye.org
 infazdava.com
 infazdava.org
 infazdavam.org
-infazegm.net
 infazevrak.org
 infazhukuk.org
 infazidari.org
@@ -40645,7 +40650,6 @@ online-teb-basvurular.my-homeip.net
 online-teb-promosyon.my-homeip.de
 online-teb.my-homeip.de
 online-tr-mobil-siparis-ver-internete-ozel.com
-online-tr-mobil.mooo.com
 online-tr-shop-mobil.site
 online-trend.online
 online-tuv.com
@@ -41220,6 +41224,7 @@ otokocarackirala.net.tr
 otokocarackirala.org
 otokocavis.com
 otokocaviskiralama.net
+otokocavistr.com
 otokocavs.org
 otokocavskiralama.com
 otokocelektroniksozlesme.com
@@ -45399,7 +45404,6 @@ sadece-online-ozel-firsatlar-kaplnda.store
 sadece-online-ozel-hepsi-var.online
 sadece-online-ozel-indirimler-cep-tr.xyz
 sadece-online-ozel-mobil-alisveris-tr.sepetimde.store
-sadece-ve-yalnizca-onlineye-ozel-kampnnya.sbs
 sadecebayramyagozel.com
 sadecebizskerz.com
 sadecebizskerz.net
@@ -47627,7 +47631,6 @@ simdiarackiralama.com
 simdibasliyoruz.sbs
 simdibenianliyormusun.sbs
 simdidebirazburdan.yyuyy.com
-simdikarsinageldi.com
 simdilikburadageldi.com
 simdilikburayageldi.com
 simdilikgelenlerburada.com
@@ -53508,7 +53511,6 @@ tuvturk.online
 tuvturk.rauzmiklimlendirme.com
 tuvturk.sbs
 tuvturk.sendreward.com
-tuvturk.shop
 tuvturk.store
 tuvturk.xyz
 tuvturk2026.com
@@ -56948,7 +56950,6 @@ yeniyilaozel.cfd
 yeniyilaozelkampanya.snfirslatarkmpya12543.pro
 yeniyilaozellkmpnyaprmsyn.75489snfrsltar.info
 yeniyilbasvur.sbs
-yeniyilbinancetrcark5.duckdns.org
 yeniyilbva.my-homeip.com
 yeniyildabizlerle.sbs
 yeniyilfirsati.my-homeip.net
