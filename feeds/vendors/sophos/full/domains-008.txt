@@ -1,3 +1,5 @@
+onlineurunlerim.blog
+onlineurunlerim.com.tr
 onlineurunlerim.duckdns.org
 onlineurunlerimizi.com
 onlineurunsepeti.com.tr
@@ -49996,5 +49998,3 @@ sonzehirvkfcamping.com
 sonzehirvkfcamping.net
 sonziraat.vercel.app
 sonziraatekran.vercel.app
-sonziraatg.vercel.app
-sonziraatgiris.vercel.app
