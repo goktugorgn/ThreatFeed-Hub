@@ -2791,7 +2791,6 @@ xfuaxlw4-afs.icu
 1220294899922.bounceme.net
 122048882008288.bounceme.net
 122048882008329.bounceme.net
-12212111455447885588952225590.duckdns.org
 12212111455447885588952225591.duckdns.org
 12213212254122455122455224590.sbs
 12213212254122455122455224591.sbs
@@ -5563,6 +5562,7 @@ cms.referansinfo.com
 cnaercdxae.giize.com
 cncsinks.com
 cnmdjmncv.click
+cnmuglumcnmbenm.duckdns.org
 cnn-turk.icu
 cnxmnsz.shop
 cnybrainandspine.coserflwang.com
@@ -5878,6 +5878,7 @@ dijitalbilgiharitasi.info
 dijitalblok.online
 dijitalborsa.online
 dijitalbuguneozel-kampanyasi.sbs
+dijitalcoin.online
 dijitaldenizmobll.vercel.app
 dijitaletkinlik.online
 dijitalgirisimcepte2531.top
@@ -7103,6 +7104,7 @@ firssatsadahhshad02.click
 firstclasstaste.app
 firstgunlrikcmz.duckdns.org
 firstlrdunyasi.duckdns.org
+firstsepeti.sbs
 firuzecicekcilik.com
 fisios3-velit95.sbs
 fissler-turkiye.com
@@ -7506,7 +7508,6 @@ geoveral.space
 gere6677.site
 gesende.duckdns.org
 get-kurumsal.online
-get-odeme.online
 get-param-guvende.nl
 get-sahibindendestek.com
 get-servis-onay.online
@@ -8018,6 +8019,7 @@ havaistxnbul.com
 havaklici.shop
 havasfilo.com
 havaxistis.online
+havij.cloud
 havowegajegym.site
 havxaistbilet.site
 hay3ykleme.22web.org
@@ -8027,6 +8029,7 @@ hayatimiyiktinbeinsan.sbs
 hayatinizideitirecekprogram.com
 hayatkadiniseviyorum.duckdns.org
 hayatveyasamportali.online
+haydarben.sbs
 haydisizdegelinverandevunuzualin.duckdns.org
 hayhyahsnbnsn.duckdns.org
 hayzine.com
@@ -8169,7 +8172,6 @@ herkesfaydalanabilsindiyeyapilanseyler.sbs
 herkesicinenuygunubizyapariz.sbs
 herkesinbakipaldigi.sbs
 herkesinbereketiustumuze.cfd
-herkestarafindansahipolunsundiye.sbs
 herseyhizlicaveguzelce.com
 hervdcvawer.giize.com
 heryereherkesehaberverin.sbs
@@ -9488,6 +9490,7 @@ katilim-girisi.online
 katilim-paneli.online
 katilmahizmeti.site
 katkat-koop.duckdns.org
+katkatla.duckdns.org
 katkatlahemen.duckdns.org
 katlakatlakoop.duckdns.org
 katlg1001helbi.duckdns.org
@@ -9906,6 +9909,7 @@ kremlinpalaceresort.com
 krevforgevex.top
 krevgridora.top
 kripto-coin.online
+kripto-merkezi.online
 kripto-token.online
 kriptoetkinlik.online
 kriptom.cc
@@ -11038,7 +11042,6 @@ n11havalem.com
 nab.mail-verify-center.com
 nabsbahala-ladnwnaha-dhgdf.sbs
 nadircicek.com
-nadirgold.co
 nadirva.info
 nadirva.space
 nagbadbadg.duckdns.org
@@ -11645,6 +11648,7 @@ oylecebakmabana.sbs
 oylumex.info
 oyunstock.com
 oz25ssuqdu.inseteadii.pics
+ozakyatirim.net
 ozbakis.gifts
 ozel-firsatlarsizeozel.vercel.app
 ozelsiplerinizkapinizakadar.sbs
@@ -11790,6 +11794,7 @@ pejubymuru.online
 pekincicek.com
 pelfilegun.giize.com
 pelinkalmazkis.giize.com
+pelinkan21nur.mywire.org
 pelinkanaykl.giize.com
 pelvingundeliksa.giize.com
 pepe-cekilis.info
@@ -12813,6 +12818,7 @@ sana-ozel-deniz.duckdns.org
 sanaguzel.abrdns.com
 sanaguzelteklif.abrdns.com
 sanal-coin.online
+sanal-cuzdan.online
 sanal-market-gunun-firsatlari-bim.duckdns.org
 sanal-varlik.online
 sanalcoin.online
@@ -12902,6 +12908,7 @@ selencicek.com
 selfilo.com
 selgesideotel.com
 selincicek.com
+selnikabal23sal.mywire.org
 selnora.cyou
 selvino.gifts
 semifinalggist.info
@@ -12934,6 +12941,7 @@ sepet-bilgilendirmesi.online
 sepet-odemeler-2214.com
 sepet-onayi-25.sbs
 sepetbilgisi.online
+sepetdeindirim.loseyourip.com
 sepetekspres.com
 sepetenize-ekle.com.tr
 sepetidoldrkmpny.duckdns.org
@@ -13264,7 +13272,6 @@ sonfrstlar.75489snfrsltar.info
 sonfrstlarkmpbya421.info
 sonfrstlarkmpny418.online
 sonfrstlarkmpyabsvr12532.online
-sonfrstlarrkmpnyaabasvrr478596.pro
 sonfrstlarrrkmpnyaa96587412.online
 sonfsrtlarkmpny381.info
 sonfsrtlarkmpny381.pro
@@ -15235,6 +15242,7 @@ www-suptb-extend-ayrica.myonlineportal.ch
 www-svtb-cpte-webten.myonlineportal.ch
 www-sync-ceptedir.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
+www-sytbw-takeveptan1.myonlineportal.ch
 www-tagweb-cpttb-dispatch.myonlineportal.ch
 www-tamtb-cepte-screen.myonlineportal.ch
 www-tarimorman-gov-tr.translate.goog

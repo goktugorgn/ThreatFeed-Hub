@@ -4020,6 +4020,7 @@
 103.232.54.13
 103.233.10.152
 103.233.83.245
+103.234.16.5
 103.234.54.128
 103.234.97.19
 103.235.46.102
@@ -5444,6 +5445,10 @@
 11.olfaso.net
 11.zapto.org
 110.136.237.136
+110.136.4.5
+110.136.5.243
+110.136.53.228
+110.136.58.232
 110.143.8.89
 110.153.177.126
 110.164.57.4
@@ -13745,6 +13750,7 @@
 185.177.72.56
 185.177.72.58
 185.177.72.66
+185.177.72.68
 185.177.72.70
 185.179.218.75
 185.180.198.152
@@ -29707,6 +29713,7 @@
 45.94.31.176
 45.94.31.224
 45.94.31.75
+45.94.31.90
 45.94.47.145
 45.94.47.146
 45.94.47.147
@@ -34665,6 +34672,7 @@
 64.83.49.142
 64.83.9.143
 64.89.160.222
+64.89.160.67
 64.89.160.73
 64.89.160.76
 64.89.161.130
@@ -40307,6 +40315,7 @@
 88.80.148.8
 88.80.150.13
 88.80.27.166
+88.84.240.176
 88.99.104.179
 88.99.127.140
 88.99.132.118
@@ -42440,6 +42449,7 @@
 93.179.69.109
 93.179.69.168
 93.183.106.94
+93.183.95.217
 93.185.159.253
 93.185.159.90
 93.185.165.93
@@ -131489,6 +131499,7 @@ cnmdjmncv.click
 cnmehmrlxsc.com
 cnmnw.com.cn
 cnmrekgf.com
+cnmuglumcnmbenm.duckdns.org
 cnmxsss332.com
 cnmyukleme.22web.org
 cnmznerrdenezmn.net
@@ -154603,6 +154614,7 @@ dijitalcepmobil.com
 dijitalcepsube.com
 dijitalcepte.click
 dijitalcepvakifhizmet.com
+dijitalcoin.online
 dijitalcuzdanparbu.click
 dijitalde-denizacik.com
 dijitaldemobil-denizacik.com
@@ -197109,6 +197121,7 @@ firstparkcondos.com
 firstprolvdrec.com
 firstrandevu.net
 firstsasghak.com
+firstsepeti.sbs
 firstslabs.com
 firststopbusinesses.com
 firstt77kmpnyy.xyz
@@ -230235,6 +230248,7 @@ haveyeyou.buzz
 haveytv.com//db-config-ini.php
 haveytv.com/db-config-ini.php
 haveytv.com/wp-config-ini.php
+havij.cloud
 havijrat.zapto.org
 havilahglo.co.za/wpimages/db-config-ini.php
 havilahglo.co.za/wpscripts/db_template.php
@@ -230714,6 +230728,7 @@ hayatziraatileguzel.click
 hayatziraatteguzel.com
 haybensenin3.zapto.org
 haydabutik.fun
+haydarben.sbs
 haydarkdslrdurmyalmgellm.online
 haydarriir.duckdns.org
 haydasitems123.co
@@ -284555,6 +284570,7 @@ katiporimanatram.work
 katkat-koop.duckdns.org
 katkatbimcelltlyukleme.ga
 katkatfirsatlar.com
+katkatla.duckdns.org
 katkatlahemen.duckdns.org
 katkatsigorta.net
 katki-saglamak-g.myonlineportal.ch
@@ -295092,6 +295108,7 @@ kripto-btcturk.com
 kripto-btcturkpro.com
 kripto-coin.online
 kripto-hesap.com
+kripto-merkezi.online
 kripto-token.online
 kripto.ac
 kripto.btcturk-ltc.com
@@ -351272,6 +351289,7 @@ oz9kg3nlw.duckdns.org
 oz9q4ewr.duckdns.org
 ozaateyi.duckdns.org
 ozaharso.ru
+ozakyatirim.net
 ozalisveris.cfd
 ozalisveris.cyou
 ozalisveris.icu
@@ -360586,6 +360604,7 @@ pelinfidancilik.com//db_template.php
 pelinfidancilik.com/ckeditor/db_template.php
 pelinfidancilik.com/db_template.php
 pelinkalmazkis.giize.com
+pelinkan21nur.mywire.org
 pelinkanaykl.giize.com
 pelkikanistanbl.xyz
 pellougned.click
@@ -396203,6 +396222,7 @@ sanal-cepte-market.online
 sanal-coin.online
 sanal-cudan-101-market.com
 sanal-cudan-101-market.xyz
+sanal-cuzdan.online
 sanal-firsatlari-yakala.com
 sanal-firsatlari-yakala.online
 sanal-firsatlari-yakala.xyz
@@ -401335,6 +401355,7 @@ selmiv.click
 selmonstudies.com
 selmuroq.com
 selneasigim.net
+selnikabal23sal.mywire.org
 selnora.cyou
 selo-can.com
 seloanaholdings.co.za/js/db-config-ini.php
@@ -402615,6 +402636,7 @@ sepetbi.com
 sepetbilgisi.online
 sepetbox-tr.online
 sepetburada.com.tr
+sepetdeindirim.loseyourip.com
 sepetdemons24v.vip
 sepete-ekle-hizlifirsat.shop
 sepete-ekle-mobilde-store-tr.cfd
@@ -485462,6 +485484,7 @@ www-surfshark.com
 www-svtb-cpte-webten.myonlineportal.ch
 www-sync-ceptedir.myonlineportal.ch
 www-syncvb-forgettb-vptan1.myonlineportal.ch
+www-sytbw-takeveptan1.myonlineportal.ch
 www-t-eknosa.com.tr
 www-t0gg.net
 www-tagweb-cpttb-dispatch.myonlineportal.ch
