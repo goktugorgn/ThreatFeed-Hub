@@ -1,5 +1,3 @@
-t3bilimturkiye.cyon.link
-t3bilimturkiye.ddns-ip.net
 t3bilimturkiye.definima.net
 t3bilimturkiye.fastly-terrarium.com
 t3bilimturkiye.filegear.me
@@ -375,7 +373,6 @@ takimedavat.com
 takimedavetaletss.sbs
 takimimvampirgibi.click
 takimsetlerin.com
-takip-10039102.online
 takip-merkezi.vercel.app
 takip-mesafesi.ink
 takip.shop

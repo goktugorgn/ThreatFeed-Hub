@@ -1,5 +1,5 @@
 {
-  "added": 1,
+  "added": 0,
   "categories": {
     "c2": 57360,
     "cyber-attack": 1385,
@@ -21,7 +21,7 @@
   "modified": 0,
   "published": 512348,
   "removed": 0,
-  "revision": "7d9d5a2853394070b7b82a3cabdb8481",
+  "revision": "719bfe96633b4a30999cb0715faf7766",
   "total": 512348,
   "types": {
     "domain": 486250,
