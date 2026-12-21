@@ -6140,6 +6140,7 @@ blackmirror127001.ddnsfree.com
 blackmuslims.duckdns.org
 blackname.ddns.net
 blacknight93.ddns.net
+blackon.rest
 blackrato.ga
 blackrockapp.eu
 blackrockfundmgt.z13.web.core.windows.net
@@ -18102,6 +18103,7 @@ ignore4576.xyz
 igqkc.com
 igrdbzjuth.ddns.net
 igrwq.com
+igszb.icu
 igusfil.shop
 igvsdae.com
 ihack.one

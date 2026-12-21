@@ -8846,6 +8846,7 @@
 38.134.148.20
 38.134.148.218
 38.134.148.74
+38.134.189.116
 38.135.104.189
 38.135.52.151
 38.14.193.72
@@ -19292,6 +19293,7 @@ blackmirror127001.ddnsfree.com
 blackmuslims.duckdns.org
 blackname.ddns.net
 blacknight93.ddns.net
+blackon.rest
 blackrato.ga
 blackrockapp.eu
 blackrockfundmgt.z13.web.core.windows.net
@@ -31840,6 +31842,7 @@ ignore4576.xyz
 igqkc.com
 igrdbzjuth.ddns.net
 igrwq.com
+igszb.icu
 igusfil.shop
 igvsdae.com
 ihack.one
