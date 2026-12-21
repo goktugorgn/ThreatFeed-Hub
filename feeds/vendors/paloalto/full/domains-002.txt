@@ -15808,6 +15808,7 @@ zynds.com
 22213212254122455122455224594.xyz
 22213212254122455122455224595.xyz
 22213212254122455122455224596.xyz
+22213212254122455122455224597.xyz
 222135434.cloud
 222152145212511.duckdns.org
 2221545225622.duckdns.org
@@ -37825,6 +37826,7 @@ aktuel-sepet.org.tr
 aktuel-sok.com.tr
 aktuel-sok.info.tr
 aktuel-urunler-aldin-aldinonline.com
+aktuel-urunler-burada-tr.ccwu.cc
 aktuel-urunleri.sa.com
 aktuel-urunummsokta.com
 aktuel-urununde-aldin-aldin-kampanyasi.site
@@ -99996,5 +99998,3 @@ denizbireyseltht.tk
 denizbireytrtr.com
 denizbireyweb-tr2019.com
 denizbireyweb-trr.com
-denizbk-online.com
-denizbk.com
