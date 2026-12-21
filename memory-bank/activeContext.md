@@ -3,7 +3,9 @@
 ## Son doğrulanan durum
 
 - 21 Aralık 15.25 TSİ kontrolünde son başarılı yayın #99 (`4ecaf93`). Cloudflare #100 ve #101'i başlattı. İkisi de Gitleaks doğrulamasında durdu. #100 artımlı yeniden üretiminde altı bulgudan biri sütun kayması yüzünden reddedildi. Yapay veride de Gitleaks 8.30.1 aynı satırdaki 465. sütunu dosyadaki konuma bağlı olarak 93 veya 466 bildirdi. #101'in ayrıntılı raporu yok. Canlı ayarlar değişmedi.
-- K21 uygulandı. #100 için geçici alanda oluşturulan artımlı adayda yedi ekleme sonrasında bağımsız satır taramasıyla altı bulgu doğrulandı. Yapay sınır testinde envanter kaldırılınca yayın reddedildi. Sıradaki kontrol yeni kodla CI, otomatik yayın ve Pages kimliği.
+- K21 uygulandı. #100 için geçici alanda oluşturulan artımlı adayda yedi ekleme sonrasında bağımsız satır taramasıyla altı bulgu doğrulandı. Yapay sınır testinde envanter kaldırılınca yayın reddedildi. [CI](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50801002745) geçti.
+- 21 Aralık 16.25 TSİ kontrolünde [#102](https://github.com/goktugorgn/ThreatFeed-Hub/actions/runs/50801123814) Gitleaks liste satırı 293195 üzerinde durdu. Pages atlandı. #99 durum, istatistik ve manifest dosyaları canlı panelle birebir aynı. Üç saatlik güncellik eşiği aşıldı. Yerel artımlı yaklaşım tam adayın hatasını üretmedi. Önceki yayından bir satırın ortasına tarama parçası sınırı denk getirildiğinde kısmi bulgu üretildi. #102 ile aynı neden olduğu kanıtlanmadı.
+- K22 uygulandı. Kısmi bulgu testi önceki kodda başarısız oldu, satır sınırları korununca geçti. #99 adayında altı bulgu doğrulandı. Geçici tarama dizinini kontrol edecek şekilde teslim testleri güncellendi. 125 Python ve 8 Worker testi geçti. Sıradaki kontrol yeni kodla tam senkronizasyon, Pages dağıtımı ve yayın kimlikleri.
 
 ## 18 Aralık tarihli önceki kontroller
 

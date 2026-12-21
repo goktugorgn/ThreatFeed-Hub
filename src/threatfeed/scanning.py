@@ -2,9 +2,12 @@
 
 import json
 import re
+import shutil
 import subprocess
+import tempfile
 from collections import Counter
 from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
@@ -156,25 +159,85 @@ def reviewed(items: list[dict[str, Any]], cfg: Settings, root: Path, history: bo
     return bool(items)
 
 
+# Below Gitleaks 8.30.1's 100,000-byte file buffer. Only independent records may split.
+BLOCK_SIZE = 96_000
+
+
+def blocks(path: Path) -> Iterator[tuple[int, bytes]]:
+    offset = 0
+    with path.open("rb") as stream:
+        while data := stream.read(BLOCK_SIZE + 1):
+            if len(data) > BLOCK_SIZE:
+                end = data.rfind(b"\n", 0, BLOCK_SIZE) + 1
+                require(end > 0, "Gitleaks satır boyutu aşıldı", "validation")
+                stream.seek(end - len(data), 1)
+                data = data[:end]
+            yield offset, data
+            offset += data.count(b"\n")
+
+
+def candidate_files(root: Path) -> Iterator[Path]:
+    # iterdir propagates unreadable directory errors instead of silently skipping files.
+    for path in root.iterdir():
+        require(not path.is_symlink(), "Yayın ağacında sembolik bağlantı", "validation")
+        if path.is_dir():
+            yield from candidate_files(path)
+        else:
+            require(path.is_file(), "Geçersiz yayın dosyası", "validation")
+            yield path
+
+
+@contextmanager
+def scan_tree(
+    root: Path, cfg: Settings, history: bool
+) -> Iterator[tuple[Path, dict[str, tuple[str, int]]]]:
+    if history:
+        yield root, {}
+        return
+    with tempfile.TemporaryDirectory() as folder:
+        target = Path(folder).resolve()
+        mapping: dict[str, tuple[str, int]] = {}
+        for path in candidate_files(root):
+            name = path.relative_to(root)
+            records = (name.parts[0] == "feeds" and path.suffix == ".txt") or (
+                path.parent == root / cfg.state and path.match("part-*.jsonl")
+            )
+            if records and path.stat().st_size > BLOCK_SIZE:
+                for index, (offset, data) in enumerate(blocks(path)):
+                    part = target / str(index) / name
+                    part.parent.mkdir(parents=True, exist_ok=True)
+                    part.write_bytes(data)
+                    mapping[str(part)] = (str(path), offset)
+            else:
+                copy = target / "original" / name
+                copy.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(path, copy)
+                mapping[str(copy)] = (str(path), 0)
+        yield target, mapping
+
+
 def scan(cfg: Settings, candidate: Path | None = None) -> None:
     history = candidate is None
     root = (candidate or Path.cwd()).resolve()
-    result = subprocess.run(
-        [
-            "gitleaks",
-            "git" if history else "dir",
-            *FLAGS,
-            str(root),
-        ],
-        capture_output=True,
-        timeout=600 if history else 300,
-    )
+    with scan_tree(root, cfg, history) as (target, mapping):
+        result = subprocess.run(
+            ["gitleaks", "git" if history else "dir", *FLAGS, str(target)],
+            capture_output=True,
+            timeout=600 if history else 300,
+        )
     if result.returncode == 0:
         return
     ok = False
     if result.returncode == 42:
         try:
             items = json.loads(result.stdout)
+            if not history:
+                for item in items:
+                    item["File"], offset = mapping[item["File"]]
+                    if item["StartLine"] < 1 or item["EndLine"] < 1:
+                        raise ValueError
+                    item["StartLine"] += offset
+                    item["EndLine"] += offset
             ok = reviewed(items, cfg, root, history)
         except (
             ValueError,

@@ -197,13 +197,18 @@ def test_worker_stops(cfg, api):
 @pytest.mark.parametrize("exit_code", [0, 1, 2])
 def test_publication_requires_clean_scan(monkeypatch, tmp_path, exit_code, cfg):
     monkeypatch.setenv("GITHUB_ACTIONS", "true")
-    with patch("subprocess.run") as call:
-        call.return_value.returncode = exit_code
+    (tmp_path / "example.txt").write_bytes(b"fixture")
+
+    def check_copy(args, **kwargs):
+        assert (Path(args[-1]) / "original/example.txt").read_bytes() == b"fixture"
+        return subprocess.CompletedProcess(args, exit_code)
+
+    with patch("subprocess.run", side_effect=check_copy) as call:
         if exit_code:
             with pytest.raises(Failure, match="gizli bilgi"):
                 publish.scan_candidate(tmp_path, cfg)
         else:
             publish.scan_candidate(tmp_path, cfg)
-        assert call.call_args.args[0][-1] == str(tmp_path)
+        assert not Path(call.call_args.args[0][-1]).exists()
         assert "--redact" in call.call_args.args[0]
         assert call.call_args.kwargs["capture_output"]
