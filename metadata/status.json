@@ -5,8 +5,6 @@
   "branch": "feeds",
   "changed": [
     "feeds/all.txt",
-    "feeds/categories/financial-phishing/all.txt",
-    "feeds/categories/financial-phishing/domains.txt",
     "feeds/categories/phishing/all.txt",
     "feeds/categories/phishing/domains.txt",
     "feeds/domains.txt",
@@ -45,33 +43,33 @@
     "feeds/vendors/sophos/lite-365d/domains-002.txt",
     "feeds/vendors/sophos/lite-90d/domains-001.txt"
   ],
-  "duration": 40.999,
-  "finished": "2026-12-21T18:32:15.903307+00:00",
+  "duration": 30.219,
+  "finished": "2026-12-21T19:32:27.749753+00:00",
   "last_error": null,
-  "manifest_id": "8c164ae74ff367ebf3cf60b57fe56bbeb6189699d45d5aad7895cdd0c55a82a3",
+  "manifest_id": "d44ba7fbb2a1ad27b0a2a014fd8689644a2d9de4a16e953aba06a59359c64000",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "b88b0a9796244472b31a83ed245bd77b",
+  "revision": "efaff489838d4038818056e9a3f26c30",
   "sources": {
     "sgb": {
-      "delta": "2026-12-21T18:31:34.903945+00:00",
-      "downloaded": 344,
+      "delta": "2026-12-21T19:31:57.530503+00:00",
+      "downloaded": 348,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-21T13:35:51.819344+00:00",
       "invalid": 0,
       "mode": "delta",
       "requests": 1,
       "status": "healthy",
-      "total": 512733,
-      "valid": 344,
-      "watermark": "2026-12-21T18:31:34.903945+00:00"
+      "total": 512737,
+      "valid": 348,
+      "watermark": "2026-12-21T19:31:57.530503+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-21T18:31:34.903945+00:00",
+  "started": "2026-12-21T19:31:57.530503+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
