@@ -8368,7 +8368,6 @@ borgerproperties.opticaberl.com
 borsa-ai.live
 borsaai-tr.pro
 borsaci.site
-borsagundemi.media
 borsahedef.pages.dev
 borsalio.click
 borsava.capital
@@ -10399,6 +10398,7 @@ dundegilbuguneozel.sbs
 dunpeltry.com
 dunsfilesgun.giize.com
 dunyafinan-g.guru
+dunyakatilim.tuvimer.com
 dunyakatilimsigorta.net
 dunyamportfoy.com
 dunyaportfoy.com
@@ -12119,7 +12119,6 @@ finansbankkrediparacepte.ph
 finansbul.net
 finansdenetim.org
 finansfactoring.com
-finansgundemi.media
 finansman-togg.com
 finansmaninfo.biz
 finansmanmenkul.pro
@@ -26813,7 +26812,6 @@ toki-gov-tr-017.vercel.app
 toki-gov-tr-018.vercel.app
 toki-gov-tr-019.vercel.app
 toki-gov-tr-020.vercel.app
-toki-gov-tr-19.vercel.app
 toki-gov-tr-fatih.vercel.app
 toki-gov-tr-girisi.vercel.app
 toki-gov-tr-konut.vercel.app
