@@ -36056,6 +36056,7 @@ akbnk.hemenbasvurum.com
 akbnk.online
 akbnk.onlnebasvrumrkezi.com.tr
 akbnk.sifirfaizfirsatlari.com.tr
+akbnk.win
 akbnka.duckdns.org
 akbnka.online
 akbnkagustosfirsatlari.net.tr
@@ -99997,4 +99998,3 @@ denizbireyweb-trr.com
 denizbk-online.com
 denizbk.com
 denizbk.online
-denizbkltd.com

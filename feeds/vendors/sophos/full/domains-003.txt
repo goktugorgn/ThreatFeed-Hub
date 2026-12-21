@@ -36056,6 +36056,7 @@ akbnk.hemenbasvurum.com
 akbnk.online
 akbnk.onlnebasvrumrkezi.com.tr
 akbnk.sifirfaizfirsatlari.com.tr
+akbnk.win
 akbnka.duckdns.org
 akbnka.online
 akbnkagustosfirsatlari.net.tr
@@ -49997,4 +49998,3 @@ axellahubs.shop
 axellahubs.site
 axellahubs.store
 axellalabs.shop
-axellalabs.site
