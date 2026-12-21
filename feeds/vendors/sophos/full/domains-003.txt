@@ -1,3 +1,4 @@
+wellsid6.zapto.org
 wellsid7.zapto.org
 wellsidme1.zapto.org
 wellsinfo.duckdns.org
@@ -40253,6 +40254,7 @@ alisveris-bilgi.com
 alisveris-carrefoursa.vercel.app
 alisveris-carrefuorsa.online
 alisveris-cepte.net
+alisveris-detay.com
 alisveris-detay.online
 alisveris-detayi.com
 alisveris-dunyam.com
@@ -49996,5 +49998,3 @@ awkwardadherence.top
 awkwardalways.top
 awkwardbarracks.top
 awkwardextinction.top
-awkwardwither.top
-awlytr.click
