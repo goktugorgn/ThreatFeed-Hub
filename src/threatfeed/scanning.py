@@ -3,6 +3,7 @@
 import json
 import re
 import subprocess
+from collections import Counter
 from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
@@ -54,8 +55,42 @@ def sgb_rows(root: Path, cfg: Settings, revision: str) -> dict[bytes, set[bytes]
     return rows
 
 
-def token_finding(
+FLAGS = [
+    "--redact",
+    "--ignore-gitleaks-allow",
+    "--exit-code=42",
+    "--report-format=json",
+    "--report-path=-",
+]
+
+
+def rescan_line(
     item: dict[str, Any], line: bytes, rows: dict[bytes, set[bytes]], inventory: bool
+) -> bool:
+    result = subprocess.run(
+        ["gitleaks", "stdin", *FLAGS], input=line + b"\n", capture_output=True, timeout=10
+    )
+    if result.returncode != 42:
+        return False
+    hits = json.loads(result.stdout)
+    if not isinstance(hits, list) or len(hits) != 1:
+        return False
+    hit = hits[0]
+    return bool(
+        hit["StartLine"] == 1
+        and hit["Match"] == item["Match"]
+        and hit["StartColumn"] - item["StartColumn"] == hit["EndColumn"] - item["EndColumn"]
+        and token_finding(hit, line, rows, inventory)
+    )
+
+
+def token_finding(
+    item: dict[str, Any],
+    line: bytes,
+    rows: dict[bytes, set[bytes]],
+    inventory: bool,
+    *,
+    retry: bool = False,
 ) -> bool:
     # A finding elsewhere on the same line, even in the same URL, still blocks release.
     if item["RuleID"] != "generic-api-key" or item["StartLine"] != item["EndLine"]:
@@ -72,17 +107,28 @@ def token_finding(
     query = min((i for i in (value.find(b"?"), value.find(b"#")) if i >= 0), default=len(value))
     # The scanner can count the closing JSON quote in its inclusive byte range.
     quote = int(inventory and item["Match"].endswith('"'))
+    shifted = False
     for match in TOKEN.finditer(value, query):
-        if (
-            item["Match"] == match[1].decode() + "=REDACTED" + '"' * quote
-            and abs(item["StartColumn"] - 1 - offset - match.start(1)) <= 1
-            and abs(item["EndColumn"] - quote - offset - match.end(2)) <= 1
-        ):
+        if item["Match"] != match[1].decode() + "=REDACTED" + '"' * quote:
+            continue
+        start = item["StartColumn"] - 1 - offset - match.start(1)
+        end = item["EndColumn"] - quote - offset - match.end(2)
+        if abs(start) <= 1 and abs(end) <= 1:
             return True
+        # A split line can have chunk-relative columns. Never widen the tolerance.
+        if 1 <= item["StartColumn"] <= item["EndColumn"] and start == end < -1:
+            shifted = True
+    if retry and shifted:
+        print("Gitleaks sütun kayması, tek satır yeniden denetleniyor.")
+        return rescan_line(item, line, rows, inventory)
     return False
 
 
 def reviewed(items: list[dict[str, Any]], cfg: Settings, root: Path, history: bool) -> bool:
+    def location(item: dict[str, Any]) -> tuple[str, str, int]:
+        return item["Commit"] if history else "", item["File"], item["StartLine"]
+
+    counts = Counter(location(item) for item in items)
     cache: dict[str, dict[bytes, set[bytes]]] = {}
     for item in items:
         if item["RuleID"] != "generic-api-key":
@@ -100,7 +146,12 @@ def reviewed(items: list[dict[str, Any]], cfg: Settings, root: Path, history: bo
             cache[rev] = sgb_rows(root, cfg, rev)
         data = git("cat-file", "blob", rev + ":" + name) if history else (root / name).read_bytes()
         number = item["StartLine"]
-        if number < 1 or not token_finding(item, data.splitlines()[number - 1], cache[rev], inv):
+        if number < 1 or not token_finding(
+            item, data.splitlines()[number - 1], cache[rev], inv, retry=counts[location(item)] == 1
+        ):
+            print(
+                f"Gitleaks doğrulaması reddedildi. Tür={'envanter' if inv else 'liste'} satır={int(number)}"
+            )
             return False
     return bool(items)
 
@@ -112,11 +163,7 @@ def scan(cfg: Settings, candidate: Path | None = None) -> None:
         [
             "gitleaks",
             "git" if history else "dir",
-            "--redact",
-            "--ignore-gitleaks-allow",
-            "--exit-code=42",
-            "--report-format=json",
-            "--report-path=-",
+            *FLAGS,
             str(root),
         ],
         capture_output=True,
@@ -137,8 +184,8 @@ def scan(cfg: Settings, candidate: Path | None = None) -> None:
             AttributeError,
             OSError,
             subprocess.SubprocessError,
-        ):
-            pass
+        ) as exc:
+            print(f"Gitleaks rapor denetimi tamamlanamadı ({type(exc).__name__}).")
     require(ok, "Gitleaks gizli bilgi denetimi başarısız", "validation")
     print(f"SGB envanteriyle eşleşen genel token uyarısı: {len(items)}")
 

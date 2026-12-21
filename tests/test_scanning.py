@@ -55,3 +55,72 @@ def test_reject_invalid_reports(cfg, tmp_path, report):
         call.return_value.stdout = report
         with pytest.raises(Failure):
             scan(cfg, tmp_path)
+
+
+def test_shifted_columns(cfg, tmp_path, capsys):
+    import json
+    from subprocess import CompletedProcess, TimeoutExpired
+
+    cfg.sources["sgb"].redistribution = True
+    value = b"example.org/p?xtoken=sample"
+    row = IOC(value.decode(), "url", "sgb", "123", "PH", "now", metadata={"type": "url"})
+    inv = tmp_path / "inventory/part-000001.jsonl"
+    inv.parent.mkdir()
+    inv.write_text(encode(row) + "\n")
+    path = tmp_path / "feeds/urls.txt"
+    path.parent.mkdir()
+    path.write_bytes(b"prefix\n" + value + b"\n")
+    exact = finding(path, value)
+    shifted = exact | {"StartLine": 2, "EndLine": 2}
+    for key in ("StartColumn", "EndColumn"):
+        shifted[key] -= 8
+
+    def result(items):
+        return CompletedProcess([], 42, json.dumps(items).encode())
+
+    with patch("subprocess.run", side_effect=[result([shifted]), result([exact])]) as run:
+        scan(cfg, tmp_path)
+        assert run.call_args.args[0][:2] == ["gitleaks", "stdin"]
+        assert run.call_args.kwargs["input"] == value + b"\n"
+    for response in [
+        result([]),
+        result([exact, exact]),
+        result([exact | {"RuleID": "other"}]),
+        result([exact | {"StartLine": 2, "EndLine": 2}]),
+        result([exact | {"StartColumn": 1}]),
+        CompletedProcess([], 0, b"[]"),
+        CompletedProcess([], 42, b"invalid"),
+        TimeoutExpired("gitleaks", 10),
+    ]:
+        with (
+            patch("subprocess.run", side_effect=[result([shifted]), response]),
+            pytest.raises(Failure),
+        ):
+            scan(cfg, tmp_path)
+    logs = capsys.readouterr()
+    assert "sample" not in logs.out + logs.err
+    assert "REDACTED" not in logs.out + logs.err
+
+
+def test_chunk_boundary(cfg, tmp_path):
+    import base64
+    import hashlib
+    import shutil
+
+    if not shutil.which("gitleaks"):
+        pytest.skip("Gitleaks kurulu değil")
+    cfg.sources["sgb"].redistribution = True
+    sample = base64.urlsafe_b64encode(hashlib.sha512(b"fixture").digest())[:52]
+    value = b"https://example.invalid/" + b"x" * 439 + b"?idtoken=" + sample
+    row = IOC(value.decode(), "url", "sgb", "123", "PH", "now", metadata={"type": "url"})
+    inv = tmp_path / "inventory/part-000001.jsonl"
+    inv.parent.mkdir()
+    inv.write_text(encode(row) + "\n")
+    path = tmp_path / "feeds/categories/phishing/all.txt"
+    path.parent.mkdir(parents=True)
+    # Place the parameter at byte 2418852 across the 8.30.1 scanner chunk boundary.
+    path.write_bytes(b"a" * 8 + (b"x" * 19 + b"\n") * 120919 + value + b"\n")
+    scan(cfg, tmp_path)
+    inv.unlink()
+    with pytest.raises(Failure):
+        scan(cfg, tmp_path)
