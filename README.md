@@ -53,11 +53,11 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
     </th>
   </tr>
   <tr>
-    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->512.355</strong></td>
+    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->512.376</strong></td>
   </tr>
   <tr>
-    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->486.257</strong></td>
-    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.171</strong></td>
+    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->486.269</strong></td>
+    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.180</strong></td>
     <td align="center" width="300"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
   </tr>
   <tr>
@@ -65,11 +65,11 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
       <details>
         <summary><strong>Tehdit kategorileri</strong></summary>
         <table>
-          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.002</strong></td></tr>
-          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->115.431</strong></td></tr>
+          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.005</strong></td></tr>
+          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->115.440</strong></td></tr>
           <tr><td>Zararlı yazılım</td><td align="right"><strong><!-- tfh:malware -->76.194</strong></td></tr>
           <tr><td>Komuta ve kontrol</td><td align="right"><strong><!-- tfh:c2 -->57.360</strong></td></tr>
-          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.385</strong></td></tr>
+          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.394</strong></td></tr>
         </table>
         <sub>Bir gösterge birden fazla kategoride yer alabilir.</sub>
       </details>
