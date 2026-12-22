@@ -2546,7 +2546,6 @@ xfuaxlw4-afs.icu
 101-extra-mobil-sadece-bugune-ozel-indirim-sepeti-tr.webshops-tr.online
 101-extra-mobil-sadece-bugune-ozel-indirim-var-tr.verifysepet.online
 101-extra-mobil-sadece-bugune-ozel-indirimler-mobilde-tr.trendly-shops.online
-101-extra-mobil-sadece-bugune-ozel-indirimli-alisveris-sepette.extramarket-tr.online
 101-extra-mobil-sadece-bugune-ozel-online-alisveris-cebinde-tr.extram.site
 101-extra-mobil-sadece-bugune-ozel-online-alisveris-tr.lis00666.site
 101-extra-mobil-sadece-bugune-ozel-online-alisveris-tr.pro-tr.online
@@ -2724,6 +2723,7 @@ xfuaxlw4-afs.icu
 101001310177200.bounceme.net
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
+10101010111.viewdns.net
 1010101011101011011.webredirect.org
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
@@ -3061,7 +3061,6 @@ xfuaxlw4-afs.icu
 266016565925.cloud
 26610654511269.cloud
 27478900120.bounceme.net
-2747890012056.duckdns.org
 2776449155152618.cloud
 27ekimeozela-101sepe-tleri.com
 28958161.xyz
@@ -5713,7 +5712,6 @@ dataroid.auth-service.info
 datforgehub.world
 datvanton.info
 davabildirim.com
-davabilisim.com
 davahazine.com
 davahzmgov.com
 davocan.online
@@ -6433,6 +6431,7 @@ emptytownmoon.de
 emreakkaya.av.tr
 emysasyso.site
 en-uygun-is-merkezi.vercel.app
+enabizimmhrsandevu.lol
 enabizmhrsrandevun.lol
 enaltin-enpara.ph
 enbuyukaskimsensin.sbs
@@ -8113,7 +8112,9 @@ hemenarackirala.net
 hemenarackirala.net.tr
 hemenarackiralama.com.tr
 hemenburada.abrdns.com
+hemenfilokirala.com.tr
 hemenfilokirala.net
+hemenfilokiralama.com.tr
 hemenfilokiralama.net
 hemenfilorentacar.net
 hemenfilorentacar.online
@@ -9288,6 +9289,7 @@ jdsfjsfksdfs.shop
 jeka08545.site
 jeqoal.xyz
 jet-night.com
+jetarackirala.com.tr
 jettcar.com
 jexal.blog
 jeziwudyjer.company
@@ -9550,7 +9552,6 @@ kfqkfwq91241.duckdns.org
 kgm-gom.cfd
 kgm-gov.biz
 kgm-gov.onl
-kgm.ueqgr.xyz
 kgm.ukyaj.cc
 kgm460.top
 kgmgom.cfd
@@ -10116,6 +10117,7 @@ leocangurcu.duckdns.org
 lerek12.site
 lesoiranlunn.info
 letgo-cuzdanimguvende.online
+letgo-police.com
 letgo-sigorta.co
 letgo-sigorta.com
 letgo.cuzdanimguvende.net
@@ -10711,6 +10713,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimgirisi.duckdns.org
@@ -12144,7 +12147,6 @@ pttkilometresorgusnoktasi.web.app
 pttkolayklemekbakie.web.app
 pttmerkez.vercel.app
 pttsorgu.vercel.app
-ptttavmhgsyukle.com
 ptttavmkmhgsorgula.com
 ptttavmsorgulasana.com
 ptttawmsorgulasana.com
@@ -12574,6 +12576,7 @@ saganinyildizlari.ph
 sagatalents.xyz
 saglam-seyahatim.pages.dev
 saglamsorgupaneli.xyz
+sagldmm.duckdns.org
 saglik-rhbr.cfd
 saglik-rnd.cfd
 sagliklica.site
@@ -14708,7 +14711,6 @@ vakifkatilimcepsube.com
 vakifssank-ai.com
 vakifssank-tr.com
 vakiifbankonline.org.ph
-vakko.appmira.co
 vakko.hesapkapama.com
 vakkof1.vercel.app
 valenoraxs.com
@@ -15636,7 +15638,6 @@ yonver.cc
 youflora.xyz
 youfloradsan.xyz
 yourluckycard.ru
-youthside.co
 youtube-copyright.help
 youtubechannelcopyright.help
 youtubecopyright.help

@@ -2795,6 +2795,7 @@
 101010100101001101001.duckdns.org
 101010101-111222.cloud
 10101010111.cloud
+10101010111.viewdns.net
 1010101011101011011.webredirect.org
 101010119111333.cloud
 101010190101011019tr.cloud
@@ -103114,7 +103115,6 @@ bisq5f4ci.duckdns.org
 bisque-hyena-239938.hostingersite.com
 bisse.live
 bissell-turkiye.com
-bist.youthside.co
 bistbobette.site
 bistress.sbs
 bistrocore.com
@@ -179508,6 +179508,7 @@ enabizgovtr.website
 enabizgovtr.xyz
 enabizgovtrpcrtest.com
 enabizgovtrt.com
+enabizimmhrsandevu.lol
 enabizmhrsrandevun.lol
 enabiztr.com
 enabiztr.org
@@ -234009,7 +234010,9 @@ hemenev2025.com
 hemenevimbasvuru.com
 hemenevlen.blogspot.com
 hemenevlilikdestek.pw
+hemenfilokirala.com.tr
 hemenfilokirala.net
+hemenfilokiralama.com.tr
 hemenfilokiralama.net
 hemenfilorentacar.net
 hemenfilorentacar.online
@@ -274285,6 +274288,7 @@ jet-urun.com.tr
 jetanabayi.blogspot.com
 jetanaortakbayi.net
 jetanaortakbayim.net
+jetarackirala.com.tr
 jetbrains-apps-group.gitlab.io
 jetcarfilo.com
 jetcarsfly.com
@@ -300273,6 +300277,7 @@ letgo-otoplus.com.tr
 letgo-paramguvende-ilan.com
 letgo-paramguvende-islem.com
 letgo-paramguvende.com
+letgo-police.com
 letgo-satinal-guvenliodeme-noktasi-com.line.pm
 letgo-satinal-guvenliodeme-noktasi.line.pm
 letgo-sigorta.co
@@ -316251,6 +316256,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimarandevusu.vercel.app
@@ -390752,6 +390758,7 @@ saglamlikraporu.online
 saglamrandavu.net
 saglamsorgupaneli.xyz
 saglamtakipci.com
+sagldmm.duckdns.org
 saglibak-sosyaldestekkampanyasi.com
 sagligakavusmakicinbiradim.digital
 sagliikbakanliik.com
@@ -505225,7 +505232,6 @@ youthful-rhodes.5-180-182-58.plesk.page
 youthfulrotten.top
 youthfultopple.top
 youthpraise.click
-youthside.co
 youthsprout.com
 youthsyndicate.top
 youthworksindy.org

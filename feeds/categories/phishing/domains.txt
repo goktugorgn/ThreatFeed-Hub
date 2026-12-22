@@ -523,6 +523,7 @@
 101001310177200.bounceme.net
 10100kampanya.duckdns.org
 101010100101001101001.duckdns.org
+10101010111.viewdns.net
 1010101011101011011.webredirect.org
 101010233123.duckdns.org
 1010140ileheemen.webredirect.org
@@ -15820,7 +15821,6 @@ bismillahkaliteyehosgeldiniz.duckdns.org
 bisopinulgen.top
 bisse.live
 bissell-turkiye.com
-bist.youthside.co
 bistbobette.site
 bistress.sbs
 bisulfid.com
@@ -61139,6 +61139,7 @@ lessonstaple.top
 lesswatt.top
 letconsecutive.top
 letgo-m.com
+letgo-police.com
 letgo-sigorta.co
 letgo-sigorta.com
 letgo.get-satisofisim.com.tr
@@ -66245,6 +66246,7 @@ mhrsgovvtrr.org
 mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
+mhrsgovvvtr.org
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshemenler.com
@@ -113633,7 +113635,6 @@ youtharbitrate.top
 youthfulrotten.top
 youthfultopple.top
 youthpraise.click
-youthside.co
 youthsyndicate.top
 youtube-vision.com
 youtube-vision.world

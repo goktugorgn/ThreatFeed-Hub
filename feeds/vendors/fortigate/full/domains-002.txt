@@ -10310,6 +10310,7 @@ zynds.com
 101010100101001101001.duckdns.org
 101010101-111222.cloud
 10101010111.cloud
+10101010111.viewdns.net
 1010101011101011011.webredirect.org
 101010119111333.cloud
 101010190101011019tr.cloud
@@ -68841,7 +68842,6 @@ bisopinulgen.top
 bisque-hyena-239938.hostingersite.com
 bisse.live
 bissell-turkiye.com
-bist.youthside.co
 bistbobette.site
 bistress.sbs
 bistrocore.com
