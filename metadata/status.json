@@ -3,20 +3,26 @@
     "sgb": "T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı • https://siberguvenlik.gov.tr/zararli-baglantilar"
   },
   "branch": "feeds",
-  "changed": [],
-  "duration": 33.834,
-  "finished": "2026-12-22T01:32:04.792216+00:00",
+  "changed": [
+    "feeds/vendors/adguard/lite-180d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-180d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-180d/domains-001.txt",
+    "feeds/vendors/pihole/lite-180d/domains-001.txt",
+    "feeds/vendors/sophos/lite-180d/domains-001.txt"
+  ],
+  "duration": 41.991,
+  "finished": "2026-12-22T02:32:15.375407+00:00",
   "last_error": null,
-  "manifest_id": "752fc7af041c58a3b817308ee5c80eec30cc04625de84fd89767f28f523a17a3",
+  "manifest_id": "d07cad2658ef6f23597f347208c229f5c6239e5f5abc9cf03222425be7cd72a0",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "19e7af5a82634767a36681d2ab6bdd47",
+  "revision": "f06149341956418b99c726136e3c0d0f",
   "sources": {
     "sgb": {
-      "delta": "2026-12-22T01:31:30.958550+00:00",
+      "delta": "2026-12-22T02:31:33.384431+00:00",
       "downloaded": 370,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-21T13:35:51.819344+00:00",
@@ -26,11 +32,11 @@
       "status": "healthy",
       "total": 512759,
       "valid": 370,
-      "watermark": "2026-12-22T01:31:30.958550+00:00"
+      "watermark": "2026-12-22T02:31:33.384431+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-22T01:31:30.958550+00:00",
+  "started": "2026-12-22T02:31:33.384431+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
