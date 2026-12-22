@@ -49709,6 +49709,7 @@ avscarrent.genel-merkez.com.tr
 avscarrent.onlinebireysel.com.tr
 avscarrental.net
 avscarsfilo.com
+avscarturkey.com
 avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
@@ -49771,6 +49772,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
+avsgroupkirala.online
 avsgrouprent.com
 avsgrouprentcar.com
 avsgrouprentcar.net
@@ -99996,5 +99998,3 @@ denizbasvurusayfam.com
 denizbasvurusayfam2020.com
 denizbasvurusayfasi.online
 denizbasvurusayfasifast.xyz
-denizbasvurusayfasifastonline.xyz
-denizbasvurusogru.com

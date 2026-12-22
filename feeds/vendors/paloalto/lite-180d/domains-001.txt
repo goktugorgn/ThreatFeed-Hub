@@ -2046,7 +2046,6 @@ mexico-cashpay-test.s3.dualstack.mx-central-1.amazonaws.com
 mfa-registry.com
 mfdy.site
 mgsend.org
-mi.overlapsnowbound.com
 michaelstudiolab.com
 microscoft.vip
 microsfot.vip
@@ -7251,6 +7250,7 @@ avscarfilogom.com
 avscarfilom.com
 avscarkiralama.com
 avscarsfilo.com
+avscarturkey.com
 avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
@@ -7305,6 +7305,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
+avsgroupkirala.online
 avsgrouprent.com
 avsgrouprentcar.com
 avsgrouprentcar.net
@@ -8473,7 +8474,6 @@ brightcornerlab.online
 brightlinden.gifts
 brightloop.today
 brightnexa.in
-brightscope.today
 brighttrend.shop
 brika.surf
 brilliancefragment.shop
@@ -13412,6 +13412,7 @@ grederladsefasdwe.duckdns.org
 greenandverified.site
 greenbyte.cyou
 greenstackaf.top
+greerentacar.online
 greltovis.cloud
 grenbuilderix.com
 grentab.cyou
@@ -16355,7 +16356,6 @@ istecep.my-homeip.de
 istelmancankart.xyz
 istemredo.xyz
 istengelenler.shop
-isthemenbasvur.uk
 istikbaltr.shop
 istismar.online
 istkadarbkasadn.com
@@ -18026,6 +18026,7 @@ lastikdunyam.com
 lastikkolik.com
 lastiksepet.com
 lastikvitrin.com
+lastpasscompliance.com
 lateorearly.biz
 latest-sencury.myonlineportal.ch
 latria.casa
@@ -20166,6 +20167,7 @@ mwcspraseves.duckdns.org
 mxzkvaksapf-samxzkvsap-asfkwqpsaf.sbs
 my-facebook-login-deal.ph
 my-securty-gr.ink
+my.lastpass.co.com
 myaccountsecurity.com
 mycidutodod.company
 myconnectkey.com
@@ -20586,7 +20588,6 @@ noktayedekparca.net
 nomalix.com
 nomenfex.com
 nomenpro.com
-nomivo.gifts
 nonoestlerkest.duckdns.org
 nonvirginssubclu.guru
 nop.lat
@@ -21665,6 +21666,7 @@ panel.hedeffon.com
 panel.hedefonmusteripanel.com
 panel.hedefonportfoyum.com
 panel.qsewjn.icu
+panel.uyapportalvatandas.org
 panelabi-52345.top
 panelabi.top
 panelabi.xyz
@@ -26212,7 +26214,6 @@ tauchtechnik.com
 tauzakyollarda.click
 tavello.cyou
 taverina.com
-tavexel.xyz
 tavilo.cyou
 tavoluyorumsana.duckdns.org
 tavonexuliramepo.sbs
@@ -26631,7 +26632,6 @@ tkg-tap-randvznsz.com
 tkg-tap-randvznsz.net
 tkg-tap-randvznsz.online
 tkg-tap-randvznsz.site
-tkg-tapkorandv.org
 tkg-tapsurndvnuz.net
 tkg-tapsurndvnuzs.info
 tkg-tapsurndvnuzs.net
@@ -26804,7 +26804,6 @@ toki-gov-tr-konut4.vercel.app
 toki-gov-tr-konut5.vercel.app
 toki-gov-tr-konut6.vercel.app
 toki-gov-tr-mobil-giris.vercel.app
-toki-gov-tr-mobil.vercel.app
 toki-gov-tr-mobiliniz.vercel.app
 toki-gov-tr.vercel.app
 toki-gov.yapisalkonutlar.lol
@@ -27343,7 +27342,6 @@ trpttgov.eu.cc
 trrendyool.com
 trsiparisbilgi.online
 trsiparisonay.online
-trsorgu.net
 trtrptt-gov.sbs
 trturk24ku.com
 trturk24nex.com
@@ -27559,7 +27557,6 @@ turkiyegozlemagi.com
 turkiyegundem24.com
 turkiyegunleri.com
 turkiyehaberblog.com
-turkiyehaberportal.com
 turkiyehaberzone.com
 turkiyeisbankasiyatirimprogrami-biz-3398i.pages.dev
 turkiyekalkinmabankasi.com

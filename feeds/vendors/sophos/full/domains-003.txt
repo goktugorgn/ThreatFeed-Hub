@@ -49709,6 +49709,7 @@ avscarrent.genel-merkez.com.tr
 avscarrent.onlinebireysel.com.tr
 avscarrental.net
 avscarsfilo.com
+avscarturkey.com
 avscarturkey.net
 avscehwvsvanasb.org
 avscomtr.com
@@ -49771,6 +49772,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupkirala.com
+avsgroupkirala.online
 avsgrouprent.com
 avsgrouprentcar.com
 avsgrouprentcar.net
@@ -49996,5 +49998,3 @@ awesome-galois.31-220-75-59.plesk.page
 awesome-wescoff.34-125-197-109.plesk.page
 awesomeece.top
 awesomefling.top
-awesomeprof.pw
-awfasfawr432424.dns.navy
