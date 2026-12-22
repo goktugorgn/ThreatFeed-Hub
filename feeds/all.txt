@@ -39819,6 +39819,7 @@
 85.209.3.5
 85.209.43.178
 85.209.43.252
+85.209.49.57
 85.209.87.207
 85.214.149.236
 85.214.228.140
@@ -151903,6 +151904,7 @@ deutschebank-ident.com
 deutschland-safer-amazon-info.info
 deutschland-zahlung.eu
 deutschland-zahlung.net
+deutz-diagnose.de
 dev-clientservice.com
 dev-dev-devletsiletisim-get.com
 dev-e-islem-yap.com
@@ -173452,6 +173454,7 @@ edlvllrlere-govturkiye.com
 edlvltltlt-fe.com.tr
 edlvltltlt-fe.xyz
 edlvtkardaidatlariniziabiba.xyz
+edm.dievplc.com
 edm1se9.duckdns.org
 edmaltin.com
 edmaltin.com.tr
@@ -276397,6 +276400,7 @@ justnormalsite.ddns.net
 justpush.click
 justrandomhost.ddns.net
 justriqo.com
+justsendtext.xyz
 justsikhthings.com
 justskin.pk
 juststandart.com.tr

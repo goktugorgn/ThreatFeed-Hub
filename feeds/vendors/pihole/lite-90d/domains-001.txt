@@ -752,6 +752,7 @@ desirezone02.com
 desirezone03.com
 desirezone04.com
 desirezone05.com
+deutz-diagnose.de
 dev.soft-png-cdn.com
 devosetup.com
 dfa.tg56789.com
@@ -1189,6 +1190,7 @@ jsuve.com
 jteeo3d9h1q089x.icu
 jufuzc.cloud
 juioprtexi.com
+justsendtext.xyz
 jx.xkun.cc
 jypt.cc
 k13fa.com
@@ -6149,7 +6151,6 @@ ebamebi.com
 ebasvurtoki.com
 ebay-garantibbva-grab.ph
 ebebsitemizsizlere.click
-ebelgesorgu.com
 ebertsoft.com
 ebilgiceza.com
 ebilgidava.com
@@ -6187,6 +6188,7 @@ edevletplatformu.org
 edevletplatformu.sbs
 edevletuyap.com
 edevletvatandasgiris.org
+edm.dievplc.com
 edocusign.cepoffices.com
 edogrulama.online
 edosyabdk.com
@@ -12710,7 +12712,6 @@ sahibinden-getilan.tr-web-alisveris-get-islemler.online
 sahibinden-getilan.tr-webalisveris-tr-getislemler.online
 sahibinden-getilan.tr-webalisverisler-tr-getislemler.online
 sahibinden-getilan.tr-webislemler-tr-getislemler.online
-sahibinden-getilan.tr-webislemlerim-getalisveris.online
 sahibinden-getilan.tr-webislemlerin-getalisveris.online
 sahibinden-getilan.tr-webislemlerin-tr-get-alisveris.online
 sahibinden-getilan.web-tr-islemlerim-getalisveris.online
@@ -14200,7 +14201,6 @@ tr-webalisverisler-tr-getalisveris.online
 tr-webalisverisler-tr-getislemler.online
 tr-webislemler-alisveris-get.online
 tr-webislemler-tr-getislemler.online
-tr-webislemlerim-getalisveris.online
 tr-webislemlerin-getalisveris.online
 tr-webislemlerin-tr-get-alisveris.online
 tr.cepteteb-online.com
