@@ -199480,6 +199480,7 @@ sahibinden.guvencesinde.com
 sahibinden.guvende-al.xyz
 sahibinden.guvende-ilan.com
 sahibinden.guvende-ilanim.ru.com
+sahibinden.guvende-ilans-get.xyz
 sahibinden.guvende-online.ru.com
 sahibinden.guvende-satis.ru.com
 sahibinden.guvende-servis-tr.com
