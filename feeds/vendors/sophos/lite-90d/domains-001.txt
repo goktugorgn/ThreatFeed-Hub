@@ -3384,7 +3384,6 @@ xfuaxlw4-afs.icu
 84165315851623.duckdns.org
 846135483558348.duckdns.org
 8465184846516.duckdns.org
-8468535135153351.duckdns.org
 850musterihizmetleri.xyz
 85441967233.cloud
 856346352.duckdns.org
@@ -4443,6 +4442,7 @@ avisarackirala.net
 avisfilo-kurumsal.com
 avisfilo-rezervasyon.com
 avisfilo.net
+avisgokurumsal.com
 avishavalimani.com
 aviskocrentacar.com
 aviskocturkiye.com
@@ -5892,7 +5892,6 @@ dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
 dijiitallgiris43241.sbs
-dijital-aldinaldin-kampanya.sbs
 dijital-aldinaldin-siparisver.sbs
 dijital-borsa.online
 dijital-coin.online
@@ -5903,6 +5902,7 @@ dijital-para.online
 dijital-teb.my-homeip.de
 dijital-turkiye.com
 dijital-varlik.online
+dijital-yatirim.online
 dijitalbasvuru-kredi.sbs
 dijitalbbvaagiiriisincepte36422.top
 dijitalbbvaagirsim46523.top
@@ -7141,6 +7141,7 @@ firsatli-siparisler.com
 firsatlopernxsd.duckdns.org
 firsatmarket.online
 firsatsa0sahdhahsda.click
+firsatsa2027desenklsad.online
 firsatsa2027pltfrmyrln.online
 firsatsepetlerinlebusefer.sbs
 firsattaalkacmasin.shop
@@ -7949,7 +7950,6 @@ haberler2352341.sbs
 haberler23675428.sbs
 haberler242312.sbs
 haberler242325654.sbs
-haberler274556.sbs
 haberler311534.com
 haberler323534.com
 haberler3273428.sbs
@@ -9732,8 +9732,6 @@ kmsorgulamahizmeti.web.app
 kmsorgulamahizmetleri.com
 kmsorgulamahizmetlerii.web.app
 kmsorgulamahizmetlerim.com
-kmsorgulamahizmetlerinizburada.online
-kmsorgulamahizmetlerinizzz.online
 kmsorgulamaiislemleri.web.app
 kmsorgulamaiislemleri1.web.app
 kmsorgulamaislemleri.web.app
@@ -10002,6 +10000,7 @@ kuluhrrre-rederete.lol
 kunumalima.duckdns.org
 kuripestay.net
 kurtoclar.com
+kurumbildiri.org
 kurumkamu.org
 kurummahkeme.org
 kurumportal.org
@@ -11829,7 +11828,6 @@ pazarama.guvenli-teslim.com
 pazarama.guvenlianindaodeme.com
 pazarama.gvnliodemeniz.com
 pazarama.hizli-kargolarim.com
-pazarama.hizlisiparishizmeti.com
 pazarama.ikinciel-alisverisler.com
 pazarama.ikinciel-sat.com
 pazarama.ikinciel-sepet.com
@@ -12569,6 +12567,7 @@ s536hh7e95253434.opik.net
 saaoniaa.opik.net
 sabanc-holding.sbs
 sabancholding.info
+sabanci-islamicinvestmentr.com
 sabanciholding.tech
 sabitgilni2026.com
 sadasd123asd.duckdns.org
@@ -12583,6 +12582,7 @@ sadece-online-bugune-ozel-alisveris-cepte-tr.trendcepte.store
 sadece-online-ozel-mobil-alisveris-tr.sepetimde.store
 sadecebizskerz.com
 sadecebizskerz.net
+sadeconlfsitozelfirsatlardabugn.blogspot.com
 saderete-teredesede.lol
 sadhhashdhshdasd01a.click
 sadhshadhahsdh223sad.click
@@ -12643,7 +12643,6 @@ sahibinden-get.alisveris-sepeti-guvende-35.sbs
 sahibinden-get.alisverisepet-islem-10.sbs
 sahibinden-get.alisverisepetislem-15.sbs
 sahibinden-get.alisverisepetler-10.sbs
-sahibinden-get.alisverisinsepet-16.sbs
 sahibinden-get.alisverisinsepet-17.sbs
 sahibinden-get.alisverisinsepet-18.sbs
 sahibinden-get.alisverisinsepet-19.sbs
@@ -12784,7 +12783,6 @@ sahibinden-paramguvende.tr-urun-detayi.online
 sahibinden-paramguvendec.duckdns.org
 sahibinden-sepet.guvendesistemnet.shop
 sahibinden-sepet.guvendeticaretnet.store
-sahibinden-sepet.onlinesepetimde.shop
 sahibinden-sepet.onlinesepetimde.store
 sahibinden-sepet.sepetimonaycom.surf
 sahibinden-sepetim.sepetimdeonline.shop
@@ -12806,7 +12804,6 @@ sahibinden.id72662.cfd
 sahibinden.ilan-mobilder.com
 sahibinden.ilan-siparishizmetleri.shop
 sahibinden.ilan-siparishzmetleri.sbs
-sahibinden.ile-odemeyi-tamamla.com
 sahibinden.ileservishzmetleri.sbs
 sahibinden.iletisimkasko.com
 sahibinden.islem-siparisver.com
@@ -14170,7 +14167,6 @@ tqw020.com
 tr-a-101-sadece-online-ozel-tr.indirim-mobil.online
 tr-akyatirim.com
 tr-alisveris-online-sepeti-mobil-cep-tr.alissveris.shop
-tr-alisveris-tr-webislemler.online
 tr-alisveris-webislemler-get.online
 tr-altinfundexia.com
 tr-aselsan.site
@@ -14215,7 +14211,6 @@ tr-webalisverisler-tr-getalisveris.online
 tr-webalisverisler-tr-getislemler.online
 tr-webislemler-alisveris-get.online
 tr-webislemler-tr-getislemler.online
-tr-webislemlerin-getalisveris.online
 tr-webislemlerin-tr-get-alisveris.online
 tr.cepteteb-online.com
 tr01.consequuntur-fugit-sequi.top
