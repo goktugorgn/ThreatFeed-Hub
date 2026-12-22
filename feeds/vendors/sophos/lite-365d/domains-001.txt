@@ -4744,6 +4744,7 @@ sharingfilesystems.z13.web.core.windows.net
 shashen.top
 shelngroup.com
 shelternode18.com
+shenma.my
 shershvpn.space
 sherwoods.ae
 shidopanel.com
@@ -14111,6 +14112,7 @@ bihtik.sbs
 biiesnfsvics.sbs
 bikelasagnaroof.com
 bikerks.com
+bildiriidari.org
 bildirim-merkezi.cfd
 bildirim-merkezi.click
 bildirim-merkezi.sbs
@@ -16293,7 +16295,6 @@ carellacicek.com
 careloopan.com
 carenta360.com
 carepilotx.com
-carffeoursa-dacarrefoursa.com
 carfilogom.com
 carfilogom.com.tr
 carfilogomavs.com.tr
@@ -16903,7 +16904,6 @@ cezadosyasorgu.org
 cezadosyasorgula.org
 cezadosyasorgulama.com
 cezadosyatakip.org
-cezaegm.net
 cezaevinepara.com
 cezagov.com
 cezagovtr.org
@@ -17569,7 +17569,6 @@ costislandkeyboard.com
 cotiellavigia.com
 cotrixauvex.ink
 coture.live
-coturk.com
 cougarhookjaw.com
 couimp.com
 councilom.com
@@ -22888,7 +22887,6 @@ fiyatinikarsilastirmalar.xyz
 fiyatkarsilastirma.sbs
 fiyatkcmzkampanya.duckdns.org
 fiyuukurye.com
-fizz-me.com
 fizzy0-voluptas36.sbs
 fizzy4-ut23.sbs
 fjdsfnjdsfks.shop
@@ -25541,14 +25539,12 @@ guneymoto.com
 guneymotor.com
 gunfileningunu.duckdns.org
 gunfilessfun.duckdns.org
-gungun-bu1-fc797f0f11d6.herokuapp.com
 gungun-bu1821-b4c8761bbb4e.herokuapp.com
 gungun-bu188-accd274d6ad3.herokuapp.com
 gungun-bu1881-0443b3beb109.herokuapp.com
 gungun-bu18811-3d2dafe10049.herokuapp.com
 gungun-bu188p3-f707924b0ded.herokuapp.com
 gungun-bu188v6-14e500ca1554.herokuapp.com
-gungun-su-1c2afc80c691.herokuapp.com
 gungun-su18121-9335bf8ae806.herokuapp.com
 gungun-su181p3-b3cffaed6c80.herokuapp.com
 gungun-su181v6-4802ccb24bfb.herokuapp.com
@@ -27182,7 +27178,6 @@ hemenislemnktsi.shop
 hemenislemnoktasnin.net
 hemenislemntkonasi.net
 hemenislemntonkasni.online
-hemenislemsnonk.net
 hemenislemsonktn.net
 hemenislmankta.net
 hemenislmatknas.net
@@ -39054,6 +39049,7 @@ neflixtr.icu
 negan-service.com.tr
 negan-service.xyz
 nehikmet.cfd
+nehircicek.net
 neimra.com
 neiropplive.com
 nekadarbeklesekbos.cloud
@@ -39230,6 +39226,7 @@ newhmarkare.cfd
 newly1-iste64.cfd
 newpasskey.com
 newpinkhoodie.online
+newpromosyon-cepteteb.my-homeip.de
 news243.shop
 news24go.com
 newsado.com
@@ -39295,6 +39292,7 @@ newspeppardel.duckdns.org
 newsplaing.digital
 newsportalx.com
 newspraberthne.duckdns.org
+newsprebdenate.duckdns.org
 newspulse.site
 newsquark.top
 newsquor.online
@@ -46915,7 +46913,6 @@ searchanatolia.vip
 seasonunveil.homes
 seassyr.com
 seavibes.surf
-seavibesco.com
 seazerdfsas.webredirect.org
 seazerlandsre.webredirect.org
 seazerleandsf.theworkpc.com
@@ -49095,7 +49092,6 @@ spaseburs.art
 speak-g.garden
 specialofferplace.com
 specification-submissions-needle-markers.trycloudflare.com
-speedcar.rent
 speedmaxyuzbirinidirm.xyz
 speedydevran.sbs
 speedyrac.icu
@@ -49354,7 +49350,6 @@ sslhe46326s3ll5h.udp64.de
 ssmobil-giris.sbs
 sso-auth.com
 ssoeventportal.com
-ssokfrsatttkmpynnllarri.org
 ssomeetingportal.com
 ssopasskey.com
 sss3ls9hll6hh592k348355k24l86h7lhvh256872e539h6wsh3.home64.de
@@ -49998,3 +49993,8 @@ syn.domainclx.biz
 syn.ezpizi.click
 synatra-nexus.com
 sync-account-invite.com
+sync-account.com
+sync-ads-account.com
+sync-ads.com
+sync-billing.com
+sync-business.com

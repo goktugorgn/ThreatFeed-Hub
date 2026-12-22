@@ -1,3 +1,5 @@
+giris.turkiye.gov.tr.vatandas.77-83-201-131.plesk.page
+giris.turkiye.gov.tr.yonoboshi.com
 giris.turkiye.gov.tr.yoroboshi.com
 giris.turkiye.gov.tr.yotoboshi.org
 giris.tvrkiye.com
@@ -49996,5 +49998,3 @@ k2stq1.ml
 k2stqk.com
 k2sts1q.site
 k2sts2q.site
-k2tcarj-sjena.click
-k2uveyt.duckdns.org
