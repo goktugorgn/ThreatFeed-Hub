@@ -4292,7 +4292,6 @@ xfuaxlw4-afs.icu
 11210101010101101.duckdns.org
 11222656232336459895225890.duckdns.org
 11222656232336459895225891.duckdns.org
-1123344225566112.duckdns.org
 1124111123.com
 112424256.sbs
 112acil112acil112acil.duckdns.org
@@ -5739,6 +5738,7 @@ acikdenizde.my-homeip.net
 acikdenizkayitbilgi.vercel.app
 acikdenizlere.my-homeip.de
 acikdenlzmobilmenu.vercel.app
+acikekran.abrdns.com
 aciklayici-klagr-edinim.myonlineportal.ch
 acmlawoffice.nngresearch.com
 aconusomohiv.online
@@ -6470,6 +6470,7 @@ anomkit.shop
 anpagros.com
 anpagross.it.com
 anpagross.online
+anpagross.website
 anpagross.xyz
 anpagrossla.cfd
 anpayilbasi.com
@@ -8284,7 +8285,6 @@ blackfridayge.top
 blackoutabi.sbs
 blackoutkemeci.govt.hu
 blackoutkemops.xyz
-blackoutlarburdan.xyz
 blackoutnosering.okzk.com
 blackravenpartners.click
 blayithw.com
@@ -8599,6 +8599,7 @@ bsygy.help
 btcturk-cekilis.co
 btcturk-cekilis.com
 btcturk-cekilisi.com
+btcturk-sahibi.pages.dev
 btcturk.digital
 btcturk.kriptom.cc
 btcturk.kriptom.info
@@ -13407,7 +13408,6 @@ graticececucu11.dpdns.org
 gratigir.s.gy
 gratis-mr.ddnsgeek.com
 gratis-tr.ask4tree.com
-gratis-tr.craftyhour.com
 gratis-tr.doordk.com
 gratis-tr.iynsed.com
 gratis-tr.obliqueprism.com
@@ -17386,7 +17386,6 @@ kmnpyabsvrpsmyn43.online
 kmnpyfrstlarrbsvr139154.online
 kmnpysbsvrsofnrslt4315.online
 kmogren-durumbilgi.firebaseapp.com
-kmogren-durumbilgi.web.app
 kmogren-kmbilgilendirici.firebaseapp.com
 kmogren-sorgulamaci.firebaseapp.com
 kmogren-sorgulamaci.web.app
@@ -17605,8 +17604,11 @@ kojacuxubuse.shorts.gy
 kokfiloarackiralama.com
 kolay-kredi-basvuru.cloud
 kolay-merkez-hekim.lol
+kolayarabakirala.com.tr
 kolayarabakirala.net
+kolayarabakiralama.com.tr
 kolayarabakiralama.net
+kolayarackirala.com.tr
 kolayarackirala.net
 kolayarackiralama.net
 kolaybirsekkilde.sbs
@@ -18256,6 +18258,7 @@ lixvendq.com
 lizlwlanth.sharedmsform.com
 ljsaa.cc
 lkklaooapaaa.shop
+lklkopratafmarleldl.groks-the.info
 lkntansr.net
 lkoparatifmarlkeld.blogdns.com
 lkopearatmfked.from-la.net
@@ -21315,7 +21318,6 @@ onlinecep-tr.online
 onlinedenemeleriil.duckdns.org
 onlinedinamik.com
 onlinee-182.sbs
-onlineekonomikdestekmobilapptr.xyz
 onlineetkinlik.online
 onlinefba.com
 onlineflrsat.com
@@ -23643,7 +23645,6 @@ ryuzbuindirim.duckdns.org
 s-aglkrhbrlr.cfd
 s-candycollection.com
 s-getguvenlisigortaodemeleriniz.duckdns.org
-s-guvendesigortaodeme.duckdns.org
 s-guvendesigortaodemeleri.duckdns.org
 s-guvendesigortaodemeleriniz.duckdns.org
 s-guvenli-sozlesme-birimi.com
@@ -23756,6 +23757,7 @@ sadecebizskerz.net
 sadeceonlineicingecerli.sbs
 sadeceonlinheroz101.ct.ws
 sadeconbfirsatlartrsdv.blogdns.com
+sadeconlfsitozelfirsatlardabudaartik.blogspot.com
 sadeconlfsitozelfirsatlardabugn.blogspot.com
 sadecosnfirsatlar1o1d.blogdns.com
 sadecsonlirnefirsatlar.blogdns.com
@@ -23776,7 +23778,6 @@ safakbirikac-tr.com
 safaknet.com
 safasfgqqq.sbs
 safcdzxg.art
-safety-languag-gr-web.myonlineportal.ch
 safety-mcc.com
 safezmnhmn.net
 safirpasta.com
@@ -25764,6 +25765,7 @@ sstmrvdbrdanbk.click
 st-lg-gr-ol.myonlineportal.ch
 stabil-olgu-gelisim.myonlineportal.ch
 stableroot.digital
+stackway.gifts
 staging.deep-eprime.app
 stakelotemax-fin.com
 stanblksrtm.com
@@ -25906,6 +25908,7 @@ support.qsewjn.icu
 supportagentonline.onmicrosoft.com
 supportedge33.onmicrosoft.com
 supportedge39.onmicrosoft.com
+surarackirala.com.tr
 surat-kargo.guvenli-hizmet.online
 suratfilo.com
 suratkargotakip.com
@@ -26096,7 +26099,6 @@ taphzmett.shop
 taphzmrl.shop
 taphzmts.shop
 taplrksd.web.app
-tapp-wweeb.com
 tapptappss.web.app
 taprndvhsladnber.store
 taprsdbursdksr.com
@@ -26216,6 +26218,7 @@ tarmkoopmslggc.blogspot.com
 tarmkooponlnvcn.blogdns.com
 tarmkooponlnvcntr.blogdns.com
 tarmkooponlnvcntrcanik.blogdns.com
+tarmkooponlnvcntrcanikz.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -26245,6 +26248,7 @@ tarmkopsdsanaldaonlyn.is-certified.com
 tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkopsghkm.serveftp.org
 tarmkopsmar.duckdns.org
+tarmkopsmarkt.blogdns.com
 tarmkopson.giize.com
 tarmkopsvcc.is-found.org
 tarmkosgmark.shacknet.biz
@@ -26256,6 +26260,7 @@ tarmkpmarkonlinsggq.dyndns-remote.com
 tarmkposdg.is-found.org
 tarmkposdgagakto.hobby-site.com
 tarmksdonlnsddgf.dontexist.com
+tarmkspofsg.sells-for-u.com
 tarmonlnsdfg.from-fl.com
 tarmsk.from-oh.com
 tarmskoopmarkonl.groks-this.info
@@ -26357,7 +26362,6 @@ tcsicil.org
 tcvatandas.org
 tdfcvdcxs.click
 te-teb-cep.myonlineportal.de
-teaandcake-how.info
 teakdskvl.xyz
 teams-cloud.live
 teams.livemeet.us
@@ -26739,6 +26743,7 @@ tkkg-edvtapkon-v.online
 tkkg-edvtapkonv.online
 tkkkoop.sbs
 tkkoop-online.app
+tkkoop.duckdns.org
 tkkoop.vercel.app
 tkkoopalisveris.app
 tkkoopindirimson.duckdns.org
@@ -26758,8 +26763,10 @@ tkoop.tr
 tkooparatifmrked.gotdns.com
 tkoopgunmey.duckdns.org
 tkoopjet.sbs
+tkoopkrdmey.duckdns.org
 tkoopmarket.app
 tkoopmeygun.duckdns.org
+tkoopmrkmartn.duckdns.org
 tkoopngo.com.tr
 tkoopt.duckdns.org
 tkopgunlermey.duckdns.org
@@ -29503,6 +29510,7 @@ yengzlis2026.com
 yeni-parti-bagis.com
 yeni-parti.uk
 yeni-safha.guru
+yeni-token.online
 yenibakisagi.com
 yenibasvurular.com
 yenibasvurumerkezi.cfd
