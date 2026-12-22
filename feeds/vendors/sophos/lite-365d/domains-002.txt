@@ -2501,7 +2501,6 @@ tr-odemeilan.online
 tr-onay.online
 tr-onaybilgi.online
 tr-online-mobil.sbs
-tr-page-web.my-homeip.com
 tr-param-guvende-alisveris.online
 tr-param-guvende-islemler.online
 tr-param-guvende-siparis.online

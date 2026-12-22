@@ -22971,6 +22971,7 @@ qnb-enpara-cekilis.ph
 qnb-finansbankasi.ph
 qnb-kampanya-lp.vercel.app
 qnb-kampanya-standardi.vercel.app
+qnb-kart-basvurulari.vercel.app
 qnbbank.site
 qnbfinansbank-cekilis.com.ph
 qnbfinansbank-internetsube-com-tr.ph

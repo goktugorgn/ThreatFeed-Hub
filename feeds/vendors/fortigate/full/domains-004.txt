@@ -71361,6 +71361,7 @@ qnb-kampanyalar-k.vercel.app
 qnb-kampanyalari1.vercel.app
 qnb-kampanyo.vercel.app
 qnb-kart-aidat-iadeleri-finansalhizmet.com
+qnb-kart-basvurulari.vercel.app
 qnb-kart-islemlerim.duckdns.org
 qnb-kazandiriyor.epizy.com
 qnb-kissurprizleri.com
@@ -99997,4 +99998,3 @@ sonicweaversinc.com
 sonicweaversinc.net
 sonifgyr5.cf
 sonilisimdeaufltcom.quantara.sbs
-sonilsehri.cfd

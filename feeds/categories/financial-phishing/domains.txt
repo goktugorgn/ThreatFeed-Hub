@@ -191836,6 +191836,7 @@ qnb-kampanya.dijital-kredi-oa.com
 qnb-kampanyalar-k.vercel.app
 qnb-kampanyo.vercel.app
 qnb-kart-aidat-iadeleri-finansalhizmet.com
+qnb-kart-basvurulari.vercel.app
 qnb-kart-islemlerim.duckdns.org
 qnb-kazandiriyor.epizy.com
 qnb-kissurprizleri.com

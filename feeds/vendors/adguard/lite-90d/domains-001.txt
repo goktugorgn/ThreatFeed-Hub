@@ -12191,6 +12191,7 @@ qnb-bank-promosyon.my-homeip.com
 qnb-emekli-promosyon.my-homeip.com
 qnb-kampanya-lp.vercel.app
 qnb-kampanya-standardi.vercel.app
+qnb-kart-basvurulari.vercel.app
 qnbfinansbank-cekilis.com.ph
 qnbfinansbank-subeweb.vg
 qnbfinansbankcepte.ph

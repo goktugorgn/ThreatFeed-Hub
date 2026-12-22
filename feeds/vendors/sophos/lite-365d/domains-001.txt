@@ -7151,7 +7151,6 @@ xlabslover.lol
 144522111212cvk.com
 14512246565578998990.duckdns.org
 14515121.xyz
-1453-baosvurularim.dvrlists.com
 145455588989998990.duckdns.org
 145455588989998992.duckdns.org
 145455588989998995.duckdns.org
@@ -44159,6 +44158,7 @@ qnb-finansbankr-enpara.ph
 qnb-islem-guvende.life
 qnb-kampanya-lp.vercel.app
 qnb-kampanya-standardi.vercel.app
+qnb-kart-basvurulari.vercel.app
 qnb-promosyon-katilimbasvurusu.duckdns.org
 qnb.click
 qnb.fyi
