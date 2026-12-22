@@ -1,3 +1,12 @@
+sync-account.com
+sync-ads-account.com
+sync-ads.com
+sync-billing.com
+sync-business.com
+sync-mcc-account.com
+sync-mcc-data.com
+sync-mcc-team.com
+sync-ofersif-g.ink
 sync-payment.com
 sync-payments.com
 sync-tiktok.com
@@ -1867,6 +1876,7 @@ tkzuoy.buzz
 tlaknasan.net
 tlaknasma.net
 tlaltnlan.net
+tlatlanan.net
 tlgrdplantwzqyy.com
 tlkgecebrsylrdnylrs.duckdns.org
 tlkker.web.app
@@ -1983,6 +1993,7 @@ toggreserve.com
 toggresmitr.com
 toggrezerv.com
 toggrezervasyon.com
+toggsatis.online
 toggsiparis.com
 toggsiparis2026.com
 toggsiparisi.com
@@ -4767,6 +4778,7 @@ vemak.cyou
 vemdarok.vu
 vemka.cyou
 vemobillegirislimite.xyz
+venacicek.com
 venarel.gifts
 venbeymenkul.com.tr
 vendflow.xyz
