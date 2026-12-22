@@ -53,10 +53,10 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
     </th>
   </tr>
   <tr>
-    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->512.720</strong></td>
+    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->512.721</strong></td>
   </tr>
   <tr>
-    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->486.543</strong></td>
+    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->486.544</strong></td>
     <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.250</strong></td>
     <td align="center" width="300"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
   </tr>
@@ -65,7 +65,7 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
       <details>
         <summary><strong>Tehdit kategorileri</strong></summary>
         <table>
-          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.012</strong></td></tr>
+          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.013</strong></td></tr>
           <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->115.654</strong></td></tr>
           <tr><td>Zararlı yazılım</td><td align="right"><strong><!-- tfh:malware -->76.196</strong></td></tr>
           <tr><td>Komuta ve kontrol</td><td align="right"><strong><!-- tfh:c2 -->57.437</strong></td></tr>
