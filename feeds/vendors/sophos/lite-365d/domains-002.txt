@@ -1,5 +1,3 @@
-sync-mcc-account.com
-sync-mcc-data.com
 sync-mcc-team.com
 sync-ofersif-g.ink
 sync-payment.com
