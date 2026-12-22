@@ -1,9 +1,3 @@
-sync-account-invite.com
-sync-account.com
-sync-ads-account.com
-sync-ads.com
-sync-billing.com
-sync-business.com
 sync-mcc-account.com
 sync-mcc-data.com
 sync-mcc-team.com
@@ -1873,7 +1867,6 @@ tksiccerde.net
 tksiehhfi.net
 tkssa21aca2342.xyz
 tkssafafaxassxcafc.xyz
-tkv8ufgbuu.storage.googleapis.com
 tkzuoy.buzz
 tlaknasan.net
 tlaknasma.net
@@ -2112,7 +2105,6 @@ tokikonut20giris.vercel.app
 tokikonutbasvurulari2.vercel.app
 tokikonuthamurabi.vercel.app
 tokikonutumbasvur.click
-tokikurasonuc.org
 tokikurasorgulama.com
 tokilermuracatlar.com
 tokimntokimm-knt-projem.com
