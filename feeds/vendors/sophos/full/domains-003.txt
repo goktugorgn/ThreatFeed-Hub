@@ -8853,6 +8853,7 @@ zynds.com
 001000430-333.cloud
 001002.duckdns.org
 00101020102010.duckdns.org
+001012002003000.webredirect.org
 00103n32237g238239.duckdns.org
 00103n329237g238239.mooo.com
 00111000111.duckdns.org
@@ -20758,6 +20759,7 @@ zynds.com
 6665656565.duckdns.org
 66658586686.duckdns.org
 6665897456654.cloud
+6666181010101.viewdns.net
 66662021250250666.gleeze.com
 66662523.cloud
 6666253652.cloud
@@ -43139,6 +43141,7 @@ anpagros.com
 anpagross.it.com
 anpagross.online
 anpagross.xyz
+anpagrossla.cfd
 anpayilbasi.com
 anpost.com-pay.online
 anpost.id-39732.info
@@ -49995,6 +49998,3 @@ avukatimdansikayetler.com
 avukatimdanslkayet.com
 avukatkgmodemesi.sbs
 avukatlikburosu.info
-avukatlikdosya.info
-avukatlikdosyalar.info
-avukatlikdosyalarin.info

@@ -114,6 +114,7 @@
 001000430-333.cloud
 001002.duckdns.org
 00101020102010.duckdns.org
+001012002003000.webredirect.org
 00103n32237g238239.duckdns.org
 00103n329237g238239.mooo.com
 00111000111.duckdns.org
@@ -35186,6 +35187,7 @@
 6665656565.duckdns.org
 66658586686.duckdns.org
 6665897456654.cloud
+6666181010101.viewdns.net
 66662021250250666.gleeze.com
 66662523.cloud
 6666253652.cloud
@@ -70510,6 +70512,7 @@ anpagros.com
 anpagross.it.com
 anpagross.online
 anpagross.xyz
+anpagrossla.cfd
 anpayilbasi.com
 anphmhqf.wcnv20.cn/instagram-me
 anpmnmxo.biz
@@ -184247,6 +184250,7 @@ esubehalkonlinemobilgirisi.com
 esubehizmetlller1012serviszamanigezmetllle.net
 esubehostname.cf
 esubehostname.gq
+esubehscb.com
 esubeindir.com
 esubeinf.com
 esubeinfo.com
@@ -220274,6 +220278,7 @@ guvenbayim.online
 guvenburada.shop
 guvenccesigorta.com.tr
 guvenccesigorta.xyz
+guvence-mobil.com
 guvenceadresiniz.net
 guvencedehizmetiniz.com
 guvencehgs.xyz
@@ -225127,6 +225132,7 @@ hajshakahajjaja.click
 hajuveraje.space
 hajveryestate.com
 hak-aklar-bsr.site
+hak23kolonyasi.com
 hakahaysabb.com
 hakaiboatnet.pw
 hakaka.zapto.org
@@ -295280,6 +295286,7 @@ krimintis.xyz
 krimpsquail.zapto.org
 krinak.hopto.org
 krinzhodom.com
+kripto-borsa.online
 kripto-btc-turkbonus20.com
 kripto-btcturk.com
 kripto-btcturkpro.com
@@ -360168,6 +360175,7 @@ pazargununefsanefirsaltarikacirma.cfd
 pazargununefsanefirsaltarikacirma.sbs
 pazargununeozeli.online
 pazargunuozel.com.tr
+pazarhaftasi.name.tr
 pazarhcm65.com
 pazarhizmetleri62.com
 pazarhizmetleri77.com
@@ -430244,6 +430252,7 @@ tarmkoopacvckurtlarvadi.cechire.com
 tarmkooparatif-market.blogdns.org
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
+tarmkoopmarfsk.blogdns.com
 tarmkoopmarhgh.blogdns.com
 tarmkoopmarhghdaakt.blogdns.com
 tarmkoopmarhghdaaktto.blogdns.com
@@ -438652,6 +438661,7 @@ tkgm-guncelislemleriniz.com
 tkgm-hizmet.online
 tkgm-hizmeti.org
 tkgm-islemler.org
+tkgm-randevu.lat
 tkgm-tapu-sorgula.com.tr
 tkgm.ink
 tkgm.quest
