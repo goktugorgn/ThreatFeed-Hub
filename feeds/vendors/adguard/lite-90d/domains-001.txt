@@ -2829,6 +2829,7 @@ xfuaxlw4-afs.icu
 120219292929388.webredirect.org
 120298573000294.webredirect.org
 1204010259.click
+121212121212912912.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
@@ -4398,7 +4399,6 @@ atayatirimtr.com
 atb-acb-and.myonlineportal.ch
 ateskarakus.com
 atiiyoruz.space
-atks.group
 atowybepuzip.com
 atrjyc8dh0.communicatingmagic.com
 atrmkoopmarketcivi.blogdns.com
@@ -4444,7 +4444,6 @@ avisfilo-kurumsal.com
 avisfilo-rezervasyon.com
 avisfilo.net
 avishavalimani.com
-aviskiralama365.com
 aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsal.org
@@ -7849,7 +7848,6 @@ guvenlisigortaislemleriniz.duckdns.org
 guvenotoydkpr.netlify.app
 guvenotoyedekparca.online
 guvenrent.com
-guvercinseverlergrubu.com
 guzel-certificateidcheck472984-servis.foxis.it
 guzel-servis-checkerid2985205.geobi.eu
 guzel-turkiye-servis-hosting.thomuel.it
@@ -7857,7 +7855,6 @@ guzelnettrhosting.ormafrutta.com
 gvncmdjslas.shop
 gvndyc.shop
 gvnfkvnmcjk34903.shop
-gvnliodeme.com
 gvnliodemeniz.com
 gwslink.cloud
 gyzhu.com
@@ -9444,7 +9441,6 @@ kampanya1o1de.onnumaramalabii.online
 kampanyaarzumindirsim.com
 kampanyafirstlair.sbs
 kampanyalar.teb.com.se
-kampanyalarbasladilar.site
 kampanyaligunlerim.xyz
 kampanyallarkacmaazz.com
 kampanyamarketonline.duckdns.org
@@ -9945,7 +9941,6 @@ kredifirsatstatusu.com
 kredihesaplamaaraci.click
 kredilstsimdi.online
 kredim-cepteteb.my-homeip.de
-kredim-togg.com
 kredimonline-cepteteb.my-homeip.de
 kredimvodafone.ph
 krediradar.org
@@ -9959,8 +9954,10 @@ krevgridora.top
 kripto-borsa.online
 kripto-coin.online
 kripto-cuzdan.online
+kripto-hesap.online
 kripto-merkezi.online
 kripto-token.online
+kripto-varlik.online
 kriptoetkinlik.online
 kriptom.cc
 kriptotakvim.online
@@ -10699,7 +10696,6 @@ mhr-sonlinex.sbs
 mhr4g0vtr.xyz
 mhrdnve.cfd
 mhremhmsdfksdfkasfa.duckdns.org
-mhrfivems.lol
 mhrfsvfcxg.sbs
 mhrhssrs.duckdns.org
 mhrnduvzmnlri.cfd
@@ -11548,7 +11544,6 @@ online-sozlesme.e-islem-hizmet.com
 online-sozlesme.odeme-birim-10.sbs
 online-sozlesme.odeme-birimi-15.sbs
 online-sozlesme.r-onayllservishizmeti.com
-online-sozlesme.servisinguvenli-45.sbs
 online-teb-promosyon.my-homeip.de
 online-teb.my-homeip.de
 online-trend.online
@@ -11646,7 +11641,6 @@ ortakdogrulama-online-sbm.netlify.app
 ortakgelisimmerkezi.com
 ortakvizyonhatti.com
 ortakvizyonrotasi.com
-ortkyklmenktlari.vercel.app
 oryhaworiva.online
 orylozecan.site
 osahibinden.com.tr
@@ -13049,7 +13043,6 @@ servis-islemleri-guvende-37.sbs
 servisepetin-10.sbs
 servisepetin-15.sbs
 servisepetin-20.sbs
-servisinguvenli-45.sbs
 servisinguvenli-68.sbs
 servisinguvenli-75.sbs
 servisinguvenli-80.sbs
@@ -13413,7 +13406,6 @@ sosyalkonut-turkiye.vercel.app
 sosyalyardim.duckdns.org
 sosyalyardimbasvuruhizmeti.com
 sosyalyardimbasvuruhizmeti.xyz
-sosylkiralamabsvr.xyz
 south-shoulder-tags-construct.trycloudflare.com
 soylebisaat.duckdns.org
 soylebisigeciyimmi.xyz
@@ -13651,6 +13643,7 @@ taplrksd.web.app
 tapptappss.web.app
 taprsdbursdksr.com
 taptapss.web.app
+tapu-randevu.help
 tapu-randevum.lat
 tapu.my
 tapu.run
@@ -15265,6 +15258,7 @@ www-kbrysl-ayricalik.myonlineportal.ch
 www-krtbde-cepte-ayrica.myonlineportal.ch
 www-larptb-dateweb-ayrica.myonlineportal.ch
 www-launch-monitiza-cptn.myonlineportal.ch
+www-libraryvp-cpt-pe0cep.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-lytb-cpte-webta.myonlineportal.ch
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
@@ -15618,7 +15612,6 @@ yinegolecokyaklastik.cfd
 yjecyzoci.top
 yk-donusum-public.vercel.app
 ykb-kampanya-test.freyavoice.workers.dev
-ykleglsinhzlica.cfd
 yklemenkthgs.com
 yklemlrhzlicaypin.cfd
 ykleozmnhgsde.cfd

@@ -1,3 +1,4 @@
+denizbasvurubank.duckdns.org
 denizbasvurubankaciliginiz.duckdns.org
 denizbasvurubankanizim.duckdns.org
 denizbasvurubireysel.info
@@ -49997,4 +49998,3 @@ giris.kampanyagirisi.store
 giris.kmh-zrt.online
 giris.kt-vaikf.online
 giris.ktlm-islem.online
-giris.kuv-islem.online

@@ -801,6 +801,7 @@
 1204010259.click
 120sd3.cn
 1211122211112.duckdns.org
+121212121212912912.webredirect.org
 121231231313145451.blogspot.com
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
@@ -60603,8 +60604,10 @@ kripto-btcturk.com
 kripto-btcturkpro.com
 kripto-coin.online
 kripto-cuzdan.online
+kripto-hesap.online
 kripto-merkezi.online
 kripto-token.online
+kripto-varlik.online
 kripto.btcturk-ltc.com
 kripto.btcturktogg.com
 kripto.xn--bctrk-gva76e.com
@@ -96840,6 +96843,7 @@ taptrndshvshzmet.store
 taptrsdrsndabursds.store
 tapu-islemleri.org
 tapu-kadastr0.online
+tapu-randevu.help
 tapu-randevu.net
 tapu-randevum.lat
 tapu-randevumsu-tkgm-e-devlet.vercel.app
@@ -111418,6 +111422,7 @@ www-krtbde-cepte-ayrica.myonlineportal.ch
 www-kuveytonline.com
 www-kuveyturk.tk
 www-larptb-dateweb-ayrica.myonlineportal.ch
+www-libraryvp-cpt-pe0cep.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-lo.com
 www-maptb-cepteyiz-ayrica.myonlineportal.ch

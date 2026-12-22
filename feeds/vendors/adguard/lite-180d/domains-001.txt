@@ -4310,6 +4310,7 @@ xfuaxlw4-afs.icu
 120298573000294.webredirect.org
 1204010259.click
 1211122211112.duckdns.org
+121212121212912912.webredirect.org
 12127127127217127.webredirect.org
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
@@ -9930,7 +9931,6 @@ designmind.shop
 designvexa.com
 desktopwin64.oss-eu-central-1.aliyuncs.com
 destek-ikame.ink
-destek-zamanifbffd.cfd
 destekadres.com
 destekartibasvuru.com
 destekcimyardim.com
@@ -15920,7 +15920,6 @@ indirimler1o1.com
 indirimlerburda101.xyz
 indirimli-fiyatlar-tr.online
 indirimli-sepet-mobilde-tr.online
-indirimligunlerretto.duckdns.org
 indirimpesidne1o1.duckdns.org
 indirimrehberi.sbs
 indirimsaati.online
@@ -16397,7 +16396,6 @@ istanbululasim.duckdns.org
 istanbulyorum.info
 istanbuulonlinebelgem.uk
 istancanbulbelgim.xyz
-istancanbulkart.xyz
 istancansancan.xyz
 istancsnbulkart.xyz
 istanfess.xyz
@@ -17356,8 +17354,6 @@ klyodme.22web.org
 klysglkrhbri.cfd
 km-bilgialmak-icin-burarya.web.app
 km-bilgilerinizeulsmak-icin.web.app
-km-burdanogrenilir.firebaseapp.com
-km-burdanogrenilir.web.app
 km-sorgbrdaglsnsuz.web.app
 km-sorgu-avmptt.firebaseapp.com
 km-sorgu-avmptt.web.app
@@ -17872,8 +17868,10 @@ kri-t.myonlineportal.ch
 kripto-borsa.online
 kripto-coin.online
 kripto-cuzdan.online
+kripto-hesap.online
 kripto-merkezi.online
 kripto-token.online
+kripto-varlik.online
 kriptoetkinlik.online
 kriptom.cc
 kriptotakvim.online
@@ -21001,7 +20999,6 @@ odelnhgssmd.cfd
 odeme-aktif-8911.com
 odeme-birim-10.sbs
 odeme-ilan-tr.online
-odeme-ilanim-48774.com
 odeme-ilanim-48775.com
 odeme-ilanim-48776.com
 odeme-ilantr.online
@@ -21418,7 +21415,6 @@ opulatrix.ch
 opzkklid.cfd
 oralarburalars.duckdns.org
 oralbio.com.tr
-oraletene.nicepage.io
 orange-co-bw.forum
 orange-trendyol.com.ph
 orangechimpanzee.info
@@ -26107,6 +26103,7 @@ taptapss.web.app
 taptaptap.online
 taptaptappp.web.app
 taptrndshvshzmet.store
+tapu-randevu.help
 tapu-randevum-e-devlet.vercel.app
 tapu-randevum.lat
 tapu-randevumsu-tkgm-e-devlet.vercel.app
@@ -28055,7 +28052,6 @@ uygunfilom.com
 uygunfiyatlihamburger.com
 uygunfiyatliurun.duckdns.org
 uygungunlerdyzblzer.duckdns.org
-uygunindirimlerr.duckdns.org
 uygunode.com
 uygunotocar.com
 uygunotokiralama.net
@@ -28963,6 +28959,7 @@ www-kgm-gov-tr.translate.goog
 www-krtbde-cepte-ayrica.myonlineportal.ch
 www-larptb-dateweb-ayrica.myonlineportal.ch
 www-launch-monitiza-cptn.myonlineportal.ch
+www-libraryvp-cpt-pe0cep.myonlineportal.ch
 www-listele-weptan-cpttb.myonlineportal.ch
 www-lytb-cpte-webta.myonlineportal.ch
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
