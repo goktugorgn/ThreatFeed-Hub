@@ -4249,6 +4249,7 @@ xfuaxlw4-afs.icu
 101ligiris.xyz
 101marketleravantaji.com
 101olayindirimleriyle.duckdns.org
+101online-alisveris.com
 101onlinetakipkampanyasi.sbs
 101sanalmarketimsatinal.my
 102999940202020.webredirect.org
@@ -6425,7 +6426,6 @@ animocacouncil.xyz
 aninda-basvurularim-com-garanti.duckdns.org
 aninda-kredi-basvuru.cloud
 aninda-lokal.ink
-aninda-siparis-baglantisi.com
 aninda.one
 aninda.vip
 anindabasvur.cfd
@@ -11831,6 +11831,9 @@ facebookloginepsilon.com.ph
 facebookloginextrapage.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
+facebookloginfactoryfaith.ph
+facebookloginfactoryfaithtests.ph
+facebookloginfactorytests.ph
 facebookloginfairbandeyewears.ph
 facebookloginfairbandfactory.org.ph
 facebookloginfairbandfactorytests.com.ph
@@ -12243,7 +12246,6 @@ firsatlar.myonlineportal.ch
 firsatlar.obilet-tr.uk
 firsatlar.s.gy
 firsatlar.teb.com.se
-firsatlar101.duckdns.org
 firsatlaragit.online
 firsatlarbizden.myonlineportal.ch
 firsatlarburdans.duckdns.org
@@ -14180,6 +14182,7 @@ harasin-ox.lvborses.net
 harberdarolsendeherseydengelbasr.biz
 harberza.blog
 harbidenyesbibies.dpdns.org
+harbimisxkampnya.online
 harca-harca-bittmez.duckdns.org
 harcaharcabiteremezsin.duckdns.org
 harcaharcabitmeza10.store
@@ -26134,6 +26137,7 @@ tarim-tr.info
 tarim667oyed.nicepage.io
 tarimbirlikmarket.com
 tarimkapinda.com
+tarimko.duckdns.org
 tarimkoop.app
 tarimkoop.com
 tarimkooparatif.vercel.app
@@ -26865,7 +26869,6 @@ toki-ev.com
 toki-form.com
 toki-gov-e-dev-basvuru-yap.online
 toki-gov-tr-013.vercel.app
-toki-gov-tr-016.vercel.app
 toki-gov-tr-017.vercel.app
 toki-gov-tr-018.vercel.app
 toki-gov-tr-019.vercel.app

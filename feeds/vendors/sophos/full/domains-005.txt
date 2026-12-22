@@ -1,3 +1,4 @@
+denizbasvuru.ga
 denizbasvuru.gq
 denizbasvuru.ml
 denizbasvuru.tk
@@ -33632,6 +33633,9 @@ facebookloginepsilon.com.ph
 facebookloginextrapage.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
+facebookloginfactoryfaith.ph
+facebookloginfactoryfaithtests.ph
+facebookloginfactorytests.ph
 facebookloginfairbandeyewears.ph
 facebookloginfairbandfactory.org.ph
 facebookloginfairbandfactorytests.com.ph
@@ -49994,7 +49998,3 @@ giris.grt-ter.online
 giris.guvenlik-btc-turk.com
 giris.hesap-bilgilendirme.workers.dev
 giris.iade-islemler.online
-giris.inkalex.store
-giris.internet-sube.com
-giris.jz-dam.online
-giris.k11asdhashdhashdahsdh.site

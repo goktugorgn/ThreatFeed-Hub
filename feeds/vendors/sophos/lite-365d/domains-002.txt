@@ -1,3 +1,4 @@
+syn.domainclx.biz
 syn.ezpizi.click
 synatra-nexus.com
 sync-account-invite.com
@@ -718,6 +719,7 @@ tarim-zirai.my-homeip.com
 tarim667oyed.nicepage.io
 tarimbirlikmarket.com
 tarimkapinda.com
+tarimko.duckdns.org
 tarimkoop.app
 tarimkoop.com
 tarimkooparatif.vercel.app
@@ -2213,7 +2215,6 @@ toplukonut1251251.vercel.app
 toplukonut129215215.vercel.app
 toplukonut152825121.vercel.app
 toplukonut18221921.vercel.app
-toplukonut1klb9ahn.com
 toplukonut2026-toki2026.vercel.app
 toplukonut2777059834.vercel.app
 toplukonut2jcc.com
@@ -2247,7 +2248,6 @@ toplukonut7812492112.vercel.app
 toplukonut81.verceljs.com
 toplukonut8879772196.vercel.app
 toplukonut8ckb0ta.com
-toplukonut8gkf2nl.com
 toplukonut9812492112.vercel.app
 toplukonut9bnu5.com
 toplukonutaptdetayli.vercelapi.com
@@ -2726,7 +2726,6 @@ trdigitaldenizbasvuru.vercel.app
 trdosyamaliye.org
 trdosyamasak.com
 trdosyamasak.org
-tre-qwrw-ewqegewgq-fwqgwqeonline.today
 treasuregifts.gifts
 treasureparcel.com
 tredijitalreklarnmenulerirn.space
