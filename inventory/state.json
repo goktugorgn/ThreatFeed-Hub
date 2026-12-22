@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-22T00:32:30.546691+00:00",
-  "delta": "2026-12-22T00:32:30.546691+00:00",
-  "duration": 31.719,
+  "attempted": "2026-12-22T01:31:30.958550+00:00",
+  "delta": "2026-12-22T01:31:30.958550+00:00",
+  "duration": 33.834,
   "full": "2026-12-21T13:35:51.819344+00:00",
   "hashes": {
     "feeds/all.txt": "ad8a36c26d2519f00c10423fdbf8de62e76a3608daa7633bbb58b90985c34594",
@@ -846,15 +846,22 @@
       "duration": 31.719,
       "removed": 0,
       "total": 512718
+    },
+    {
+      "added": 0,
+      "at": "2026-12-22T01:31:30.958550+00:00",
+      "duration": 33.834,
+      "removed": 0,
+      "total": 512718
     }
   ],
   "include_url_hosts": false,
   "mode": "delta",
-  "revision": "8ebcbd495e194c48820d89015c3a9169",
+  "revision": "19e7af5a82634767a36681d2ab6bdd47",
   "schema": 1,
   "sources": {
     "sgb": {
-      "delta": "2026-12-22T00:32:30.546691+00:00",
+      "delta": "2026-12-22T01:31:30.958550+00:00",
       "downloaded": 370,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-21T13:35:51.819344+00:00",
@@ -864,7 +871,7 @@
       "status": "healthy",
       "total": 512759,
       "valid": 370,
-      "watermark": "2026-12-22T00:32:30.546691+00:00"
+      "watermark": "2026-12-22T01:31:30.958550+00:00"
     }
   },
   "statistics": {
@@ -890,7 +897,7 @@
     "modified": 0,
     "published": 512718,
     "removed": 0,
-    "revision": "8ebcbd495e194c48820d89015c3a9169",
+    "revision": "19e7af5a82634767a36681d2ab6bdd47",
     "total": 512718,
     "types": {
       "domain": 486541,
@@ -898,5 +905,5 @@
       "url": 6927
     }
   },
-  "successful": "2026-12-22T00:32:30.546691+00:00"
+  "successful": "2026-12-22T01:31:30.958550+00:00"
 }
