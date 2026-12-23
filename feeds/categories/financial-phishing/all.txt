@@ -199264,6 +199264,7 @@ sahibinden-get.satis-tr.online
 sahibinden-get.satislarim-odeme-servisi.com
 sahibinden-get.servis-emobilim.com
 sahibinden-get.servis-islemler-15.sbs
+sahibinden-get.servis-islemler-20.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servisinguvenli-68.sbs
 sahibinden-get.servislerm-sistem.com
