@@ -8130,6 +8130,7 @@ binance-exchanges.cloud
 binance-exchangess.online
 binance-logins.com
 binance-sign-in.vercel.app
+binance-tarama.vercel.app
 binance-team.com
 binance-tr-cekilis.com
 binance-turkiye.com
@@ -20377,6 +20378,7 @@ netflixdiscounttime.ph
 netflixteamaccount1999.com
 netgsm.online
 netizlenim.cyou
+netmotive.pro
 netnokta1o1.org
 netskwtrk.sbs
 netstrikebadminton.com
