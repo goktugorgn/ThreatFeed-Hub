@@ -7099,7 +7099,6 @@ yeni-yil-basvur.click
 yeni-yil-basvur.cyou
 yeni-yil-basvur.forum
 yeni-yil-basvur.lol
-yeni-yil-turkcell-pasaj.com
 yeni-yila-indirim-kacirma.com.tr
 yeni-yila-indirim-kacirma.online
 yeni-yila-indirim-kacirma.xyz
