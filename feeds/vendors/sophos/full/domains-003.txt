@@ -1,3 +1,9 @@
+wellsfarg0-3dsecure.ddns.net
+wellsfarg0-users.hopto.org
+wellsfarg01.ddns.net
+wellsfargo-3q.ddns.net
+wellsfargo-centers-bank.duckdns.org
+wellsfargo-management-verify.duckdns.org
 wellsfargo-ns.ddns.net
 wellsfargo-online-baanking.duckdns.org
 wellsfargo-online-securiity.duckdns.org
@@ -49992,9 +49998,3 @@ avukatdosyalariniz.info
 avukatdosyasistemi.com.tr
 avukatdosyasistemim.com
 avukatdosyasorgulama.net
-avukatedosya.org
-avukateportal.org
-avukatgenelmudurlugu.tk
-avukathaciz.in
-avukathaciz.info
-avukathacizler.in
