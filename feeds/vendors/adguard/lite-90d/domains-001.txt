@@ -4564,7 +4564,6 @@ avsarabakiralama.online
 avsaracinfilo.com
 avsaracingelsin.com
 avsaracinkurumsal.com
-avsarackirala.com
 avsarackirala.net
 avsarackirala.online
 avsarackiralafilo.net
@@ -6726,7 +6725,6 @@ eyfmd.com
 eylul-burada.com.tr
 eylul-burada.info.tr
 eylul-burada.net.tr
-eylul-burada.org.tr
 eylul-izeltassepet.dnsup.net
 eylulaylburda.com
 ezejyjycyc.world
@@ -12976,11 +12974,11 @@ saphindenparaamguvnde1998.duckdns.org
 sapiente-dolores-non.top
 sapir-oi.ftwestseattle.com
 sariyerharbiilili-53757851f232.herokuapp.com
-sasirilmayacakgibidegil.sbs
 satnrkw.click
 satrkms.click
 savcilikevrak.org
 sayfa.teb.com.se
+saygincicek.com
 sayinlaroil-tr.com
 sayinlaroil.com
 sazan.city
@@ -14377,7 +14375,6 @@ trendyol.one
 trendyol.servis-islemleri-guvende-22.sbs
 trendyol.servis-islemleri-guvende-89.sbs
 trendyol.sizin-sepette.com.tr
-trendyol668.shop
 trendyoldanismanligi.com
 trendyoleda.com
 trendyolexpress.cc
