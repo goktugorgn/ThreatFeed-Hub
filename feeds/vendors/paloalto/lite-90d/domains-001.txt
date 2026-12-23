@@ -4843,7 +4843,6 @@ bdbervacv.duckdns.org
 bdchc.com
 bddkdestek.com
 bddkislemdestek.com
-bdiugz.getcriso.info
 bdkfleasv.giize.com
 beadfaw.giize.com
 beadinglab.info
@@ -5438,6 +5437,7 @@ cep-tebde-emekli.myonlineportal.ch
 cep.my-homeip.de
 cep.teb.com.se
 cepapsdpasd.duckdns.org
+cepdeteb-emekliye.my-homeip.de
 cepdeteb-internet-sube.my-homeip.de
 cepdeteb-promosyon.my-homeip.de
 cepdetep-com-tr.my-homeip.de
@@ -6316,7 +6316,6 @@ efsnefrstgnlri.duckdns.org
 egibavukat.com
 egibhazine.com
 egibhazine.net
-egibkontrol.com
 egibsicil.com
 egirisgib.com
 egirisgov.com
@@ -6370,6 +6369,7 @@ ehukukgib.com
 ehukukmaliye.com
 ehukukuyap.com
 ehukukuzlasma.com
+eidariebirim.org
 eidarikamu.org
 eidarikurum.org
 eidarimaliye.org
@@ -7121,6 +7121,7 @@ filekurumsalsatisplatformumarket.shop
 filemagazakampanyalariplatformu.sbs
 filemarket.sbs
 filemarketi.com.tr
+filemarketkampanyalarimerkezi.shop
 filemarketsiparis.sbs
 filemgbiasdkbiaclo.sbs
 filemmarket.xyz
@@ -9822,7 +9823,6 @@ kmsorgulamsaxmarz.duckdns.org
 kmsorgulardan.web.app
 kmsorgulatmahizmetlerim.web.app
 kmsorgulmatoplnp.duckdns.org
-kmsoxgulamaislemleriniz.web.app
 kmsrgoalamxdm.duckdns.org
 kmsroglamahizmttimiz.web.app
 kmzsgsmdiza.web.app
@@ -10140,7 +10140,6 @@ labscarredd.org
 lakalakalklakak.shop
 laktanasma.net
 laleliburgaz.giize.com
-lalezarbotanik.live
 lalezarte346655ter.duckdns.org
 lalibation.ncclouds.com
 lalibations.opticaberl.com
@@ -12351,7 +12350,6 @@ randevutkgm.bio.link
 randevutuvturkorg.duckdns.org
 randevuyenigelir.duckdns.org
 randnevunvi.com
-random.royalifield.app
 randoomom.duckdns.org
 randumanduman.co
 randumanduman.net
@@ -12536,7 +12534,6 @@ rovider.net
 rowencicek.com
 rowenta-turkiye.com
 rowentasturkiye.com
-royalifield.app
 rozerincicek.com
 rpc.sepolia.ethpandaops.io
 rreeksksxs.shop
@@ -15346,6 +15343,7 @@ www-partytb-web-live.myonlineportal.ch
 www-paylasimweb-cpttb-veptn.myonlineportal.ch
 www-pblcvb-vepcept-ayrca2.myonlineportal.ch
 www-pertb-page-cepte.myonlineportal.ch
+www-pertime-veby-vep0tan00.myonlineportal.ch
 www-pmtb-cepte-door.myonlineportal.ch
 www-pointb-cpttb-gorunum.myonlineportal.ch
 www-processtb-weptan-ayrica.myonlineportal.ch
@@ -15412,7 +15410,6 @@ www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
 www-wptecpte-vertizy-tptan.myonlineportal.ch
-www-ziraat-bank-com-tr-internet-islemleri.my-homeip.de
 wwwbnq.sannevanommen.nl
 wwwptt-gov-tr.express-online.website
 wwwptt-tr.tracking-online.website
