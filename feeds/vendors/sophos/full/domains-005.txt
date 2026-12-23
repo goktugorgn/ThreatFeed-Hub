@@ -1,3 +1,4 @@
+denizbasvuru.com
 denizbasvuru.ga
 denizbasvuru.gq
 denizbasvuru.ml
@@ -49997,4 +49998,3 @@ giris.grnti-kmpnya.online
 giris.grt-ter.online
 giris.guvenlik-btc-turk.com
 giris.hesap-bilgilendirme.workers.dev
-giris.iade-islemler.online
