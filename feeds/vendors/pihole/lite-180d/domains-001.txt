@@ -6585,6 +6585,7 @@ arabadagrantibizde.click
 arabahemenkirala.net
 arabahemenkirala.online
 arabakiralamafilom.com
+arabakiralamago.com.tr
 arabam--paribu.com
 arabam-paribu.com
 arabaprotokol.com
@@ -9207,6 +9208,7 @@ cepteteb-internit-sube.my-homeip.de
 cepteteb-kredim.my-homeip.de
 cepteteb-merkeziislemler.my-homeip.de
 cepteteb-mobil-bankacilik.my-homeip.de
+cepteteb-mobile.my-homeip.de
 cepteteb-mobilim.my-homeip.de
 cepteteb-online.com
 cepteteb-pro.my-homeip.de
@@ -21343,7 +21345,6 @@ onlineetkinlik.online
 onlinefba.com
 onlineflrsat.com
 onlinegetodeme.com
-onlinehaziranfirsatlari.com
 onlinehemen.com
 onlineislemden.com
 onlineislemmerkezleria101.pages.dev
@@ -21794,7 +21795,6 @@ paranamarka.click
 paranguvende-get.sbs
 paranguvende-getodeme.my
 paranguvendeget.my
-parapulsu.site
 paravon.capital
 parayladiploma.com
 parcamagazasi.com
@@ -23001,7 +23001,6 @@ q3w8n5r2t6p9.click
 q4x9n2v7m1k6.cfd
 q6z1t4x8n2.lol
 q7m2v9x4b6n8.cfd
-q7m2z9k4t1p8.cfd
 q9w2k7r5t8x1.sbs
 qa738373.click
 qamarbrothers.com
@@ -25357,7 +25356,6 @@ soktabugun.site
 soktabugun.space
 soktansiparilere.cloud
 soktansiparilerinitamamlar.cloud
-solarin.gifts
 solastr.biz
 solenntia.com
 soleron.gifts
@@ -26890,7 +26888,6 @@ toki-ev.com
 toki-form.com
 toki-gov-e-dev-basvuru-yap.online
 toki-gov-tr-013.vercel.app
-toki-gov-tr-020.vercel.app
 toki-gov-tr-fatih.vercel.app
 toki-gov-tr-konut.vercel.app
 toki-gov-tr-konut1.vercel.app

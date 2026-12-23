@@ -1,3 +1,5 @@
+denizbasvuru.cf
+denizbasvuru.club
 denizbasvuru.com
 denizbasvuru.ga
 denizbasvuru.gq
@@ -49996,5 +49998,3 @@ giris.dn-iktlm.online
 giris.dn-zdesz.online
 giris.dnz-ack.online
 giris.drc-tsl.online
-giris.e-devlet-turkiyegiris-kapisi.com
-giris.e-onlinebirim.com
