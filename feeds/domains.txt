@@ -12697,6 +12697,7 @@
 32213212254122455122455224592.xyz
 32213212254122455122455224593.xyz
 32213212254122455122455224594.xyz
+32213212254122455122455224595.xyz
 32221x3de332.duckdns.org
 322323232.duckdns.org
 32257657358356133.com
@@ -120392,6 +120393,7 @@ datapulseforge8.lol
 datapulseforge9.lol
 datapush.shop
 dataqore.bond
+dataquest.gifts
 datario.digital
 datarioks.com
 dataroid.auth-service.info
@@ -353712,6 +353714,7 @@ query.network
 query.twisstersystems.cloud
 querycommend.top
 queryfindquestions.azurewebsites.net
+querylab.space
 querylight.net
 querynetwork.net
 queryquestions.azurewebsites.net
@@ -422099,6 +422102,8 @@ trendyol.mobilservisleri-45.sbs
 trendyol.my
 trendyol.odemeler-ilanlarim.com.tr
 trendyol.one
+trendyol.online-alisveris-onayin457.sbs
+trendyol.online-alisveris-onayin89.sbs
 trendyol.online-alisverisler.com.tr
 trendyol.online-satis.com.tr
 trendyol.online-servisim.com.tr
@@ -422106,16 +422111,19 @@ trendyol.online-store.top
 trendyol.party
 trendyol.s-ode.net
 trendyol.s-sepetim.com.tr
+trendyol.s.tr-param-guvende.link
 trendyol.satinalimlarin.online
 trendyol.sepet-mobil.online
 trendyol.services
 trendyol.servis-islemleri-guvende-22.sbs
 trendyol.servis-islemleri-guvende-89.sbs
 trendyol.servsjethizmet.online
+trendyol.size-ozel-sepet.com.tr
 trendyol.sizin-sepette.com.tr
 trendyol.space
 trendyol.store-vip.buzz
 trendyol.store-vip.top
+trendyol.tr-param-guvende.link
 trendyol.tr-sepetim.sa.com
 trendyol.vip-shop.buzz
 trendyol.vipshop24.top

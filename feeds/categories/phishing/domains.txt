@@ -2185,6 +2185,7 @@
 321xz123123.duckdns.org
 32213212254122455122455224592.xyz
 32213212254122455122455224594.xyz
+32213212254122455122455224595.xyz
 323126332443620.com
 32323232.cloud
 323236464888481818.blogspot.com
@@ -27068,6 +27069,7 @@ datalogy.sa.com
 datanode.buzz
 dataoar.top
 datapush.shop
+dataquest.gifts
 datario.digital
 datarioks.com
 dataroid.auth-service.info
@@ -81404,6 +81406,7 @@ query.company
 query.jackalapp.online
 query.twisstersystems.cloud
 querycommend.top
+querylab.space
 querynetwork.net
 questcannon.top
 questimprison.top
