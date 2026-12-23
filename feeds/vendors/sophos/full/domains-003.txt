@@ -1,3 +1,10 @@
+wellsdrop1.zapto.org
+wellsecured06.hopto.org
+wellsecured08.ddns.net
+wellsfa08.duckdns.org
+wellsfago-bnk.duckdns.org
+wellsfago.ddns.net
+wellsfago.zapto.org
 wellsfarg0-3dsecure.ddns.net
 wellsfarg0-users.hopto.org
 wellsfarg01.ddns.net
@@ -49843,6 +49850,7 @@ avsgoarac.com
 avsgocar.com
 avsgroupcar.com
 avsgroupcar.online
+avsgroupcargo.online
 avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
@@ -49990,11 +49998,3 @@ avukatdepartman-govtr.ga
 avukatdepartman.com
 avukatdepartman.info
 avukatdepartman.ml
-avukatdosya.info
-avukatdosyainfo.info
-avukatdosyalar.info
-avukatdosyalari.info
-avukatdosyalariniz.info
-avukatdosyasistemi.com.tr
-avukatdosyasistemim.com
-avukatdosyasorgulama.net
