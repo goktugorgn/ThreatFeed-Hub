@@ -1,21 +1,21 @@
 {
   "feeds": {
     "feeds/all.txt": {
-      "bytes": 11510639,
+      "bytes": 11510746,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 513280,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 513284,
       "description": "all göstergeleri",
       "file": "feeds/all.txt",
       "format": "text/plain",
       "indicator_type": "all",
       "profile": "",
-      "sha256": "704e822a52d15b31715ab6a443a9e985e9bc7eb66eebac5a3cc27188551ffdbe",
+      "sha256": "1d2488d4f3e0f3889158190942a8c9e9e58ea21835160ab6449152d73c37b0b7",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -34,7 +34,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -53,7 +53,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -70,7 +70,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -89,7 +89,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -106,7 +106,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -123,7 +123,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -142,7 +142,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -161,7 +161,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -180,7 +180,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -199,7 +199,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -216,7 +216,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -235,7 +235,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -252,7 +252,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -269,7 +269,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -286,7 +286,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -303,45 +303,45 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
     "feeds/categories/financial-phishing/all.txt": {
-      "bytes": 6302798,
+      "bytes": 6302825,
       "category": "financial-phishing",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
-      "count": 262074,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 262075,
       "description": "financial-phishing all göstergeleri",
       "file": "feeds/categories/financial-phishing/all.txt",
       "format": "text/plain",
       "indicator_type": "all",
       "profile": "",
-      "sha256": "7c759710fdf5751fa60686e34704106b3930d545a99bb3af67b05ac5c17671f0",
+      "sha256": "0c6d5c3477600b67f89c0548b41c2db031dda3f033b172c24a3b12d4987680d7",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
     "feeds/categories/financial-phishing/domains.txt": {
-      "bytes": 6279234,
+      "bytes": 6279261,
       "category": "financial-phishing",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
-      "count": 260947,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 260948,
       "description": "financial-phishing domain göstergeleri",
       "file": "feeds/categories/financial-phishing/domains.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "",
-      "sha256": "e389355f7546c51acf4410db1c22c07a2a9a843fa42224796c42c4c67e6d240a",
+      "sha256": "40560742e8d1646e1b5189c8171d4122ac857f714b2e85597c238a9d107d0ce7",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -358,7 +358,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -377,7 +377,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -394,7 +394,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -411,7 +411,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -430,7 +430,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -449,7 +449,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -468,7 +468,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -487,7 +487,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -504,7 +504,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -523,7 +523,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -540,7 +540,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -557,7 +557,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -576,7 +576,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -595,45 +595,45 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
     "feeds/categories/phishing/all.txt": {
-      "bytes": 2478745,
+      "bytes": 2478825,
       "category": "phishing",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 115880,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 115883,
       "description": "phishing all göstergeleri",
       "file": "feeds/categories/phishing/all.txt",
       "format": "text/plain",
       "indicator_type": "all",
       "profile": "",
-      "sha256": "57e97125f3d9946b539f8fcd9087dfc318f9c37dad855a881018f80079094ac5",
+      "sha256": "1b5ba28ae5d65dbf6750c258abdcf131c803d486c6a78f45a3cac3756e13fd67",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
     "feeds/categories/phishing/domains.txt": {
-      "bytes": 2459563,
+      "bytes": 2459643,
       "category": "phishing",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 114973,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 114976,
       "description": "phishing domain göstergeleri",
       "file": "feeds/categories/phishing/domains.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "",
-      "sha256": "662494fc9fc30daf7adb455b2c2ac320796b82484009aa96bc7c99fb795020ed",
+      "sha256": "649cf3be10a4801462594ccb116978c6cc16690e664eaea299ebaf58e0166f7c",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -650,7 +650,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -669,7 +669,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -686,7 +686,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -703,7 +703,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -722,7 +722,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -741,26 +741,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
     "feeds/domains.txt": {
-      "bytes": 10970805,
+      "bytes": 10970912,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 486999,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 487003,
       "description": "domain göstergeleri",
       "file": "feeds/domains.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "",
-      "sha256": "4718dca666e10f9e2925b2afbebbf0483c02a416cb8ecd4c867f4355fcc00d27",
+      "sha256": "244e744f8b0001957dae355cf5f89650c410ed5dca193dcf2bfac709f1cb3fda",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -777,7 +777,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -796,7 +796,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -813,7 +813,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -830,7 +830,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -849,7 +849,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
@@ -868,83 +868,83 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "",
       "verified": false
     },
     "feeds/vendors/adguard/full/domains-001.txt": {
-      "bytes": 10970805,
+      "bytes": 10970912,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 486999,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 487003,
       "description": "adguard full domain göstergeleri",
       "file": "feeds/vendors/adguard/full/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "dfe5b8de2e9991a70fe55c3f131a9a2af2a4df44a9748ffa443193ba22525368",
+      "sha256": "32987e9be6e9aabc0c97e7de7f0aaf1ab39e7747dfa341c92c188308b97fd6c6",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "adguard",
       "verified": true
     },
     "feeds/vendors/adguard/lite-180d/domains-001.txt": {
-      "bytes": 702410,
+      "bytes": 702517,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 30234,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 30238,
       "description": "adguard lite-180d domain göstergeleri",
       "file": "feeds/vendors/adguard/lite-180d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-180d",
-      "sha256": "46384303a5b6d815a7cd7f56b5a3ff2f9165af15c250e50f2fdad12406eebe61",
+      "sha256": "fb5456a2c7db97427f114942ec6cc60509739784b02c45c8bf2c5630c9c1a391",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "adguard",
       "verified": true
     },
     "feeds/vendors/adguard/lite-365d/domains-001.txt": {
-      "bytes": 1318136,
+      "bytes": 1318201,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 58842,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 58844,
       "description": "adguard lite-365d domain göstergeleri",
       "file": "feeds/vendors/adguard/lite-365d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-365d",
-      "sha256": "75e31a22c5f2dbec64c1f2705ea49e185bdc8eb5c32b3c5a45c4df3c60942ef7",
+      "sha256": "10f2a5cccf5545bc41af4a610691841e2e52e5c5404a5e46b3178769c7e9e23b",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "adguard",
       "verified": true
     },
     "feeds/vendors/adguard/lite-90d/domains-001.txt": {
-      "bytes": 368601,
+      "bytes": 368708,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 15918,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 15922,
       "description": "adguard lite-90d domain göstergeleri",
       "file": "feeds/vendors/adguard/lite-90d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-90d",
-      "sha256": "e2696ca3c5c52ff75ea6eeddf7d70ac9c29c83f81bf30741dbfa5ea280b31c4d",
+      "sha256": "eae70580d7d1f89b9d5e2e79268d696e5cfec0092166e9681cff3c521c0b6b2c",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "adguard",
       "verified": true
     },
@@ -963,83 +963,83 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/full/domains-002.txt": {
-      "bytes": 2308089,
+      "bytes": 2308090,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 100000,
       "description": "fortigate full domain göstergeleri",
       "file": "feeds/vendors/fortigate/full/domains-002.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "ab17448db4a6435026f00e5e1b29020d2f06b77eab615e1371666d1291860232",
+      "sha256": "5369861ead6de345363bd7552274ceabaac299f176c26e3ceb8d62092e22f0bb",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/full/domains-003.txt": {
-      "bytes": 2357447,
+      "bytes": 2357442,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 100000,
       "description": "fortigate full domain göstergeleri",
       "file": "feeds/vendors/fortigate/full/domains-003.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "2f6666cbaa8230d1aad93e9817c3a6a7eb35a9bd119e41568ee32f3103756fbd",
+      "sha256": "ee6c13b49b5035a35951eee2a5a35e38095f18b3f5de4ca06bb4bb1e993bc8c5",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/full/domains-004.txt": {
-      "bytes": 2293502,
+      "bytes": 2293418,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 100000,
       "description": "fortigate full domain göstergeleri",
       "file": "feeds/vendors/fortigate/full/domains-004.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "6491a8c98aa6a253a8be31507ab65e36b465b9499eb8f3b1f1127f491e6c2b1e",
+      "sha256": "cc19bc033bb0873d3f7eba1dc00d16baea5be65067bf35b492f082d6d03cb9b5",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/full/domains-005.txt": {
-      "bytes": 1992415,
+      "bytes": 1992610,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 86999,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 87003,
       "description": "fortigate full domain göstergeleri",
       "file": "feeds/vendors/fortigate/full/domains-005.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "02a1505e007c77da4620930553e80b87367472ffdbd05a979130a9db54579786",
+      "sha256": "5fba913a2c8c320f2bc1ddc6eadfe1bb7bde24e54ac1e2664c9b885eec5ca9d4",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
@@ -1058,7 +1058,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
@@ -1075,26 +1075,26 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/lite-180d/domains-001.txt": {
-      "bytes": 702410,
+      "bytes": 702517,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 30234,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 30238,
       "description": "fortigate lite-180d domain göstergeleri",
       "file": "feeds/vendors/fortigate/lite-180d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-180d",
-      "sha256": "46384303a5b6d815a7cd7f56b5a3ff2f9165af15c250e50f2fdad12406eebe61",
+      "sha256": "fb5456a2c7db97427f114942ec6cc60509739784b02c45c8bf2c5630c9c1a391",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
@@ -1113,26 +1113,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/lite-365d/domains-001.txt": {
-      "bytes": 1318136,
+      "bytes": 1318201,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 58842,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 58844,
       "description": "fortigate lite-365d domain göstergeleri",
       "file": "feeds/vendors/fortigate/lite-365d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-365d",
-      "sha256": "75e31a22c5f2dbec64c1f2705ea49e185bdc8eb5c32b3c5a45c4df3c60942ef7",
+      "sha256": "10f2a5cccf5545bc41af4a610691841e2e52e5c5404a5e46b3178769c7e9e23b",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
@@ -1151,26 +1151,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
     "feeds/vendors/fortigate/lite-90d/domains-001.txt": {
-      "bytes": 368601,
+      "bytes": 368708,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 15918,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 15922,
       "description": "fortigate lite-90d domain göstergeleri",
       "file": "feeds/vendors/fortigate/lite-90d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-90d",
-      "sha256": "e2696ca3c5c52ff75ea6eeddf7d70ac9c29c83f81bf30741dbfa5ea280b31c4d",
+      "sha256": "eae70580d7d1f89b9d5e2e79268d696e5cfec0092166e9681cff3c521c0b6b2c",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
@@ -1189,7 +1189,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "fortigate",
       "verified": true
     },
@@ -1208,7 +1208,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "opnsense",
       "verified": true
     },
@@ -1225,7 +1225,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "opnsense",
       "verified": true
     },
@@ -1244,7 +1244,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "opnsense",
       "verified": true
     },
@@ -1263,7 +1263,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "opnsense",
       "verified": true
     },
@@ -1282,7 +1282,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "opnsense",
       "verified": true
     },
@@ -1301,83 +1301,83 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/full/domains-002.txt": {
-      "bytes": 2308089,
+      "bytes": 2308090,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 100000,
       "description": "paloalto full domain göstergeleri",
       "file": "feeds/vendors/paloalto/full/domains-002.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "ab17448db4a6435026f00e5e1b29020d2f06b77eab615e1371666d1291860232",
+      "sha256": "5369861ead6de345363bd7552274ceabaac299f176c26e3ceb8d62092e22f0bb",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/full/domains-003.txt": {
-      "bytes": 2357447,
+      "bytes": 2357442,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 100000,
       "description": "paloalto full domain göstergeleri",
       "file": "feeds/vendors/paloalto/full/domains-003.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "2f6666cbaa8230d1aad93e9817c3a6a7eb35a9bd119e41568ee32f3103756fbd",
+      "sha256": "ee6c13b49b5035a35951eee2a5a35e38095f18b3f5de4ca06bb4bb1e993bc8c5",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/full/domains-004.txt": {
-      "bytes": 2293502,
+      "bytes": 2293418,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 100000,
       "description": "paloalto full domain göstergeleri",
       "file": "feeds/vendors/paloalto/full/domains-004.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "6491a8c98aa6a253a8be31507ab65e36b465b9499eb8f3b1f1127f491e6c2b1e",
+      "sha256": "cc19bc033bb0873d3f7eba1dc00d16baea5be65067bf35b492f082d6d03cb9b5",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/full/domains-005.txt": {
-      "bytes": 1992415,
+      "bytes": 1992610,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 86999,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 87003,
       "description": "paloalto full domain göstergeleri",
       "file": "feeds/vendors/paloalto/full/domains-005.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "02a1505e007c77da4620930553e80b87367472ffdbd05a979130a9db54579786",
+      "sha256": "5fba913a2c8c320f2bc1ddc6eadfe1bb7bde24e54ac1e2664c9b885eec5ca9d4",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1396,7 +1396,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1413,7 +1413,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1430,7 +1430,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1447,26 +1447,26 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/lite-180d/domains-001.txt": {
-      "bytes": 702410,
+      "bytes": 702517,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 30234,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 30238,
       "description": "paloalto lite-180d domain göstergeleri",
       "file": "feeds/vendors/paloalto/lite-180d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-180d",
-      "sha256": "46384303a5b6d815a7cd7f56b5a3ff2f9165af15c250e50f2fdad12406eebe61",
+      "sha256": "fb5456a2c7db97427f114942ec6cc60509739784b02c45c8bf2c5630c9c1a391",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1485,26 +1485,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/lite-365d/domains-001.txt": {
-      "bytes": 1318136,
+      "bytes": 1318201,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 58842,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 58844,
       "description": "paloalto lite-365d domain göstergeleri",
       "file": "feeds/vendors/paloalto/lite-365d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-365d",
-      "sha256": "75e31a22c5f2dbec64c1f2705ea49e185bdc8eb5c32b3c5a45c4df3c60942ef7",
+      "sha256": "10f2a5cccf5545bc41af4a610691841e2e52e5c5404a5e46b3178769c7e9e23b",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1523,26 +1523,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
     "feeds/vendors/paloalto/lite-90d/domains-001.txt": {
-      "bytes": 368601,
+      "bytes": 368708,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 15918,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 15922,
       "description": "paloalto lite-90d domain göstergeleri",
       "file": "feeds/vendors/paloalto/lite-90d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-90d",
-      "sha256": "e2696ca3c5c52ff75ea6eeddf7d70ac9c29c83f81bf30741dbfa5ea280b31c4d",
+      "sha256": "eae70580d7d1f89b9d5e2e79268d696e5cfec0092166e9681cff3c521c0b6b2c",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1561,7 +1561,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "paloalto",
       "verified": true
     },
@@ -1580,7 +1580,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
@@ -1597,7 +1597,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
@@ -1614,7 +1614,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
@@ -1631,7 +1631,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
@@ -1650,7 +1650,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
@@ -1669,7 +1669,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
@@ -1688,83 +1688,83 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pfsense",
       "verified": true
     },
     "feeds/vendors/pihole/full/domains-001.txt": {
-      "bytes": 10970805,
+      "bytes": 10970912,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 486999,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 487003,
       "description": "pihole full domain göstergeleri",
       "file": "feeds/vendors/pihole/full/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "dfe5b8de2e9991a70fe55c3f131a9a2af2a4df44a9748ffa443193ba22525368",
+      "sha256": "32987e9be6e9aabc0c97e7de7f0aaf1ab39e7747dfa341c92c188308b97fd6c6",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pihole",
       "verified": false
     },
     "feeds/vendors/pihole/lite-180d/domains-001.txt": {
-      "bytes": 702410,
+      "bytes": 702517,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 30234,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 30238,
       "description": "pihole lite-180d domain göstergeleri",
       "file": "feeds/vendors/pihole/lite-180d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-180d",
-      "sha256": "46384303a5b6d815a7cd7f56b5a3ff2f9165af15c250e50f2fdad12406eebe61",
+      "sha256": "fb5456a2c7db97427f114942ec6cc60509739784b02c45c8bf2c5630c9c1a391",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pihole",
       "verified": false
     },
     "feeds/vendors/pihole/lite-365d/domains-001.txt": {
-      "bytes": 1318136,
+      "bytes": 1318201,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 58842,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 58844,
       "description": "pihole lite-365d domain göstergeleri",
       "file": "feeds/vendors/pihole/lite-365d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-365d",
-      "sha256": "75e31a22c5f2dbec64c1f2705ea49e185bdc8eb5c32b3c5a45c4df3c60942ef7",
+      "sha256": "10f2a5cccf5545bc41af4a610691841e2e52e5c5404a5e46b3178769c7e9e23b",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pihole",
       "verified": false
     },
     "feeds/vendors/pihole/lite-90d/domains-001.txt": {
-      "bytes": 368601,
+      "bytes": 368708,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 15918,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 15922,
       "description": "pihole lite-90d domain göstergeleri",
       "file": "feeds/vendors/pihole/lite-90d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-90d",
-      "sha256": "e2696ca3c5c52ff75ea6eeddf7d70ac9c29c83f81bf30741dbfa5ea280b31c4d",
+      "sha256": "eae70580d7d1f89b9d5e2e79268d696e5cfec0092166e9681cff3c521c0b6b2c",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "pihole",
       "verified": false
     },
@@ -1783,7 +1783,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -1802,159 +1802,159 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-003.txt": {
-      "bytes": 1184051,
+      "bytes": 1184067,
       "category": "",
-      "changed_at": "2026-12-23T20:31:37.167607+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-003.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "d935d71b625cb27e383b4558fc2654a7b8ed0177f2c5669ada177b215c9bb6d0",
+      "sha256": "7f8e9fec3f4b38e9cbacb4e87232c3275e59380da11f87954d1e72bc274ee748",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-004.txt": {
-      "bytes": 1124038,
+      "bytes": 1124023,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-004.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "032e3bbdd237804d6df4d279ffb5bf16e19e5307727682483365ba6013f2e69e",
+      "sha256": "dd08e6ab89cdb1b0a31aa8a13a8406fe22d9b141047f2f660419b69c005e6102",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-005.txt": {
-      "bytes": 1213984,
+      "bytes": 1213978,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-005.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "5f56acb28c4445994693c31c387d44b60110815340c89fa73ea56378c020133b",
+      "sha256": "cb6d353683b588bb56b51f6ef35f74ef3737b9885ee119af9d26f67e5b7be20f",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-006.txt": {
-      "bytes": 1143463,
+      "bytes": 1143464,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-006.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "df756542fc35eae40daf55ad916bafa85ed9f381d0ec7cd4d7ab32a6bf2b043c",
+      "sha256": "6d34124616ec655c9f4bbd7c1b6c2b2056fa3733d8edb5eb7dac773ee134fe63",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-007.txt": {
-      "bytes": 1126892,
+      "bytes": 1126895,
       "category": "",
-      "changed_at": "2026-12-23T23:31:33.973374+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-007.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "50d99cf279087d8416f26d5a0e38e4239dc0c0bc581b017f81fd491078414379",
+      "sha256": "36320509930aea5db43efe2884f2535432dd084cceb282ff6097bbefb6fcabf5",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-008.txt": {
-      "bytes": 1166610,
+      "bytes": 1166523,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-008.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "8807a5661de96afd65aecccfa0ecb4a9e352210ac77a5dd463a89f7949913c2a",
+      "sha256": "a4a8ac024c0125c26dd9797456f0b5906df00b877044c93c28271d17bb102132",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-009.txt": {
-      "bytes": 1145416,
+      "bytes": 1145444,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-009.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "01756566af5caff9aaa706b3f4047ff2a5911f7bdbc48f0a584e355b68c04040",
+      "sha256": "2d8f74fd3d45f7343965e0a2eca5bd75f1cd07cf917ebe0f873909a2bf665ca1",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/full/domains-010.txt": {
-      "bytes": 846999,
+      "bytes": 847166,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 36999,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 37003,
       "description": "sophos full domain göstergeleri",
       "file": "feeds/vendors/sophos/full/domains-010.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "full",
-      "sha256": "0bf18a81b4d6ddd90cefaa00863962c0cbac38358474441901d2a934b1ac3322",
+      "sha256": "d46148ae9a696d98c287d2a6c802f4bf9672c77e06a194757b32c8b929264412",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -1973,7 +1973,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -1992,26 +1992,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": false
     },
     "feeds/vendors/sophos/lite-180d/domains-001.txt": {
-      "bytes": 702410,
+      "bytes": 702517,
       "category": "",
-      "changed_at": "2026-12-24T00:31:38.251663+00:00",
-      "count": 30234,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 30238,
       "description": "sophos lite-180d domain göstergeleri",
       "file": "feeds/vendors/sophos/lite-180d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-180d",
-      "sha256": "46384303a5b6d815a7cd7f56b5a3ff2f9165af15c250e50f2fdad12406eebe61",
+      "sha256": "fb5456a2c7db97427f114942ec6cc60509739784b02c45c8bf2c5630c9c1a391",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -2030,45 +2030,45 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/lite-365d/domains-001.txt": {
-      "bytes": 1121746,
+      "bytes": 1121743,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
       "count": 50000,
       "description": "sophos lite-365d domain göstergeleri",
       "file": "feeds/vendors/sophos/lite-365d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-365d",
-      "sha256": "949eb37c5ceffcb39c6b471fa10894ed025b3aff7943c14e81c8a53c8a5d3d89",
+      "sha256": "4dca6a12d184bf7832a9b06116749146104f854b231d0ddcd0d4f8a8e10537cc",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/lite-365d/domains-002.txt": {
-      "bytes": 196390,
+      "bytes": 196458,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 8842,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 8844,
       "description": "sophos lite-365d domain göstergeleri",
       "file": "feeds/vendors/sophos/lite-365d/domains-002.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-365d",
-      "sha256": "90d77c34254622a139207d61a2ccbaed3c3d34e9550fd136542959a7891dcde0",
+      "sha256": "aaf842b1b18d828a6784c30c5a6d871ef843784079a731c3c2ed68d7d03efb23",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -2087,26 +2087,26 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
     "feeds/vendors/sophos/lite-90d/domains-001.txt": {
-      "bytes": 368601,
+      "bytes": 368708,
       "category": "",
-      "changed_at": "2026-12-24T02:31:51.299120+00:00",
-      "count": 15918,
+      "changed_at": "2026-12-24T03:31:35.549771+00:00",
+      "count": 15922,
       "description": "sophos lite-90d domain göstergeleri",
       "file": "feeds/vendors/sophos/lite-90d/domains-001.txt",
       "format": "text/plain",
       "indicator_type": "domain",
       "profile": "lite-90d",
-      "sha256": "e2696ca3c5c52ff75ea6eeddf7d70ac9c29c83f81bf30741dbfa5ea280b31c4d",
+      "sha256": "eae70580d7d1f89b9d5e2e79268d696e5cfec0092166e9681cff3c521c0b6b2c",
       "sources": [
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -2125,7 +2125,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "sophos",
       "verified": true
     },
@@ -2144,7 +2144,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "watchguard",
       "verified": true
     },
@@ -2161,7 +2161,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sources": [],
       "status": "empty",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "watchguard",
       "verified": true
     },
@@ -2180,7 +2180,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "watchguard",
       "verified": true
     },
@@ -2199,7 +2199,7 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "watchguard",
       "verified": true
     },
@@ -2218,10 +2218,10 @@
         "sgb"
       ],
       "status": "published",
-      "validated_at": "2026-12-24T02:31:51.299120+00:00",
+      "validated_at": "2026-12-24T03:31:35.549771+00:00",
       "vendor": "watchguard",
       "verified": true
     }
   },
-  "revision": "5fb919c092bd486583794082c6a88e31"
+  "revision": "96c83d3353d64e5390478d83d1037fc0"
 }
