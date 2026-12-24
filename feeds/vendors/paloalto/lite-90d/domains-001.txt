@@ -2883,7 +2883,6 @@ xfuaxlw4-afs.icu
 11111111111111221111111.webredirect.org
 111111111111uu11.xyz
 111111125.sbs
-11111128200049.bounceme.net
 1111112820004933.bounceme.net
 11112222244444.webredirect.org
 11112222244494.webredirect.org
@@ -3327,6 +3326,7 @@ xfuaxlw4-afs.icu
 5430811591840151.sbs
 5435663434565.sbs
 548974561561332.opik.net
+550127551296464.net
 551099127572.cloud
 55110766129567.cloud
 5512344445556667.sbs
@@ -7898,7 +7898,6 @@ guvende-sepetin-online-5.sbs
 guvendesepetimnet.shop
 guvendesistemnet.store
 guvendeticaretnet.store
-guvenilir-checker.online
 guvenilir-islemler.com
 guvenilirhizmetler.com
 guvenle-ode-25.sbs
@@ -9093,6 +9092,7 @@ infofinansmenkultr.com
 infofinansmenkultr.online
 infogyo.com
 infomankul.com
+infomelix.online
 infomenkuldegerler.net
 infomenkulgiris.pro
 informative-center.com
@@ -9912,6 +9912,7 @@ koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopremygunlr.duckdns.org
+kooprmarktctvbv.blogdns.org
 koopt.cyou
 koopt.tr
 kooptkabsntremy.duckdns.org
@@ -11208,6 +11209,7 @@ napaw40849.sbs
 naralix.com
 narratefy.com
 nasiyani2212.duckdns.org
+natarzmnscom.com
 nationalpaversystem.ncclouds.com
 navbvbwercx.giize.com
 navelo.cyou
@@ -12134,7 +12136,6 @@ prsmynnkmpya12391.info
 prsmynnkmpya12391.pro
 psecure.online
 pskjbzkrodddd.duckdns.org
-pskljbzkrodddd.duckdns.org
 psrtekances.giize.com
 ptkorperafmrked.endofinternet.net
 ptt-avm-alisveris-islemleri.info
@@ -12499,6 +12500,8 @@ rngdnnnnnn.xyz
 rnhrs-hastnrandvklylastiac.web.app
 rnvduilbasldimh.cfd
 rnvduvlriskhznda.cfd
+rnvsunuztvk.net
+rnvsunuztvks.com
 ro-actualizare.com
 roadpoliceam.cfd
 robotsafell.lol
@@ -12638,6 +12641,7 @@ sadeconlfsitozelfirsatlardabrdarti.blogspot.com
 sadeconlfsitozelfirsatlardabrdleb.blogspot.com
 sadeconlfsitozelfirsatlardabudaartik.blogspot.com
 sadeconlfsitozelfirsatlardabugn.blogspot.com
+sadeconlfsitozelfirsatlardarast.blogspot.com
 sadeconlfsitozelfirsatlardarst.blogspot.com
 saderete-teredesede.lol
 sadhhashdhshdasd01a.click
@@ -12800,6 +12804,7 @@ sahibinden-param-guvende.get-servis-onay.online
 sahibinden-param-guvende.guvenli-alisveris-hizmet.online
 sahibinden-param-guvende.guvenli-alisveris-tr.online
 sahibinden-param-guvende.ilan-detayi-tr.online
+sahibinden-param-guvende.ilan-servisi-tr.online
 sahibinden-param-guvende.ilan-servisi.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
@@ -12837,6 +12842,7 @@ sahibinden-sepet.guvendeticaretnet.store
 sahibinden-sepet.onlinesepetimde.store
 sahibinden-sepet.sepetimonaycom.surf
 sahibinden-sepetim.sepetimdeonline.shop
+sahibinden-sepetim.sepettesistemnet.store
 sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden-tr.guvenli-alisveris-hizmet.com
 sahibinden.alisveris-islemsepet-15.sbs
