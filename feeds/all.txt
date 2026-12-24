@@ -39387,6 +39387,7 @@
 82.153.135.80
 82.153.138.221
 82.153.138.25
+82.153.205.224
 82.156.145.216
 82.156.146.62
 82.156.18.189
@@ -252818,6 +252819,7 @@ idarikamusorgu.org
 idarikamusorgulama.org
 idarikurum.org
 idarimahkeme.org
+idarimalitr.org
 idarimerkezdenetleme.com
 idarisorgu.org
 idarisorgubilgi.org
@@ -254720,6 +254722,7 @@ ilan-sepetleri-burda.com
 ilan-sepetlerimiz-alisveris.com
 ilan-sepetlerimiz-burada.com
 ilan-servis.com.tr
+ilan-servishizmetleri.shop
 ilan-servisi.online
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
@@ -290014,6 +290017,7 @@ kkomdsancnerlick.click
 kkomsoanddyabaytr.com
 kkoooosmanlikkfearles.com
 kkooop.duckdns.org
+kkoopmar2.duckdns.org
 kkooyyunkurbandestegi-akkbbnkk.online
 kkoperatftarmmarket.blogdns.com
 kkosmanfearleesdser.com
@@ -344993,6 +344997,7 @@ online-sepete-ekle.com.tr
 online-sepetiim.com.tr
 online-sepetim.com.tr
 online-sepetin-siparis-15.sbs
+online-sepetin-siparis-25.sbs
 online-sepetin.com.tr
 online-sepette.com.tr
 online-septler-aktif.pro
@@ -447530,6 +447535,7 @@ trendyol.guvenli-siparis-onay-25.sbs
 trendyol.hizmet-alim.com
 trendyol.homes
 trendyol.ilan-alisveris-get.com
+trendyol.ilan-servishizmetleri.shop
 trendyol.ilanpaylas.net
 trendyol.ilanservis-odemen.online
 trendyol.ile-alimin.com
@@ -490343,6 +490349,7 @@ xhtef-clqui-sebs.click
 xhudmoatur.duckdns.org
 xhvsed.cc
 xhwdxwx.click
+xhwlkj.icu
 xhwtyjdm.com
 xhxekeyncfby.info
 xhxlhxmh.net

@@ -1,3 +1,4 @@
+giris-papara.net
 giris-papara.online
 giris-parib.com
 giris-paribu-tr.com
@@ -32419,6 +32420,7 @@ idarikamusorgu.org
 idarikamusorgulama.org
 idarikurum.org
 idarimahkeme.org
+idarimalitr.org
 idarimerkezdenetleme.com
 idarisorgu.org
 idarisorgubilgi.org
@@ -33708,6 +33710,7 @@ ilan-sepetleri-burda.com
 ilan-sepetlerimiz-alisveris.com
 ilan-sepetlerimiz-burada.com
 ilan-servis.com.tr
+ilan-servishizmetleri.shop
 ilan-servisi.online
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
@@ -49995,6 +49998,3 @@ justmoneykartaltlast52.duckdns.org
 justmoneykartaltlast53.duckdns.org
 justmoneykartaltlast55.duckdns.org
 justpush.click
-justriqo.com
-justskin.pk
-juststandart.com.tr

@@ -225877,6 +225877,7 @@ trendyol.expresstr.shop
 trendyol.exprestr.net
 trendyol.guvenli-hizmet.online
 trendyol.guvenli-siparis-onay-25.sbs
+trendyol.ilan-servishizmetleri.shop
 trendyol.ilanservis-odemen.online
 trendyol.ile-alimin.com
 trendyol.im

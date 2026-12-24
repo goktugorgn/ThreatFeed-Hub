@@ -1,6 +1,3 @@
-sunabilen.com
-suncatanercan.shop
-suncorp-homesa.info
 suncorp-homesb.info
 sundarivoq.store
 sunelapox.com
@@ -2371,7 +2368,6 @@ toplukonut51lzz.fly.dev
 toplukonut51ra1a.fly.dev
 toplukonut531212452.vercel.app
 toplukonut5flaa.com
-toplukonut5flkk.com
 toplukonut5lab.com
 toplukonut5lcs.com
 toplukonut5pr0e.com
@@ -2952,6 +2948,7 @@ trendyol.eonaylihizmetin.com
 trendyol.guvenli-hizmet.online
 trendyol.guvenli-siparis-onay-20.sbs
 trendyol.guvenli-siparis-onay-25.sbs
+trendyol.ilan-servishizmetleri.shop
 trendyol.ilanservis-odemen.online
 trendyol.im
 trendyol.islem-ticaret-sepet-64.sbs
