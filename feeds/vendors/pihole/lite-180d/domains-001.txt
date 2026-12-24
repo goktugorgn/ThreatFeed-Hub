@@ -4576,7 +4576,6 @@ xfuaxlw4-afs.icu
 15temmuzdasiparisler.cloud
 165457x6686x31.duckdns.org
 166027567602.cloud
-167fa383-4.b-cdn.net
 172.210.204.92.host.secureserver.net
 17bucuktemmuzsipairls.cloud
 18-2-rnvlrdanbrda.com
@@ -5295,7 +5294,6 @@ xfuaxlw4-afs.icu
 78521485285.duckdns.org
 7854263515615612313152.duckdns.org
 78545215242.duckdns.org
-78566452.net
 78585256325.duckdns.org
 7865541845186.duckdns.org
 7874651498656844864864.duckdns.org
@@ -5946,9 +5944,11 @@ ahdeferete-sedeteye.lol
 ahefi.com
 ahlarahdalders.duckdns.org
 ahlatcapitel.com
+ahlatcaponline.com
 ahlatcimenkuldegerler.xyz
 ahlatcionline.com
 ahlatciyatirim.co
+ahlatyatirim.com
 ahlatyatirimonline.com
 ahlprosube.com
 ahlsube.com
@@ -8089,7 +8089,6 @@ bilgilendirmesayfam.org
 bilgilendirmesler.date
 bilgilendirmetakgu-516ff.web.app
 bilgilendirmezamani.abrdns.com
-bilgilennyolgecis.netlify.app
 bilgilennyolgeciss.netlify.app
 bilgilennyollgeciss.netlify.app
 bilgilislem.abrdns.com
@@ -9922,7 +9921,6 @@ denizontvt.net
 denizselseyler.co
 denklemweb.casa
 denmarkh.shop
-denmesk442.sbs
 denmktve.net
 denvor.cyou
 denztrmbl.vercel.app
@@ -12710,7 +12708,6 @@ garanti-servis-noktasi.cloud
 garanti-sube-bonus-islemlerim.mayddns.com
 garanti-varlik-merkezi.cloud
 garanti-yatirim-destek.cloud
-garanti-yesil-kredili-garanti.xyz
 garanti.3w17.com
 garanti.abrdns.com
 garanti.giris.yansitek.cam
@@ -12857,7 +12854,6 @@ garantili-islemlerim-cepte-com.webredirect.org
 garantilihall.shop
 garantillifk.cfd
 garantillik.cfd
-garantimenkultrade.com
 garantimobilfinansman.cloud
 garantimobilkasa.cloud
 garantinakitdijital.cloud
@@ -17232,6 +17228,7 @@ kilomtresorglma.web.app
 kilomtresorguanaliz.web.app
 kilomtresorgulabilgi.web.app
 kilomtresorgulma.web.app
+kilomtresorrgu.web.app
 kimbunasasirmazkisizinicin.sbs
 kincikdekelmek.world
 kindredmart.shop
@@ -18253,6 +18250,7 @@ ljsaa.cc
 lkklaooapaaa.shop
 lklkopratafmarleldl.groks-the.info
 lkntansr.net
+lkoopm.duckdns.org
 lkoparatifmarlkeld.blogdns.com
 lkopearatmfked.from-la.net
 lkopratflmarkeld.blogspot.com
@@ -20270,6 +20268,7 @@ nadircicek.com
 nadirgold.co
 nadirva.info
 nadirva.space
+naerdced.giize.com
 naeznaemloda.duckdns.org
 naftaninyildizlari.click
 nagbadbadg.duckdns.org
@@ -20378,6 +20377,7 @@ ner-hepsiburada.ph
 neracicek.com
 neravcavece.gleeze.com
 nerbacfvd.giize.com
+nernavfcaer.giize.com
 nervacvec.opik.net
 nesbebandelarte.duckdns.org
 nescr.online
@@ -21219,6 +21219,7 @@ online-alisveris-onayin31.sbs
 online-alisveris-onayin457.sbs
 online-alisveris-onayin66.sbs
 online-alisveris-onayin89.sbs
+online-alisveris-onayin92.sbs
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-sepetimiz.com
 online-alisveris-tr-mobil.duckdns.org
@@ -24335,7 +24336,6 @@ sanslisponsorluk-burada.online
 sanslisponsorlukburada.online
 santaskagsaen.online
 sanvella.xyz
-sanvo.cyou
 saokfnasca.giize.com
 sapancaevleri.xyz
 sapancakonaklamarehberim.com
@@ -26065,7 +26065,6 @@ tapu.surf
 tapuhrsdhizebrusd.store
 tapurandevu.com
 tapurandevudanisma.web.app
-tapurandevugncel.web.app
 tapurandevuislemlerinz.web.app
 tapurandevulari.web.app
 tapusal.web.app
@@ -27760,7 +27759,6 @@ tymub.com
 tyrztrtkks.cfd
 tyson22945.softr.app
 tyunvkfmc.com
-tyyyttyyytrt.nicepage.io
 tyyyttyyytrty.nicepage.io
 u115688093.ct.sendgrid.net
 u119491196.ct.sendgrid.net
