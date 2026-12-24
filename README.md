@@ -53,11 +53,11 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
     </th>
   </tr>
   <tr>
-    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->513.333</strong></td>
+    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->513.358</strong></td>
   </tr>
   <tr>
-    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->487.051</strong></td>
-    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.355</strong></td>
+    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->487.063</strong></td>
+    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.368</strong></td>
     <td align="center" width="300"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
   </tr>
   <tr>
@@ -65,11 +65,11 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
       <details>
         <summary><strong>Tehdit kategorileri</strong></summary>
         <table>
-          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.077</strong></td></tr>
-          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->115.927</strong></td></tr>
-          <tr><td>Zararlı yazılım</td><td align="right"><strong><!-- tfh:malware -->76.338</strong></td></tr>
+          <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.079</strong></td></tr>
+          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->115.933</strong></td></tr>
+          <tr><td>Zararlı yazılım</td><td align="right"><strong><!-- tfh:malware -->76.346</strong></td></tr>
           <tr><td>Komuta ve kontrol</td><td align="right"><strong><!-- tfh:c2 -->57.516</strong></td></tr>
-          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.492</strong></td></tr>
+          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.501</strong></td></tr>
         </table>
         <sub>Bir gösterge birden fazla kategoride yer alabilir.</sub>
       </details>
