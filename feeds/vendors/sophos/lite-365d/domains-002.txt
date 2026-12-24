@@ -1,13 +1,3 @@
-supportedge39.onmicrosoft.com
-supportmeta-horizon.net
-supportmeta-horizonusa.org
-suprizmucizeler.com
-supurgeburdays.click
-supurgecilss.click
-supy-veb-graned.myonlineportal.ch
-surarackirala.com.tr
-surat-kargo.guvenli-hizmet.online
-surat-kargo.servislerinizlink.com
 suratfilo.com
 suratkargotakip.com
 surayyabrand.com
@@ -1184,6 +1174,7 @@ teb-mobil.my-homeip.de
 teb-mobile.my-homeip.de
 teb-nisan-kampanyalari.my-homeip.net
 teb-online-banka-kura.my-homeip.com
+teb-online-basvur-com.my-homeip.de
 teb-online-mobil-emekli.my-homeip.net
 teb-online.duckdns.org
 teb-pro-tr.my-homeip.de
@@ -7318,7 +7309,6 @@ yeniyil-noktan.name.tr
 yeniyil-noktan.tv.tr
 yeniyil-noktan.web.tr
 yeniyil-pasaj.com
-yeniyil-turkcell-iletisim.com
 yeniyil.my-homeip.com
 yeniyil2026.my-homeip.com
 yeniyilaaozellkmpny.9821bsvrkmpnya.online

@@ -1,3 +1,5 @@
+giris-tr-mobiltck.sbs
+giris-tr-mobiltr.sbs
 giris-tr.basvurulink-tr.cloud
 giris-tr.blogspot.com
 giris-tr.com
@@ -49996,5 +49998,3 @@ juzdanjimnerede.click
 juzdanjimnerede.sa.com
 juzdankampanya.xyz
 juzdankampanyasi.click
-juzdankazandiriyor.com
-juzdankuruldu.com
