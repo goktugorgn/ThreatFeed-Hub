@@ -198468,6 +198468,7 @@ sahibinden-guvende.elektronikalimlar.io
 sahibinden-guvende.elektroniksatinalimlar.sa.com
 sahibinden-guvende.ga
 sahibinden-guvende.guvenli-servis-tr.com.tr
+sahibinden-guvende.info
 sahibinden-guvende.jet-servis.online
 sahibinden-guvende.kredin.ru.com
 sahibinden-guvende.online
@@ -225890,6 +225891,7 @@ trendyol.online-alisveris-onayin70.sbs
 trendyol.online-alisveris-onayin89.sbs
 trendyol.online-alisverisler.com.tr
 trendyol.online-satis.com.tr
+trendyol.online-sepetin-siparis-15.sbs
 trendyol.online-servisim.com.tr
 trendyol.party
 trendyol.s-ode.net
