@@ -3,20 +3,32 @@
     "sgb": "T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı • https://siberguvenlik.gov.tr/zararli-baglantilar"
   },
   "branch": "feeds",
-  "changed": [],
-  "duration": 41.72,
-  "finished": "2026-12-24T01:32:22.541872+00:00",
+  "changed": [
+    "feeds/vendors/adguard/lite-365d/domains-001.txt",
+    "feeds/vendors/adguard/lite-90d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-365d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-90d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-365d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-90d/domains-001.txt",
+    "feeds/vendors/pihole/lite-365d/domains-001.txt",
+    "feeds/vendors/pihole/lite-90d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-002.txt",
+    "feeds/vendors/sophos/lite-90d/domains-001.txt"
+  ],
+  "duration": 27.259,
+  "finished": "2026-12-24T02:32:18.558233+00:00",
   "last_error": null,
-  "manifest_id": "aaca1d4175b014c01fada1c6a156f6682dbef52113ed03f7efe3615dd0878d12",
+  "manifest_id": "0baf1530135e35a167447a5c69c86e08235aa9d56f1f1336db1c3b940fd71b47",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "a7872df15c2d4c9f949afc86f322823c",
+  "revision": "5fb919c092bd486583794082c6a88e31",
   "sources": {
     "sgb": {
-      "delta": "2026-12-24T01:31:40.821393+00:00",
+      "delta": "2026-12-24T02:31:51.299120+00:00",
       "downloaded": 298,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-23T15:31:37.720067+00:00",
@@ -26,11 +38,11 @@
       "status": "healthy",
       "total": 513321,
       "valid": 298,
-      "watermark": "2026-12-24T01:31:40.821393+00:00"
+      "watermark": "2026-12-24T02:31:51.299120+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-24T01:31:40.821393+00:00",
+  "started": "2026-12-24T02:31:51.299120+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
