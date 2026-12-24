@@ -6583,7 +6583,6 @@ araba--paribu.live
 araba-cekilisi-paribu.com
 araba-cekilisi-paribu.ezgateway.net
 araba-cekilisi-paribu.mywire.org
-araba-cekilisi.com
 araba-cekilisi.live
 araba-cekilisi.online
 araba-cekilisii.com
@@ -21355,7 +21354,6 @@ openai-advertisers.com
 openaiadsteam.com
 openaigarantibbva.com.ph
 openheadline.world
-openinsyte.info
 opensea-garantibbva.com.ph
 opentraderaica.com
 openxzhsldndu3dx3e.click
@@ -21792,7 +21790,6 @@ paribu-cark.com
 paribu-carkcekilisi.com
 paribu-cekilis.co
 paribu-cekilisi.online
-paribu-cekilisim.co
 paribu-cekilisim.live
 paribu-cekilisim.online
 paribu-cekilisleri.com
@@ -24997,7 +24994,6 @@ siskologda.xyz
 siskopiyasadaaa.xyz
 sismanmotosiklet.com
 sismeboturunleri.com
-sistemeallll.shop
 sistemegirin.xyz
 sistemer.sbs
 sistemlerdenol.duckdns.org
@@ -26796,7 +26792,6 @@ toki-gov-e-dev-basvuru-yap.online
 toki-gov-tr-013.vercel.app
 toki-gov-tr-fatih.vercel.app
 toki-gov-tr-konut1.vercel.app
-toki-gov-tr-konut5.vercel.app
 toki-gov-tr-konut6.vercel.app
 toki-gov-tr-mobiliniz.vercel.app
 toki-gov.yapisalkonutlar.lol
@@ -27164,6 +27159,7 @@ trendyol.mobilservisleri-45.sbs
 trendyol.my
 trendyol.one
 trendyol.online-alisveris-onayin457.sbs
+trendyol.online-alisveris-onayin70.sbs
 trendyol.online-alisveris-onayin89.sbs
 trendyol.s.tr-param-guvende.link
 trendyol.servis-islemleri-guvende-22.sbs

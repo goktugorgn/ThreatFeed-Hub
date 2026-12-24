@@ -1,12 +1,3 @@
-supfilo.com
-supheliislemaktivasyonu.duckdns.org
-supoort-pdf.com
-suport-sosim.com
-supounry.buzz
-supplynest.sbs
-support.qsewjn.icu
-supportagentonline.onmicrosoft.com
-supportedge33.onmicrosoft.com
 supportedge39.onmicrosoft.com
 supportmeta-horizon.net
 supportmeta-horizonusa.org
@@ -2946,6 +2937,7 @@ trendyol.mobilservisleri-45.sbs
 trendyol.my
 trendyol.one
 trendyol.online-alisveris-onayin457.sbs
+trendyol.online-alisveris-onayin70.sbs
 trendyol.online-alisveris-onayin89.sbs
 trendyol.s.tr-param-guvende.link
 trendyol.servis-islemleri-guvende-22.sbs

@@ -423457,6 +423457,7 @@ trendyol.my
 trendyol.odemeler-ilanlarim.com.tr
 trendyol.one
 trendyol.online-alisveris-onayin457.sbs
+trendyol.online-alisveris-onayin70.sbs
 trendyol.online-alisveris-onayin89.sbs
 trendyol.online-alisverisler.com.tr
 trendyol.online-satis.com.tr
