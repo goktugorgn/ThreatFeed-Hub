@@ -1,3 +1,5 @@
+denizbankmsa.com
+denizbankmsd.com
 denizbankmsf.com
 denizbankmsh.com
 denizbankmsj.com
@@ -49996,5 +49998,3 @@ giris-denizmobil-com-tr.tk
 giris-devlet-com.site
 giris-devlet.com
 giris-devletdestekhibeleri.org
-giris-devlethizmetingeriodeme-portal.tk
-giris-dijital-mobil-esube.ml
