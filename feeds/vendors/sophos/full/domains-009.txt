@@ -17651,6 +17651,7 @@ togg.best
 togg.cam
 togg.casa
 togg.cc
+togg.geostatix.com
 togg.lat
 togg.life
 togg.live
@@ -49997,4 +49998,3 @@ www-enparahediyeleri.tk
 www-enparahediyeleriniz.com
 www-enparahediyesi.com
 www-enparakampanya.com
-www-enparam-cekilis.com

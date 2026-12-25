@@ -8059,7 +8059,6 @@ guncelhaberportali.news
 guncelicerigimiz.abrdns.com
 guncellemezamani.abrdns.com
 guncelrehbermerkezi.net
-guncelsikayetler-553.sbs
 guncelsikayetler-554.sbs
 guncelsikayetler-557.sbs
 guncelsistemgirisi.abrdns.com
@@ -14380,6 +14379,7 @@ togg-turkiye.com
 togg.bar
 togg.cam
 togg.casa
+togg.geostatix.com
 togg.lat
 togg.life
 togg.netlify.app

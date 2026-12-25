@@ -100126,6 +100126,7 @@ togg.best
 togg.cam
 togg.casa
 togg.cc
+togg.geostatix.com
 togg.lat
 togg.life
 togg.live
