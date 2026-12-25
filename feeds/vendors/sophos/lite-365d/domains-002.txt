@@ -1,4 +1,3 @@
-studio.evsahibibasvuru.com
 studygen.icu
 studylaban.com
 studyzion.com
@@ -2569,7 +2568,6 @@ toplukonut35912911.vercelcloud.com
 toplukonut3641008438.vercel.app
 toplukonut3758414441.vercel.app
 toplukonut44481249.vercel.app
-toplukonut51ltt.fly.dev
 toplukonut531212452.vercel.app
 toplukonut6456211.vercel.app
 toplukonut7129215215.vercel.app
@@ -4883,7 +4881,6 @@ vakfbank.tech
 vakfbankfinansalzmleri.biz
 vakfbankfinansalzmleri.info
 vakfbankfinansalzmleri.live
-vakif-bireysel-islemler-tr.mooo.com
 vakif-erken-onay.duckdns.org
 vakif-firsatlarla-kampanyalar.best
 vakif-firsatlarla-kampanyalar.click
@@ -7498,7 +7495,6 @@ yeniiyilkmnpyabasvr1245.online
 yeniiyilprmsynnkmpnyakred42.online
 yenikaraca.com
 yenikarayol.com
-yenikredim.com
 yenildigimteksavas.sbs
 yenilenen.com
 yenilenenarayuzumuz.abrdns.com

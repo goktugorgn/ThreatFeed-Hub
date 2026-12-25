@@ -5398,6 +5398,7 @@ bugune-ozel-online-tr.alisverisshop.store
 bugunsizeozel.cfd
 bugunun-alisveris-listesi.new.tg
 bugunungundemakisi.live
+bugunungundemnotu.news
 buhaftakatologyildizlari.sbs
 buhugere-teederesede.lol
 buhugude-refeteresede.lol
@@ -6379,7 +6380,6 @@ e-sahibinden.ilan-detay109.com
 e-sahibinden.ile-sepet-islemleri.info.tr
 e-sahibinden.ile-sepetten-islem.com
 e-sahibindenn.ile-sepet-islemleri.org.tr
-e-sepetalisveris.sbs
 e-servisler10.sbs
 e-sozlesmem.com
 e-store-tr.online
@@ -12365,7 +12365,6 @@ ptt.mobilservisleri-42.sbs
 ptt.mobilservisleri-44.sbs
 ptt360avm.com
 pttavm-bireysel-siparis.com
-pttavm-gecisbakiyenoktasi.web.app
 pttavm-hemen-siparis.com
 pttavm-hemenogrenin.web.app
 pttavm-siparis.ile-guvenlice-web-tr.com
@@ -13232,6 +13231,7 @@ selincicek.com
 selnikabal23sal.mywire.org
 selnora.cyou
 selvino.gifts
+sembiring.com
 semifinalggist.info
 semracicek.com
 semrush-ai.com
