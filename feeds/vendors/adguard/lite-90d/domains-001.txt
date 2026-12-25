@@ -3105,6 +3105,7 @@ xfuaxlw4-afs.icu
 124992004888532.webredirect.org
 125122151251.duckdns.org
 125125125.duckdns.org
+1251557647511726.net
 1256121.xyz
 125954373405.cloud
 1264341236234.sbs
@@ -7915,7 +7916,6 @@ gratis-tr.sendreward.com
 gratis.aarikpokras.com
 gratis.adblickgranos.com
 gratis.cmogaming.com
-gratis.fandomhousepress.com
 gratis.ianmaffett.com
 gratis.iynsed.com
 gratis.jayrodrigo.com
@@ -7980,6 +7980,7 @@ guncelsistemgirisi.abrdns.com
 guncelsistemgirisiniz.abrdns.com
 guncelteklifimiz.abrdns.com
 guncelyasamdosyasi.info
+guncelyasamdunyasi.live
 guncelyasamportali.online
 gundelikbilgilerim.net
 gunespark.online
@@ -8789,7 +8790,6 @@ hizliislemlerr.art
 hizlikontrolmerkezi.abrdns.com
 hizlikurumsalfilo.com
 hizlionline-bilgi.com
-hizlionlinekredibasvurusu.loseyourip.com
 hizliotoavs.com
 hizliotokirala.com
 hizliotokirala.net
