@@ -10268,6 +10268,7 @@ dijiitalbbvvaa23514.top
 dijiitalkanal22342344234.sbs
 dijiitalkanal22523124234.sbs
 dijiitalkanal23465744234.sbs
+dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
 dijiitalkanal4563231.sbs
@@ -14317,7 +14318,6 @@ halimdenanla.dnsup.net
 halk-bireysel-basvur-com.duckdns.org
 halk-kampanya-ozel.online
 halk-kampanya-ozel.site
-halk-kredi.vercel.app
 halk-mobil-kredim-com.duckdns.org
 halk-mobil-kredimcepte-com.duckdns.org
 halk-mobil-online-islemler-com.duckdns.org
@@ -17567,8 +17567,6 @@ kmcdetay-10992bc8ddf2.herokuapp.com
 kmchc78xjosmlas.cfd
 kmdesorgu.web.app
 kmhn-82rvdalsn.org
-kmkmsorgulamazfer.firebaseapp.com
-kmkmsorgulamazfer.web.app
 kmkne74605352-1254-4eba-925c-fe58572641d6.info4pdf.com
 kmkolay.xyz
 kmlrenizsorgulanirhizlisindan.duckdns.org
@@ -22137,7 +22135,6 @@ paribuarabaavantaj.com
 paribuarabaavantaji.com
 paribuarabaayricalik.com
 paribuarabacekilis.com
-paribuarabacekilisi.co
 paribuarabacekilisikazan.com
 paribuarabadunyasi.com
 paribuarabaetkinligi.com
@@ -22890,8 +22887,6 @@ ptt-avm-km-sorgulama-islem.web.app
 ptt-avm-kmsorgu.firebaseapp.com
 ptt-avm-kmsorgu.web.app
 ptt-avm-sepet-alisveris.com
-ptt-avm-sorgulama.firebaseapp.com
-ptt-avm-sorgulama.web.app
 ptt-avm.alisveris-sepet-guvende-15.sbs
 ptt-avm.alisverisinsepet-19.sbs
 ptt-avm.guvenli-hizmet.online
@@ -22912,8 +22907,6 @@ ptt-hizlikm-sorgulama-hizmeti.web.app
 ptt-isbank.com.ph
 ptt-kargo.guvenli-hizmet.online
 ptt-kargotakip.space
-ptt-km-sorgula-ma.firebaseapp.com
-ptt-km-sorgula-ma.web.app
 ptt-kmsorgula-aracgecmisiogren.firebaseapp.com
 ptt-kmsorgula-aracgecmisiogren.web.app
 ptt-postgov.sbs
@@ -24773,6 +24766,7 @@ sendebrdnyenidenal.com
 sendeburadabizimlle.com
 sendeburadabizimlle.online
 sendeburadanhizlicaal.com
+sendeburadanuzagagitme.com
 sendeburdanbakbize45.ink
 sendegelbasvurkazanpromosyon75.click
 sendegelbesendegelartkyap52.click
