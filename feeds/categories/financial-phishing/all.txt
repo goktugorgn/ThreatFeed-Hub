@@ -65696,6 +65696,7 @@ denizbank.gq
 denizbank.group
 denizbank.in
 denizbank.internetsube.com.tr
+denizbank.kredibasit.com
 denizbank.ltd
 denizbank.me
 denizbank.ml
@@ -99573,6 +99574,7 @@ garanti.islemler-online.com.tr
 garanti.islemlerin-tr.com
 garanti.kampanya-giris.com.tr
 garanti.kredi-islemler.com.tr
+garanti.kredibasit.com
 garanti.kredibbva.com.tr
 garanti.kulanicigirisleri.com
 garanti.kurumsalduyuru.com
@@ -149827,6 +149829,7 @@ kekrswwwsan.blogspot.com
 keladam.net
 kelameneye.click
 kelasas.com
+kelebek.com
 kelenedemeke.online
 kelepce.sbs
 kelesimd392.xyz
@@ -150562,6 +150565,7 @@ kgm.cdbtrq.online
 kgm.cwptmz.help
 kgm.gofmsz.help
 kgm.govtek.help
+kgm.gptcg.eu.cc
 kgm.gxmbgl.help
 kgm.hcbxkx.homes
 kgm.hmksym.homes
@@ -252401,6 +252405,7 @@ yapikredi.info
 yapikredi.internetsubesi-giris.com
 yapikredi.io
 yapikredi.kesug.com
+yapikredi.kredibasit.com
 yapikredi.lgngrs.com
 yapikredi.life
 yapikredi.live

@@ -9074,6 +9074,7 @@ zynds.com
 000000--3.blogspot.com
 0000000---3.blogspot.com
 0000000--3.blogspot.com
+00000000---3.blogspot.com
 00000000000.cloud
 00000000000.net
 0000000000000000.shop
@@ -18932,6 +18933,7 @@ zynds.com
 42213212254122455122455224593.xyz
 42213212254122455122455224594.xyz
 42213212254122455122455224595.xyz
+42213212254122455122455224596.xyz
 4226541e-3.b-cdn.net
 4231213213123.cloud
 423123543412312534234.online
@@ -59950,6 +59952,7 @@ beneklemeneke.net
 beneklerferderker.online
 benemreduran.info
 benerenn.pro
+benettonshopturkiye.com
 benevolenceevade.top
 benevolentrefund.buzz
 benevolentsolitude.top
@@ -88752,6 +88755,7 @@ clarityreferendum.top
 claritystagnation.top
 clariven.gifts
 clarks.news
+clarksturkiyemagaza.com
 clarlyconration.top
 claro-garantibbva.com.ph
 claro-hepsiburada-hepsiburada.com.ph
@@ -89561,6 +89565,7 @@ cobo-com-wallet.webflow.io
 cobo-waallett.webflow.io
 cobrakai.vip
 cobwakeaxe.live
+cocacola-turkiye.com
 cocainso.xyz
 cocarson123.com
 cocika.click
@@ -93271,6 +93276,8 @@ corridorextinction.top
 corrupti0n.xyz
 corruptioncrackywosp.shop
 corruptionsculpture.top
+corteiz-tr.com
+corteizturkiye.com
 cortelana.pro
 cortinasperuanas.com
 corveno.today
@@ -99290,6 +99297,7 @@ denizbank.group
 denizbank.in
 denizbank.internetsube.com.tr
 denizbank.kisalink.cc
+denizbank.kredibasit.com
 denizbank.l8-l33-220-72.plesk.page
 denizbank.me
 denizbank.me.uk
@@ -99990,11 +99998,3 @@ denizbankmayiskampanya.co.vu
 denizbankmcd.com
 denizbankmce.com
 denizbankmcq.com
-denizbankmcs.com
-denizbankmcw.com
-denizbankmcz.com
-denizbankmerkez.tk
-denizbankmerkz.tk
-denizbankmerlezifirsat.duckdns.org
-denizbankmjdeniz.co.vu
-denizbankml.com
