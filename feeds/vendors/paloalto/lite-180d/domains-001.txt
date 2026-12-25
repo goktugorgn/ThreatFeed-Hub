@@ -17557,8 +17557,6 @@ klysglkrhbri.cfd
 km-bilgialmak-icin-burarya.web.app
 km-bilgilerinizeulsmak-icin.web.app
 km-sorgbrdaglsnsuz.web.app
-km-sorgu-avmptt.firebaseapp.com
-km-sorgu-avmptt.web.app
 km-sorgulama-islemleriniz.store
 km-sorgulamak-icin-burdan.web.app
 kmarsanbrdana-182.org
@@ -22170,7 +22168,6 @@ paribuarabapromosyon.com
 paribuarabapromosyonu.com
 paribuarabaruyasi.com
 paribuarabasahibi.com
-paribuarabasansi.com
 paribuarabasansim.com
 paribuarabasansin.com
 paribuarabasepeti.com
@@ -22884,8 +22881,6 @@ ptt-avm-alisveris-islemleri.info
 ptt-avm-islemleriniz-km.firebaseapp.com
 ptt-avm-islemleriniz-km.web.app
 ptt-avm-km-sorgulama-islem.web.app
-ptt-avm-kmsorgu.firebaseapp.com
-ptt-avm-kmsorgu.web.app
 ptt-avm-sepet-alisveris.com
 ptt-avm.alisveris-sepet-guvende-15.sbs
 ptt-avm.alisverisinsepet-19.sbs
@@ -28561,6 +28556,7 @@ vkwedsubaynrtilarr12.xyz
 vltyrnhjsuo.shop
 vlvlvlvlvl1.sbs
 vlvlvlvlvl3.sbs
+vmkgame3.xyz
 vnbkg9489.shop
 vncmslsds.click
 vnxhanxzas.shop
