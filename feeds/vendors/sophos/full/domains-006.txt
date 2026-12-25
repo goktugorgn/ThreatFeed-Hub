@@ -1,3 +1,11 @@
+giris-adresler.cf
+giris-adresler.ga
+giris-adresler.gq
+giris-aidat-iade-govtr.org
+giris-aidat-kart-govtr.org
+giris-aidat-kart-iade.org
+giris-aidatiadenizsizinleolsun.com
+giris-aidatlar-iade.app
 giris-aidatlaronlinebilgilerimiadeler.com
 giris-ak-kampanya.com
 giris-ak.com.tr
@@ -37608,6 +37616,7 @@ informehoy.live
 informilluinate.top
 informlume.com
 inforstaytday.com
+infoscope.gifts
 infosms-verification.com
 infosnti.top
 infospirex.online
@@ -49989,12 +49998,3 @@ jsube-password.my-homeip.com
 jsube.my-homeip.com
 jsudl.top
 jsydsh.online
-jsyvyud-giseotoyoletiket.is-best.net
-jszkcuguncrw.info
-jt0g0rl.cn
-jtclcd.top
-jtdenizbank.com
-jtdydc.click
-jtexpresm-post.vip
-jtl5um6gyps.storage.googleapis.com
-jtohostutds.cfd
