@@ -87539,6 +87539,7 @@ infosync.top
 infosysdata.store
 infosystem5234.world
 infotelegram.org
+infoterix.com
 infotrsk.casa
 infoupdatefebruary.com
 infousd.tradepanel.org
@@ -99997,4 +99998,3 @@ julyday-checkhediyembasvru.online
 julydaybyramkmpanyasibsvurum.org
 julydayfirsatikacirma.tech
 julydayfirstkmpnyabrda.net
-julydaykmpanyafirsat.org
