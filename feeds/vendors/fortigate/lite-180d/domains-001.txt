@@ -7428,6 +7428,7 @@ avis.hizmet-merkezi-online.com
 avis.sozlesme-islemleri-online.com
 avisarackirala.net
 avisarackiralaama.com
+avisaracmerkezi.com
 avisfilo-kurumsal.com
 avisfilo-rezervasyon.com
 avisfilo.net
@@ -7458,6 +7459,7 @@ avisotokiralik.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -9181,7 +9183,6 @@ caude.ai
 cavonirexulampetoz.cfd
 cay-caydanlikindirimleri.sbs
 cayalleltlering.com
-caycial.online
 caydanlikburada.vercel.app
 caydanlikburda.vercel.app
 caydanlikkampholding.com
@@ -10270,6 +10271,7 @@ dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
+dijiitalkanal19115.sbs
 dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
@@ -15735,7 +15737,6 @@ hukulugude-redesee.lol
 hulifpo-desedu.lol
 huligili-gulederase.lol
 hulihpo-desedu.lol
-hulubikasa-deresefu.xyz
 hulugo-paresedefu.lol
 hulukuede-reteyesede.lol
 humamawi.shorts.gy
@@ -16993,7 +16994,6 @@ kampanya1o1de.onnumaramalabii.online
 kampanyaarzumindirsim.com
 kampanyabul.sbs
 kampanyadijitalvakifmobil.com.ph
-kampanyafirsatlariniz.duckdns.org
 kampanyafirstlair.sbs
 kampanyagel101.duckdns.org
 kampanyagnu.dnsup.net
@@ -18161,6 +18161,7 @@ kurumportal.org
 kurumsal-deniz-islemgiris.online
 kurumsal-denizbank-kredi.duckdns.org
 kurumsal-girisdeniz-islemleri.click
+kurumsal-indirimler.pages.dev
 kurumsal-kredi-denizbank.duckdns.org
 kurumsal-online-islem.com
 kurumsal-ziraaatbank.com
@@ -22831,7 +22832,6 @@ projeaktif.org
 projectcontrolgroup.co
 projectjuventus.xyz
 projectpartapple.com
-projects-poker-championships-selecting.trycloudflare.com
 projeler-toki-burada.cyou
 projesponsoru.online
 prolixu.com
@@ -22963,7 +22963,6 @@ pttavm-hemenogrenin.web.app
 pttavm-hizli-gecisyklemsiyap.web.app
 pttavm-hizli-km-ogrenme.firebaseapp.com
 pttavm-hizli-km-ogrenme.web.app
-pttavm-kilo-metre-sorgulama.web.app
 pttavm-kilometredetaykolayca.web.app
 pttavm-kilometrsorgu.web.app
 pttavm-kmsorgu-ogrenin.web.app

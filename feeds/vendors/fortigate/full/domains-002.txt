@@ -49651,6 +49651,7 @@ avisaraclar.site
 avisaraclar724.online
 avisaraclari724.online
 avisaraclistesi.site
+avisaracmerkezi.com
 avisauto.com.tr
 avisbayramfirsatlar.com
 avisbayramfirsatlari.com
@@ -49861,6 +49862,7 @@ avisotokoc.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -99996,5 +99998,3 @@ denizbankkredionay.tk
 denizbankkredisi.vercel.app
 denizbankkredisial.com
 denizbankkredisorgula.tk
-denizbankkredix.tk
-denizbankkripto.com

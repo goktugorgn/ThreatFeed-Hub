@@ -49651,6 +49651,7 @@ avisaraclar.site
 avisaraclar724.online
 avisaraclari724.online
 avisaraclistesi.site
+avisaracmerkezi.com
 avisauto.com.tr
 avisbayramfirsatlar.com
 avisbayramfirsatlari.com
@@ -49861,6 +49862,7 @@ avisotokoc.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocresmi.com
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -49996,5 +49998,3 @@ avkymlodesikgm.com
 avlasalas.com
 avlle.gnvc.l.k.bilgiislemim.net
 avllegv.nclk.basuvurudurum.net
-avllegv.nclk.basuvurudurumum.net
-avlsfilo.online

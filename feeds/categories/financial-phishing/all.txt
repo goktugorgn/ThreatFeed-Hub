@@ -156124,6 +156124,7 @@ kurumsal-guvenli-siparis-ver.online
 kurumsal-hizmetler-halkbank.com
 kurumsal-hizmetler.com.tr
 kurumsal-iade34.com
+kurumsal-indirimler.pages.dev
 kurumsal-internet-sube-giris.com
 kurumsal-kredi-denizbank.duckdns.org
 kurumsal-magzalar.com.tr

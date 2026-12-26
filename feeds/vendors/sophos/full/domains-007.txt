@@ -1,3 +1,6 @@
+jp-login.bsnotespublication.com
+jp.tsity.com
+jp2win.quest
 jp69j.store
 jparibu.com
 jpayfix.com
@@ -16689,6 +16692,7 @@ kurumsal-iade34.com
 kurumsal-ilan-671828.com
 kurumsal-indirim.com.tr
 kurumsal-indirimler.com.tr
+kurumsal-indirimler.pages.dev
 kurumsal-internet-sube-giris.com
 kurumsal-kampanyalar.onlineislemler.kampanyayonetimi.com
 kurumsal-kredi-denizbank.duckdns.org
@@ -49994,7 +49998,3 @@ onlinehizmetindirimnoktasi.com
 onlinehizmetlal.com
 onlinehizmetler-giris-turkeygovtr.com
 onlinehizmetler-portalgirisi-turkeygovtr.com
-onlinehizmetler.info
-onlinehizmetler.luxurybrandsturkey.com
-onlinehizmetler.shop
-onlinehizmetler.vitamoshop.com
