@@ -2923,7 +2923,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-online-ozel-alisveris-indirim-bilgi-tr.cebindeki.online
 101-extra-sadece-online-ozel-alisveris-indirim-sepeti-tr.4111z.site
 101-extra-sadece-online-ozel-alisveris-indirimleri-sepette-tr.sepetteyiz.online
-101-extra-sadece-online-ozel-alisveris-indirimleri-sepette-tr.trendextra.online
 101-extra-sadece-online-ozel-alisveris-sepeti-tr.bilgi-sepeti.online
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus-tr.site
@@ -4205,6 +4204,7 @@ anadoludijitalim.online
 anadolufilokiralama.com
 anadoluhabernoktasi.news
 anadoluhayatnotlari.live
+anadolumcicek.netlify.app
 anadolumenkulyatirimdegerler.com
 anadoluyatirimmenkuldeger.com
 analwithablond.xyz
@@ -4248,6 +4248,7 @@ anpagross.online
 anpagross.website
 anpagross.xyz
 anpagrossla.cfd
+anpalisveris.dns.army
 anpayilbasi.com
 antaiyimin.com
 antaiyimin.org
@@ -4457,6 +4458,7 @@ archivosdigitalescol.myonlineportal.ch
 arcmrysunrshckcs.store
 arcmsyenedanismanlik.blogspot.com
 arcmsyenesdanismanlik.blogspot.com
+arcmsyensansdanismanlik.blogspot.com
 arcmuaynerndvu.web.app
 arcmyenedanismanlik.blogspot.com
 arcovox.org
@@ -4829,6 +4831,7 @@ avsotorentacars.com
 avsotorentacars.net
 avsotorentacars.online
 avsotorental.net
+avsotorentcar.com
 avsototurkiyetr.com
 avsprimecar.com
 avsprimerotan.com
@@ -10180,6 +10183,7 @@ kopmarkts.is-leet.com
 kopmarktsss.groks-this.info
 kopmarktssss.leitungsen.de
 kopmenst.duckdns.org
+koppratmatfmrkeded.blogdns.com
 kopr-fafmarkde.blogdns.com
 kopr-fafmarkdekav.blogdns.com
 kopr-fafmarkdevak.blogdns.com
@@ -10499,6 +10503,7 @@ lkoopm.duckdns.org
 lkoparatifmarlkeld.blogdns.com
 lkopearatmfked.from-la.net
 lkopratflmarkeld.blogspot.com
+lksdfanjmlkfjnasklodfnoksdf.store
 llllllllllll111111.com
 lls6vre6e6desls3ee28shs9ehhhh.tcp64.de
 lnaktnaksnta.net
@@ -12066,6 +12071,7 @@ pallas-records.biz
 pallas-records.com
 pallmiyesultan.site
 palmiye-sultan.net
+palmiyebuket.com
 palmiyebuket.net
 palmiyesulltan.site
 palmiyesultam.site
@@ -12749,6 +12755,7 @@ rndvualsna.cfd
 rndvuhzlimisnce.cfd
 rndvuhzlmisnce.cfd
 rndvuilesglklamh.cfd
+rndvulamhlri.cfd
 rndvulrhzlica.cfd
 rndvumhsglkmhrnvdu.cfd
 rndvumrs.cfd
@@ -12759,6 +12766,7 @@ rngdnnnnnn.xyz
 rnhrs-hastnrandvklylastiac.web.app
 rnvduilbasldimh.cfd
 rnvduvlriskhznda.cfd
+rnvsunuztvk.com
 rnvsunuztvk.net
 rnvsunuztvks.com
 ro-actualizare.com
@@ -12921,6 +12929,7 @@ safsadgas.art
 sagabuilders.xyz
 saganinyildizlari.ph
 sagatalents.xyz
+sagdsdagsdgasdg.xyz
 saglam-seyahatim.pages.dev
 saglamsorgupaneli.xyz
 sagldmm.duckdns.org
@@ -14079,6 +14088,7 @@ tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdflleyey.endofinternet.org
+tarmkopmsrrkdflleykay.endofinternet.org
 tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
@@ -14503,6 +14513,7 @@ tpkulesrglm.click
 tplllerks.click
 tpszzolmz.web.app
 tptptptptppa.duckdns.org
+tpumpuam.cfd
 tqw020.com
 tr-akyatirim.com
 tr-alisveris-online-sepeti-mobil-cep-tr.alissveris.shop
@@ -15522,7 +15533,6 @@ www-cepteteb-ayricalik.my-homeip.de
 www-cepteteb-com-tr-promosyon.my-homeip.de
 www-cepteteb-li-com.myonlineportal.ch
 www-cepteteb.my-homeip.de
-www-ceptetebliye-ayricalikli.my-homeip.de
 www-ceptetebmobil-com-tr.my-homeip.de
 www-ceptetep-com-kampanya.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
