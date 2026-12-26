@@ -2648,7 +2648,6 @@ photoforbook.pro
 photoguestbook.pro
 phyan31ug63ubce.icu
 pinkfels.shop
-pinkyslauncher.com
 pinnacle-labs.lat
 pipi.saghirmohamed19.workers.dev
 pipicka.xyz
@@ -3883,7 +3882,6 @@ yoyonarii.workers.dev
 ypnfeo.cc
 ytqkxcrvys5ce29.icu
 yuanlibi.com
-yubo.watch
 yungua.com
 yurng.com
 yvqmtnmeivrcyomyeouz.supabase.co
@@ -7639,6 +7637,7 @@ avsotomotivturkiye.com
 avsotorentacar.com
 avsotorentacar.online
 avsotorentacars.com
+avsotorentacars.net
 avsotorentacars.online
 avsotorental.net
 avsototurkiyetr.com
@@ -7829,6 +7828,7 @@ basvor.sbs
 basvr-time2.top
 basvrkmnpya4145.online
 basvrkmpbya5343.online
+basvrkmpnya54363.online
 basvrrkmpna465432.online
 basvrrkmpnya12372138.info
 basvrrkmpnya12372138.pro
@@ -8183,6 +8183,7 @@ berkdonat1.online
 berkdonatci.online
 berkoelektronik.com
 bernacvecv.giize.com
+bernadve.giize.com
 bernagulcicekcilik.com.tr
 bervascv.giize.com
 besarysyto.world
@@ -10435,6 +10436,7 @@ distant-maroon-xmej1rojmx-cl7x9k1kpt.edgeone.app
 disticaretmevzuat.xyz
 distnode.biz
 distrjelledannu.net
+divascarfursz.online
 dividario.info
 divpre.top
 djflslfjflslfikrorie.blogspot.com
@@ -10650,6 +10652,7 @@ dumanigonderroterdam.sbs
 dundegilbuguneozel.sbs
 dunpeltry.com
 dunsfilesgun.giize.com
+dunyadagundemler.news
 dunyafinan-g.guru
 dunyakatilim.tuvimer.com
 dunyakatilimsigorta.net
@@ -11573,7 +11576,6 @@ esube-eyatirimci.org
 esube-fibamenkul.com
 esube-fibayatirim.com
 esube-qnbfinansbank.ph
-esube-referans.com
 esube-teb-cepteteb.myonlineportal.de
 esube-teb-com-cepteteb.my-homeip.de
 esube-teb-com-tr.my-homeip.de
@@ -12312,6 +12314,7 @@ file-market.com
 file-yeni.duckdns.org
 file.marketbugun.cfd
 filealisveris.teb.com.se
+filealisverismarketworld.shop
 fileaslvgunleri.giize.com
 filebayisindenozeller.giize.com
 filebayssongun.giize.com
@@ -12463,6 +12466,7 @@ firsat-tebde.my-homeip.de
 firsat-urununuz-sondemler.sbs
 firsat-zmni.top
 firsat.teb.com.se
+firsatanindaakta2027sende.click
 firsatavcisi.sbs
 firsatbonus.digital
 firsatcilarcepte.online
@@ -14006,7 +14010,6 @@ haber-turkiye.sbs
 haber-turkiye1923.sbs
 haber-web-world.sbs
 haber-webyou.cyou
-haber1425.sbs
 haber1425.shop
 haber142512.sbs
 haber1452.sbs
@@ -16186,7 +16189,6 @@ infoyatirim.51.79.38.120.sslip.io
 infoyatirimmerkezi.net
 infoyatirimreferans.com
 infoyatrimmenkul.pro
-infportfolio.online
 infvarlikdegerler.com
 infyra.online
 ingbank-kullanici.ph
@@ -17431,6 +17433,7 @@ kilomtresorguanaliz.web.app
 kilomtresorgulabilgi.web.app
 kilomtresorgulma.web.app
 kilomtresorrgu.web.app
+kilomtrsorgulamaniz.web.app
 kilomtrsorgulmadetayi.web.app
 kimbunasasirmazkisizinicin.sbs
 kincikdekelmek.world
@@ -17867,6 +17870,7 @@ kooprmarktrk.blogdns.org
 kooprtarmmatifmarked.blogdns.org
 koopt.cyou
 koopt.tr
+kooptarmaratfmarkt.blogsite.org
 kooptkabsntremy.duckdns.org
 kooptkbessub.duckdns.org
 kooptkgunmartin.duckdns.org
@@ -18135,6 +18139,7 @@ kura-sans.online
 kurasorgu.com
 kuripestay.net
 kurortyguide.com
+kurtlsnkc.mywire.org
 kurtoclar.com
 kurumadalet.net
 kurumadalet.org
@@ -24808,7 +24813,6 @@ sepette-ilanlar-9812.com
 sepetteal.online
 sepettefirsat.sbs
 sepettefrstkacmaz.duckdns.org
-sepetteindirimlergel.xyz
 sepetteonline.click
 sepetteonline.online
 sepetteonline.site
@@ -26356,6 +26360,7 @@ tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
+tarmkoopmarksgvitruykekr.blogdns.com
 tarmkoopmarksgvitruylke.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
@@ -27108,7 +27113,6 @@ toplukonutaptdetayli.vercelapi.com
 toplukonutbaby.vercel.app
 toplukonutbanc.vercel.app
 toplukonutbasd.vercel.app
-toplukonutbazg.vercel.app
 toplukonutbazp.vercel.app
 toplukonutdavetli.vercelapi.com
 toplukonutdetayli.verceljs.com
@@ -27551,6 +27555,7 @@ trnewsza.com
 trnimkae.click
 trnovherez.wasmer.app
 trodemeservis.online
+trokpsna.gleeze.com
 tromvax.com
 trosil.gifts
 trovant.click
@@ -27953,7 +27958,6 @@ tvutrkdsnrskc.com
 tvuturkaracmuane.web.app
 tvuturkk-ee.com
 tvvtrrk.org
-tvvtruk.com
 tvvtrzzrrrserndvs.space
 tw-koryu.org
 twcdwf.com
@@ -28148,7 +28152,6 @@ usjshak.com
 usludanismanlik.space
 usmszmhbrdars.cfd
 usmszmhrndvus.cfd
-usowmwj1x.cyou
 usps.xupqnqz.one
 ustadjmagaza.duckdns.org
 ustumuzeyokbualemdeeee.digital
@@ -29240,6 +29243,7 @@ www-toolytb-cepte-extend.myonlineportal.ch
 www-tr-binance.com
 www-tracepte-tb-ayrica.myonlineportal.ch
 www-tracetb-cepte-ayrica.myonlineportal.ch
+www-turnvb-cptcareer-1ogin.myonlineportal.ch
 www-tvbde-nerede-ayrica.myonlineportal.ch
 www-valuetb-sourcpt-weptn.myonlineportal.ch
 www-vartb-loomcpte-vptn1.myonlineportal.ch
