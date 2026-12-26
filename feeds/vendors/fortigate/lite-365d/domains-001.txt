@@ -14578,6 +14578,7 @@ binanc.loadportal.site
 binance--cekilisi.com
 binance--cekilisleri.com
 binance-account-login.vercel.app
+binance-binance.com.ph
 binance-cekilisi.com
 binance-cekilisleri.com
 binance-destek.com
@@ -43996,6 +43997,7 @@ pttavm.ilan-detay107.com
 pttavm.ilan-mobilde.com
 pttavm.ilan-sepetimde.com
 pttavm.ilan-sepetlerimiz-buradan.com
+pttavm.ilan-webde.com
 pttavm.ilanda-sepetim-1097.com
 pttavm.ilanda-siparislerim.com
 pttavm.ilanlar.duckdns.org
@@ -46060,7 +46062,6 @@ sadmsakfdmskqfdfflflfl.net
 sadmsakfdsamkfsalrrrrr.gleeze.com
 sadsahfdagf1.click
 sadsajfjkdf8.click
-sadscoscnsfrsdirastlartb.blogdns.com
 sadscoscscnffirsatlartv.blogdns.com
 sadscoscscsfrisatsd.blogdns.com
 sadscosnfsfydfirsatlaty.blogdns.com

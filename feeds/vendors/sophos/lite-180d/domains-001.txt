@@ -8322,6 +8322,7 @@ binanc.loadportal.site
 binance--cekilisi.com
 binance--cekilisleri.com
 binance-account-login.vercel.app
+binance-binance.com.ph
 binance-cekilisi.com
 binance-cekilisleri.com
 binance-destek.com
@@ -22999,6 +23000,7 @@ pttavm.ilan-detay107.com
 pttavm.ilan-mobilde.com
 pttavm.ilan-sepetimde.com
 pttavm.ilan-sepetlerimiz-buradan.com
+pttavm.ilan-webde.com
 pttavm.ilanda-sepetim-1097.com
 pttavm.ilanlar.duckdns.org
 pttavm.ile-alisverislerini-tamamlama.com
