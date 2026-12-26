@@ -4421,6 +4421,7 @@ xfuaxlw4-afs.icu
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101011110101.myddns.me
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10102929393.duckdns.org
@@ -4441,7 +4442,6 @@ xfuaxlw4-afs.icu
 101hizlialisverishizmeti.duckdns.org
 101hizlikapinda.com
 101homenst.duckdns.org
-101kapindakampanyasi.duckdns.org
 101kapndasmdi.duckdns.org
 101kariyer.com
 101kariyer.net
@@ -6028,6 +6028,7 @@ adrslerteklr.sbs
 ads-claude-beta.com
 ads-team-openai.com
 ads33188.site
+adsadasdasd.xyz
 adsadburadanhemenalve.digital
 adsadburadanhemenalvesa.digital
 adsclaudeback-production.up.railway.app
@@ -6928,7 +6929,6 @@ aracmuayenenz.xyz
 aracmuayenepratik.com
 aracmuayenerandevu.com
 aracmuayenerandevu.name
-aracmuayenerandevualma.blogspot.com
 aracmuayenerandevumtr.com
 aracmuayenerehberiniz.web.app
 aracmuayenetabiki.blogspot.com
@@ -7778,6 +7778,7 @@ banabatcaka.lol
 banabatcakal.lol
 banabatcakala.lol
 banakitlenmeseftali.duckdns.org
+bananlapq-nqhsqlakw.icu
 banaozel-paramguvende.my
 banataras.click
 bandanaman.4324234234234.sbs
@@ -10269,6 +10270,7 @@ dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
+dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
 dijiitalkanal22523124234.sbs
@@ -14298,7 +14300,6 @@ hafysigup.online
 hahahahahah-zeltas.blogspot.com
 hahedeladawd.duckdns.org
 haherdasdelazwxxx.duckdns.org
-haikbank.com
 hailou.ai
 haiulo.ai
 hajshakahajjaja.beauty
@@ -17272,6 +17273,7 @@ kecifang.net
 kecs66415.site
 ked2l10tklevhcukbe.live
 kediciksorgupaneli.online
+kedimamalarisatisiburada.sbs
 keensalmon.com
 keeperfillds.com
 keepislem.22web.org
@@ -17514,7 +17516,6 @@ kkooop.duckdns.org
 kkoopmar2.duckdns.org
 kkoperatftarmmarket.blogdns.com
 kkopmar22.duckdns.org
-kkozelkmpnycklsbsvrrr.info
 kktcedevlet.console.icont.ai
 kkuuuveytts.duckdns.org
 kkuvvve.duckdns.org
@@ -17558,7 +17559,6 @@ km-bilgialmak-icin-burarya.web.app
 km-bilgilerinizeulsmak-icin.web.app
 km-sorgbrdaglsnsuz.web.app
 km-sorgulama-islemleriniz.store
-km-sorgulamak-icin-burdan.web.app
 kmarsanbrdana-182.org
 kmbilgisi-ogrenin.web.app
 kmcdetay-10992bc8ddf2.herokuapp.com
@@ -22586,7 +22586,6 @@ piratesbean.cfd
 pitbulldiscount.shop
 pitbullstreet.shop
 pitbullstyle.shop
-pitongrub.xyz
 pivetoru-sakilemu.lol
 pixel-press.xyz
 pixelground.space
@@ -23867,7 +23866,6 @@ s0kkap1n4gel5infir5s4tl4ri.duckdns.org
 s0kmalrlet.shop
 s0kmarhketler.com
 s0kmarjklet.shop
-s0kmarkeltler.shop
 s0kmarklemler.com
 s0kmarkletlm.com
 s0kmarkletlt.com
@@ -24823,6 +24821,7 @@ sepetindevar-tr.online
 sepetinizde-sizin.com.tr
 sepetinizde.com.tr
 sepetinize-ekle.com.tr
+sepetleriniz-sizin.com.tr
 sepetlikmagaza.duckdns.org
 sepette-ilanlar-9811.com
 sepette-ilanlar-9812.com
@@ -27578,6 +27577,7 @@ trodemeservis.online
 trokpsna.gleeze.com
 tromvax.com
 trosil.gifts
+troumore-t10x.shop
 trovant.click
 trplgnlerdervdalsn.click
 trpolis155.online
@@ -27852,7 +27852,6 @@ tursab.acentasorgu.com
 tursabacentasorgu.com
 tursabacentasorgulama.com
 tursabdogrulama.com
-tursabonlinesorgu.com
 tursabsorgula.com
 tursabsorgulama.net
 turtr.org
@@ -29263,6 +29262,7 @@ www-thatytb-remotevp-info.myonlineportal.ch
 www-thatytb-remotevp-info21.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
 www-thisbt-cptayr-tanveb2.myonlineportal.de
+www-thisbtb-veptan-shtm0.myonlineportal.de
 www-tkgm-gov-tr.translate.goog
 www-toltb-ceptd-ayrica.myonlineportal.ch
 www-tooltb-accuary-cepte.myonlineportal.ch
@@ -29715,6 +29715,7 @@ yenitokibasvuru.online
 yeniuyelereozelkampanya.com
 yenivizyonalani.com
 yenivra.com
+yeniyil-cepteteb.my-homeip.de
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
 yeniyilaaozellkmpnyyy.9821bsvrkmpnya.online
 yeniyilaozel.cfd

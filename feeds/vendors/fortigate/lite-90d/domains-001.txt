@@ -2996,6 +2996,7 @@ xfuaxlw4-afs.icu
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101011110101.myddns.me
 1010140ileheemen.webredirect.org
 10101firsattl.duckdns.org
 10102929393.duckdns.org
@@ -3855,6 +3856,7 @@ adobe-document-file-project-view.blogspot.com
 adrescicek.com
 ads-claude-beta.com
 ads-team-openai.com
+adsadasdasd.xyz
 adsclaudeback-production.up.railway.app
 adshgsdah.art
 adshiziyakala.cfd
@@ -4887,6 +4889,7 @@ banabatcaka.lol
 banabatcakal.lol
 banabatcakala.lol
 banakitlenmeseftali.duckdns.org
+bananlapq-nqhsqlakw.icu
 bandanaman.4324234234234.sbs
 bandanaman.465154865486516.sbs
 bandanaman.6457893208679.sbs
@@ -6132,6 +6135,7 @@ dijiitaallbbvaa24562.top
 dijiitaallbbvaa791102.top
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
+dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
 dijiitalkanal22523124234.sbs
@@ -9013,7 +9017,6 @@ householdwares.com
 howinagawyny.company
 hoyadar723.workers.dev
 hpfonborsa.com
-hpnzskytrmmbradagln.duckdns.org
 hrksbrdarndvualr.cfd
 hs7253h33e469lh5.api64.de
 hsarkmmmsrglma.duckdns.org
@@ -9828,6 +9831,7 @@ kecifang.com
 kecifang.net
 kecs66415.site
 ked2l10tklevhcukbe.live
+kedimamalarisatisiburada.sbs
 keensalmon.com
 keeperfillds.com
 keepislem.22web.org
@@ -12112,7 +12116,6 @@ pasamotor.net
 pasamotors.com
 pasmonest.duckdns.org
 pasta34.live
-pastacanavari.duckdns.org
 pastacibul.click
 patioline.waitesguide.co
 patrokorkaas.duckdns.org
@@ -13339,6 +13342,7 @@ sepetindevar-tr.online
 sepetinizde-sizin.com.tr
 sepetinizde.com.tr
 sepetinize-ekle.com.tr
+sepetleriniz-sizin.com.tr
 sepetlikmagaza.duckdns.org
 sepetteal.online
 sepettefirsat.sbs
@@ -14719,6 +14723,7 @@ trndyol.pages.dev
 trnimkae.click
 trnovherez.wasmer.app
 trokpsna.gleeze.com
+troumore-t10x.shop
 trportalmaliye.org
 trptt-gov.eu.cc
 trpttgov.eu.cc
@@ -15686,6 +15691,7 @@ www-thatytb-remotevp-info.myonlineportal.ch
 www-thatytb-remotevp-info21.myonlineportal.ch
 www-this-careervp1-veptany.myonlineportal.ch
 www-thisbt-cptayr-tanveb2.myonlineportal.de
+www-thisbtb-veptan-shtm0.myonlineportal.de
 www-toltb-ceptd-ayrica.myonlineportal.ch
 www-tooltb-accuary-cepte.myonlineportal.ch
 www-toolytb-cepte-extend.myonlineportal.ch
@@ -15900,6 +15906,7 @@ yenitokibasvuru.online
 yeniuyelereozelkampanya.com
 yenivizyonalani.com
 yenivra.com
+yeniyil-cepteteb.my-homeip.de
 yeniyilaaozellkmpny.9821bsvrkmpnya.online
 yeniyilaaozellkmpnyyy.9821bsvrkmpnya.online
 yeniyilaozel.cfd
