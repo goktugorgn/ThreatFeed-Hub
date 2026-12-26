@@ -50212,6 +50212,7 @@ avsistemler-webtr.com
 avskampanya.acente1.com.tr
 avskapida.com.tr
 avskapinda.com.tr
+avskeygo.com
 avskirala.com
 avskirala.com.tr
 avskirala.net
@@ -99997,4 +99998,3 @@ denizbanklz.com
 denizbankmayisfirsati.co.vu
 denizbankmayiskampanya.co.vu
 denizbankmcd.com
-denizbankmce.com
