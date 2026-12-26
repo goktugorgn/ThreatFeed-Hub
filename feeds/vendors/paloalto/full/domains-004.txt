@@ -1,3 +1,4 @@
+jstanbulkantla.store
 jstanbulkantx.online
 jstanbulkantx.shop
 jstanbulkantx.store
@@ -99997,4 +99998,3 @@ son-basvuru-formu-iade-al-2021-online.xyz
 son-basvuru-online-aidat-iadesi.xyz
 son-basvuru.vercel.app
 son-basvurular-acildi.site
-son-basvurular-basladi.net

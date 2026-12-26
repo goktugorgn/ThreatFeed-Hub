@@ -8262,6 +8262,7 @@ xlabslover.lol
 42213212254122455122455224594.xyz
 42213212254122455122455224595.xyz
 42213212254122455122455224596.xyz
+42213212254122455122455224597.xyz
 4226541e-3.b-cdn.net
 4234234asda.duckdns.org
 42343221321.duckdns.org
@@ -9639,7 +9640,6 @@ a1o1aldinsimdi.duckdns.org
 a1o1aldinss.duckdns.org
 a1o1aldiraldir.duckdns.org
 a1o1aldn.duckdns.org
-a1o1aldnaldinfrsatlarin.blogdns.com
 a1o1alhemen.duckdns.org
 a1o1alisverisaldinaldin.duckdns.org
 a1o1alsn.duckdns.org
@@ -9653,7 +9653,6 @@ a1o1burdanal.duckdns.org
 a1o1cay.duckdns.org
 a1o1caydanl.duckdns.org
 a1o1de.blogspot.com
-a1o1decomtrdesonanlar.blogspot.com
 a1o1desonlndirmlerikacirma.blogspot.com
 a1o1devamet.click
 a1o1dunyasi.vercel.app
@@ -17713,7 +17712,6 @@ columbia-deals-tr.com
 com-access-sharepoint.com
 com-ar.re
 com-evi.cyou
-com-islem.com.tr
 com-kampanyarezervasyon.space
 com-onlinekampanya.net
 com-qnbfinansbank.ph
@@ -25847,7 +25845,6 @@ guneymoto.com
 guneymotor.com
 gunfileningunu.duckdns.org
 gunfilessfun.duckdns.org
-gungun-bu18811-3d2dafe10049.herokuapp.com
 gungun-bu188p3-f707924b0ded.herokuapp.com
 gungun-bu188v6-14e500ca1554.herokuapp.com
 gungun-su18121-9335bf8ae806.herokuapp.com
@@ -37151,7 +37148,6 @@ mechix.click
 mechvector.click
 medariox.vu
 medatav.com
-medfables.com
 media-markt.click
 mediaforgeza.com
 medialocker.locker
@@ -37335,7 +37331,6 @@ merkezbizden3.abrdns.com
 merkezbolgesi.com
 merkezcecen.duckdns.org
 merkezcicek.com
-merkezcicek.site
 merkezcicekci.com
 merkezcicekcilik.com
 merkezcicekcilik.site
@@ -49998,3 +49993,8 @@ strv-kf-g-rn.myonlineportal.at
 studio.evsahibibasvuru.com
 studygen.icu
 studylaban.com
+studyzion.com
+stupendousfreedom.com
+stv-get-g-rn.myonlineportal.at
+stv-go-r-n-t.myonlineportal.ch
+stv-gr-ln-t.my-homeip.net
