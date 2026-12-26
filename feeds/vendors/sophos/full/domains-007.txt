@@ -1,3 +1,4 @@
+jspara-col.cfd
 jstanbulkantla.store
 jstanbulkantx.online
 jstanbulkantx.shop
@@ -49997,4 +49998,3 @@ onlineindianews.com
 onlineindirim.cfd
 onlineindirimfirsati.click
 onlineindirimfirsatlari.com
-onlineindirimfirsatlari.online
