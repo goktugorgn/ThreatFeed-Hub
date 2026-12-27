@@ -4,36 +4,26 @@
   },
   "branch": "feeds",
   "changed": [
-    "feeds/vendors/adguard/lite-180d/domains-001.txt",
     "feeds/vendors/adguard/lite-365d/domains-001.txt",
-    "feeds/vendors/adguard/lite-90d/domains-001.txt",
-    "feeds/vendors/fortigate/lite-180d/domains-001.txt",
     "feeds/vendors/fortigate/lite-365d/domains-001.txt",
-    "feeds/vendors/fortigate/lite-90d/domains-001.txt",
-    "feeds/vendors/paloalto/lite-180d/domains-001.txt",
     "feeds/vendors/paloalto/lite-365d/domains-001.txt",
-    "feeds/vendors/paloalto/lite-90d/domains-001.txt",
-    "feeds/vendors/pihole/lite-180d/domains-001.txt",
     "feeds/vendors/pihole/lite-365d/domains-001.txt",
-    "feeds/vendors/pihole/lite-90d/domains-001.txt",
-    "feeds/vendors/sophos/lite-180d/domains-001.txt",
     "feeds/vendors/sophos/lite-365d/domains-001.txt",
-    "feeds/vendors/sophos/lite-365d/domains-002.txt",
-    "feeds/vendors/sophos/lite-90d/domains-001.txt"
+    "feeds/vendors/sophos/lite-365d/domains-002.txt"
   ],
-  "duration": 36.113,
-  "finished": "2026-12-26T23:32:12.815861+00:00",
+  "duration": 34.837,
+  "finished": "2026-12-27T00:32:12.243726+00:00",
   "last_error": null,
-  "manifest_id": "267f672b536f496ac265648c91de2e4eae6a44ecc0826420e079d52cb4ef34c7",
+  "manifest_id": "cf5f9c72d804384ad57df7ba7be50d79f8c81aaba13fa58713d5b747a8930741",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "947ca98dd00d4d0ea00f389b8f87d0d1",
+  "revision": "de4a3532440645c3ada5b485556ea316",
   "sources": {
     "sgb": {
-      "delta": "2026-12-26T23:31:36.702276+00:00",
+      "delta": "2026-12-27T00:31:37.406668+00:00",
       "downloaded": 152,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-26T17:31:38.992390+00:00",
@@ -43,11 +33,11 @@
       "status": "healthy",
       "total": 514162,
       "valid": 152,
-      "watermark": "2026-12-26T23:31:36.702276+00:00"
+      "watermark": "2026-12-27T00:31:37.406668+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-26T23:31:36.702276+00:00",
+  "started": "2026-12-27T00:31:37.406668+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
