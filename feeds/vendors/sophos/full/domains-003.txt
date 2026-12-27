@@ -20714,6 +20714,7 @@ zynds.com
 6112345-867566082.online
 611348134839.online
 61161672x.duckdns.org
+611a.duckdns.org
 612255225.cloud
 61231231235512.cloud
 61250-coinbase.com
@@ -45314,6 +45315,7 @@ aracmuayenesistemi.com
 aracmuayenesistemi.xyz
 aracmuayenesonuc.com
 aracmuayenesorgu.com
+aracmuayenesorgulagovtr.xyz
 aracmuayenesorgulama.net
 aracmuayenesorgulamalar.com
 aracmuayenetabiki.blogspot.com
@@ -49685,6 +49687,7 @@ avisfilokiralama.com
 avisfilokiralama.com.tr
 avisfilokurumsal.com
 avisfilom.tk
+avisfilomerkez.com
 avisfilomerkezi.com
 avisfilorent.com
 avisfilorental.com
@@ -49995,6 +49998,3 @@ avkgrmodemesi.duckdns.org
 avkgsotoylodemsi.duckdns.org
 avkgstrodemesi.sbs
 avkrentacar.net
-avktbilgisistemi.icu
-avkthgsborcodeme.duckdns.org
-avkymlodesikgm.com
