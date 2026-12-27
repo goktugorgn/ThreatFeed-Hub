@@ -6177,7 +6177,6 @@ ajaxsystems.fun
 ajyvetalawof.company
 ak-252525.click
 ak-bank.ph
-ak-kampanya.vercel.app
 ak-kampanyam.vercel.app
 ak-kampanyan.vercel.app
 ak-kampanyaniss222334zzzz.vercel.app
