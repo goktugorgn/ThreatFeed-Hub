@@ -13288,7 +13288,6 @@ basvurbavcu.sbs
 basvurbizlkelerle.sbs
 basvurbrd.sbs
 basvurdum.click
-basvurdum.sbs
 basvurdunmubugun.cyou
 basvurdunyasi.shop
 basvurevtkixz.sbs
@@ -15919,6 +15918,7 @@ bugunucuzunualdim.cfd
 bugunun-alisveris-listesi.new.tg
 bugunungundemakisi.live
 bugunungundemnotu.news
+bugununhaberdunyasi.news
 bugunyasam.com
 buh-gu-dr-se-de.xyz
 buhaftakatologyildizlari.sbs

@@ -29319,6 +29319,7 @@ bugununfirsati.cfd
 bugununfirsati.sbs
 bugunungundemakisi.live
 bugunungundemnotu.news
+bugununhaberdunyasi.news
 bugununindirimleri.com.tr
 bugununkampanyalarionbasvur.org
 bugununozelbeyramflsrati.sa.com
@@ -49997,4 +49998,3 @@ denizbankkredi.ejderbaba.tk
 denizbankkredi.ga
 denizbankkredi.tk
 denizbankkredi.uzmanyazar.net
-denizbankkredi.vercel.app
