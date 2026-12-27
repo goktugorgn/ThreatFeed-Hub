@@ -10110,6 +10110,7 @@ zynds.com
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
 101-extra-alisveris-online-ozel-tr.alisverisde.me
+101-extra-alisveris-online-tr.mooo.com
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-shop-indirimleri-tr.bilgi-cepte-shop.online
@@ -19982,6 +19983,7 @@ zynds.com
 52165215.sbs
 5218071141688265.net
 52213212254122455122455224590.xyz
+52213212254122455122455224591.xyz
 522199924210kuzas.shop
 52235236fsd523.click
 522hdsf32532.click
@@ -49761,6 +49763,7 @@ aviskiralaa.com
 aviskiralacom.ml
 aviskiralacomtr.ml
 aviskiralalikotolar.online
+aviskiralama.com.tr
 aviskiralama.duckdns.org
 aviskiralama.net
 aviskiralama365.com
@@ -49995,6 +49998,3 @@ avkarayolugecishgs.com
 avkbilgigeciskarayol.com
 avkblgyolodeislmlrisa.duckdns.org
 avkgecisodemeleri.xyz
-avkgmbildirisii.cfd
-avkgmgecmzcbilgisis.sbs
-avkgmhgsodemesi.sbs

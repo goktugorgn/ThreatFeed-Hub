@@ -4064,6 +4064,7 @@ xfuaxlw4-afs.icu
 101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
 101-extra-alisveris-online-ozel-tr.alisverisde.me
+101-extra-alisveris-online-tr.mooo.com
 101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-shop-indirimleri-tr.bilgi-cepte-shop.online
@@ -5239,6 +5240,7 @@ xfuaxlw4-afs.icu
 5169426237609.cloud
 52165215.sbs
 52213212254122455122455224590.xyz
+52213212254122455122455224591.xyz
 52235236fsd523.click
 52308235fdhj235.click
 5234183747924819.duckdns.org
@@ -7421,6 +7423,7 @@ avisgokurumsal.com
 avishavalimani.com
 aviskirala.com
 aviskirala.net
+aviskiralama.com.tr
 aviskiralama365.com
 aviskocotomotiv.com
 aviskocrentacar.com
@@ -8314,6 +8317,7 @@ bimbimbimbim.com
 bimcellliaarayuklee.com.ph
 bimcellodeme.ph
 bimmrkt.click
+bims-basvuru.web.app
 bimtr.shop
 bin-airdrop.online
 binanc.loadportal.site
@@ -13734,6 +13738,7 @@ grnttam.com
 grodsbvv.icu
 gromadapress.cyou
 gronix.gifts
+grosindrmmler-com-tr.dns.army
 gross-anpa-marketler.dns.army
 grossanpmarket.dns.army
 groundvy.space
@@ -14489,6 +14494,7 @@ hazallisubesindeyz.duckdns.org
 hazallisubesindyiz.duckdns.org
 hazarr21212121.netlify.app
 hazepebblepost.info
+hazine-trade.com
 hazinebakanligisonadres.shop
 hazineceza.com
 hazineceza.org
@@ -21480,6 +21486,7 @@ online-sepet-indirimi-tr.alisverissepeti.store
 online-sepet-tr.shop
 online-sepetin-siparis-15.sbs
 online-sepetin-siparis-25.sbs
+online-sepetin-siparis-35.sbs
 online-shoptrx.online
 online-siparis-mobilde-tr.online
 online-siparis-ver-101-tr-mobil.duckdns.org
@@ -24481,9 +24488,11 @@ sanaguzelteklif.abrdns.com
 sanal-coin.online
 sanal-cuzdan.online
 sanal-market-gunun-firsatlari-bim.duckdns.org
+sanal-market-gunun-firsatlari-migros.webredirect.org
 sanal-varlik.online
 sanalcoin.online
 sanalkontor.shop
+sanalmarket-migros.ddns.net
 sanalmarketmigro.duckdns.org
 sanalvarlik.online
 sanaozlindirimsadc101.com
@@ -24710,6 +24719,7 @@ semracicek.com
 semrush-ai.com
 semrushads-ai.com
 semrushback.onrender.com
+semtlertasa.dns.army
 senacicek.net
 senbanaddosatbensanaclick.sbs
 senbendengittingdeli.sbs
@@ -25175,6 +25185,7 @@ siparis-onayin.online
 siparis-onayla.online
 siparis-onayli-115546.com
 siparis-onayli-115551.com
+siparis-sepeti-guvende-95.sbs
 siparis-teslimat.com
 siparis-tr.online
 siparisaktif.online
@@ -27356,6 +27367,7 @@ trendyapp.top
 trendyasam.theworkpc.com
 trendyhotelsresort.com
 trendyl-mobil-tr.online
+trendylo.shop
 trendymartshop.shop
 trendyo5.lol
 trendyo5.sbs

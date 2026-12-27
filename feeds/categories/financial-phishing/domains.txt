@@ -829,6 +829,7 @@
 101-de-tr-bugune-ozel.cep-shop-sponsor.com
 101-den-firsatlariniz-kacmasin.sbs
 101-efsane.shop
+101-extra-alisveris-online-tr.mooo.com
 101-extra-bugune-ozel-alisveris-shop-indirimleri-tr.bilgi-cepte-shop.online
 101-extra-bugune-ozel-extra-indirim-sepeti-mobilde-tr.net-shop.online
 101-extra-bugune-ozel-mobil-alisveriste-sepette-indirim-firsat.hesapli-tr.online
@@ -30090,6 +30091,7 @@ aviskiralaa.com
 aviskiralacom.ml
 aviskiralacomtr.ml
 aviskiralalikotolar.online
+aviskiralama.com.tr
 aviskiralama.duckdns.org
 aviskiralama.net
 aviskiralama365.com
@@ -43002,6 +43004,7 @@ bimrvpkvelc.com
 bimrxcnm.com
 bimrxzcll.net
 bimrztcll.net
+bims-basvuru.web.app
 bims-pakettt.net
 bims-paketyukleme.net
 bims-paksett.net
