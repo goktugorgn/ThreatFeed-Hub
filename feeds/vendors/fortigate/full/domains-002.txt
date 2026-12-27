@@ -10495,6 +10495,7 @@ zynds.com
 101-online-akutelmayis.com
 101-online-alisveris-bugune-ozel-firsatlar-internete-ozel.com
 101-online-alisveris-bugune-ozel-firsatlar-mobilde.com
+101-online-alisveris-mobil-extra-tr.bz4442.site
 101-online-alisveris-tr.cebinde-giris.online
 101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-alisveris-pazar-ozel-store-tr.der034.site
@@ -61848,6 +61849,7 @@ bilgiveislemsayfasi.abrdns.com
 bilgiveislemsistemi.abrdns.com
 bilgiveiyilik.sbs
 bilgivermeservisi.bid
+bilgiveyasamrehberi.info
 bilgivizyonu.com
 bilgiya.info
 bilgiyansimasi.com
@@ -99996,5 +99998,3 @@ denizbankkredi.ga
 denizbankkredi.tk
 denizbankkredi.uzmanyazar.net
 denizbankkredi.vercel.app
-denizbankkredibasvur.ml
-denizbankkredibasvur.net
