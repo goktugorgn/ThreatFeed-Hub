@@ -153276,6 +153276,7 @@ devletkapisi-hsgislem.gq
 devletkapisi-hsgyukleme.gq
 devletkapisi-onlinemobil-portal.tk
 devletkapisi.online
+devletkapisi.rf.gd
 devletkapisi.xyz
 devletkapisianindabasvuru.com
 devletkapisidestekbasvuru.com

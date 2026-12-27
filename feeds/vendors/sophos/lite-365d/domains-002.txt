@@ -1,14 +1,3 @@
-storeflare.art
-storego-tr.online
-storelinker.art
-storeplay.com.tr
-storestack.org
-storetally.gifts
-storex-tr.online
-storifyra.org
-storreefy.com
-storvam.pics
-storvax.com
 story-vers.xyz
 storybeacon.online
 storyflux.company
@@ -2913,7 +2902,6 @@ tr-kraca.shop
 tr-link-forw.my-homeip.de
 tr-lirax.com
 tr-magaza-firsat.biz.tr
-tr-magaza-firsat.com.tr
 tr-medevlet-aidatt-iade-bilgi-sorgu-ekran.ph
 tr-mobil-internet-ozel-online-siparis-firsat.com
 tr-mobil-online-alisveris-indirimli.com
@@ -5078,7 +5066,6 @@ vatanbilgisayarlari.com
 vatandas-basvuru-islemleri.sbs
 vatandas-mhrs-randevu.cfd
 vatandas-uyap-gov-tr-evrak-dogrulama-uyap.vercel.app
-vatandas-uyap-gov-tr.translate.goog
 vatandas-uyap-gov.com
 vatandas-uyap.eu
 vatandas-uyap.sbs
@@ -7649,7 +7636,6 @@ yeniyilaozel.cfd
 yeniyilaozelkampanya.snfirslatarkmpya12543.pro
 yeniyilaozellkmpnyaprmsyn.75489snfrsltar.info
 yeniyilbasvur.sbs
-yeniyilbva.my-homeip.com
 yeniyildabizlerle.sbs
 yeniyilfirsati.my-homeip.net
 yeniyilfirsatlari.biz.tr
@@ -7886,7 +7872,6 @@ ylbasir4frstock.dns.navy
 ylbasisonfrsatiburda.blogdns.com
 ylbaslndrmler.xyz
 ylbcrfsonlin.cfd
-ylbslrlndrmlrsdc.mooo.com
 ylexdn.click
 ylhgkj.com
 yllbbasiozelfrst.dns.navy
@@ -8835,7 +8820,6 @@ zosssdal.click
 zosuus.website
 zotasawe.com
 zotemari.site
-zotox.click
 zozopuguv.world
 zpcrrefursa.cfd
 zpjjrt.buzz
