@@ -42564,7 +42564,6 @@ parzama.duckdns.org
 parzoama.duckdns.org
 pas-hizli-guvenli-girs.sbs
 pasagemagaza.sbs
-pasagereklam.sbs
 pasagesite.sbs
 pasajmagaza.sbs
 pasajreklam.sbs
@@ -49998,3 +49997,4 @@ strategeconaware.info
 strategiefeim.online
 stratejiyasam.com
 stratline.icu
+stratuscore.live
