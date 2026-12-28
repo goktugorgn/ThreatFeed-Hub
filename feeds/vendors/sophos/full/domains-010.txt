@@ -1,3 +1,14 @@
+www-edevlet-duyurusu.co
+www-edevlet-duyurusu.com
+www-edevlet-duyurusu.org
+www-edevlet-ecimer.com
+www-edevlet-ekimiadeleri-tr.com
+www-edevlet-ekimiadeleri.com
+www-edevlet-firsat.com
+www-edevlet-giris-turkiye-gov-tr.com
+www-edevlet-giris.com
+www-edevlet-gov.cf
+www-edevlet-gov.com
 www-edevlet-hizmet.com
 www-edevlet-iadebasvuru.co
 www-edevlet-iadebasvuru.com
@@ -14909,6 +14920,7 @@ yomeneskters.duckdns.org
 yomestlerkest.duckdns.org
 yonal.click
 yonalsh.com
+yonarackiralama.com
 yonbimcell.dreamhosters.com
 yoncaerdoganvakfi.com
 yoncavakfi.com
