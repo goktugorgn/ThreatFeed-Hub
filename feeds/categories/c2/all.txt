@@ -1080,6 +1080,7 @@
 108.165.100.183
 108.165.147.226
 108.165.23.61
+108.165.95.5
 108.170.20.72
 108.170.31.81
 108.171.108.248
@@ -1341,6 +1342,7 @@
 113.193.95.44
 113.20.0.137
 113.20.0.225
+113.20.3.196
 113.200.218.226
 113.227.237.46
 113.23.212.15
@@ -1859,6 +1861,7 @@
 130.94.102.111
 130.94.102.52
 130.94.108.151
+130.94.109.54
 130.94.114.30
 130.94.122.108
 130.94.123.86
@@ -1874,6 +1877,7 @@
 130.94.64.222
 130.94.65.159
 130.94.67.207
+130.94.67.238
 130.94.9.132
 130.94.92.168
 1303798796.corolain.ru
@@ -3934,6 +3938,7 @@
 166.88.95.90
 166.88.97.190
 166bank.com
+167-114-187-145.sslip.io
 167.104.100.42
 167.104.103.72
 167.104.97.64
@@ -4506,6 +4511,7 @@
 177.201.228.9
 177.201.230.196
 177.202.70.129
+177.231.251.14
 177.243.216.132
 177.255.85.101
 177.255.91.167
@@ -5591,6 +5597,7 @@
 187.250.114.15
 187.251.132.155
 187.32.6.225
+187.52.43.52
 187.53.109.38
 187.58.245.168
 187.73.205.190
@@ -7074,6 +7081,7 @@
 203.88.123.214
 203.91.119.4
 203.91.72.101
+203.91.76.102
 203.91.93.189
 203.95.8.98
 203.95.9.54
@@ -8177,6 +8185,7 @@
 3-nine.net
 3.112.192.119
 3.122.143.26
+3.129.60.94
 3.136.16.137
 3.16.81.254
 3.228.54.173
@@ -8297,6 +8306,7 @@
 31.7.63.141
 31.77.116.194
 31.77.116.92
+31.77.170.54
 31.77.229.35
 31.77.9.121
 31.97.137.157
@@ -9864,6 +9874,7 @@
 45.144.53.145
 45.145.12.163
 45.145.12.163.sslip.io
+45.145.12.217
 45.145.185.85
 45.145.6.112
 45.145.67.170
@@ -13524,6 +13535,7 @@
 8vh7uizstjhnb.life
 8y46.msserveruploadresetsystemsrts.com
 8yz14ajtw7rg9gqv4d14x0mee1zx9sqg35.click
+9.247.136.111
 90.120.65.153
 90.156.4.204
 90.161.62.161
@@ -15909,6 +15921,7 @@ ai.negapa.p-ekr
 ai.qianxing.co
 ai.rxnsrvrgu.ru
 ai.wenxinzhineng.top
+ai4education.me
 aiadgenerator.app
 aiahyhhchgushex.ru
 aianalytics.ie/db_template.php
@@ -20764,6 +20777,7 @@ c.mid.al
 c.pmexcon.world
 c.windowsk-cdn.com
 c.xs1.ccwu.cc
+c05.156-246-93-111.sslip.io
 c05.45-39-198-18.sslip.io
 c05122.top
 c053b3f4bf47.com
@@ -22592,6 +22606,7 @@ collab.land-verifys.com
 collab.land-wl.com
 collabland-eth.com
 collabodex.com
+collaboration-move-franklin-obligation.trycloudflare.com
 collaboromarketing.com
 collar.lancescanb.com
 collartitle.info
@@ -38533,6 +38548,7 @@ microsofttelerek.ddns.net
 microsoftupdate001.duckdns.org
 microsoftupdated.com
 microsoftupdated.net
+microsoftupdateonline.com
 microsoftupdatesoftware.ga
 microsoftuserman111.ddns.net
 microsoftvcred.ddns.net
