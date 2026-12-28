@@ -4,25 +4,26 @@
   },
   "branch": "feeds",
   "changed": [
-    "feeds/vendors/adguard/lite-180d/domains-001.txt",
-    "feeds/vendors/fortigate/lite-180d/domains-001.txt",
-    "feeds/vendors/paloalto/lite-180d/domains-001.txt",
-    "feeds/vendors/pihole/lite-180d/domains-001.txt",
-    "feeds/vendors/sophos/lite-180d/domains-001.txt"
+    "feeds/vendors/adguard/lite-365d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-365d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-365d/domains-001.txt",
+    "feeds/vendors/pihole/lite-365d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-002.txt"
   ],
-  "duration": 39.189,
-  "finished": "2026-12-28T02:32:13.765554+00:00",
+  "duration": 30.783,
+  "finished": "2026-12-28T03:32:21.597211+00:00",
   "last_error": null,
-  "manifest_id": "86ab9e175035c3e77c5a54a1d45d13f15e16a727abc08662d37e13576aa5733c",
+  "manifest_id": "dfa93d6cf218413a2c1b51cc77fa10a2e6544e800fd094caf8cdad96847fbf69",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "d1eab0751dbb4ed792022b3ba78a8c8d",
+  "revision": "44719d68540747a4a71b2fd1e01435db",
   "sources": {
     "sgb": {
-      "delta": "2026-12-28T02:31:34.576128+00:00",
+      "delta": "2026-12-28T03:31:50.814022+00:00",
       "downloaded": 113,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-27T18:31:45.059752+00:00",
@@ -32,11 +33,11 @@
       "status": "healthy",
       "total": 514275,
       "valid": 113,
-      "watermark": "2026-12-28T02:31:34.576128+00:00"
+      "watermark": "2026-12-28T03:31:50.814022+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2026-12-28T02:31:34.576128+00:00",
+  "started": "2026-12-28T03:31:50.814022+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
