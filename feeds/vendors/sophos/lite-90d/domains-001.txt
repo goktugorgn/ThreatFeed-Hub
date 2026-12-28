@@ -2913,7 +2913,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus
 101-extra-sadece-online-ozel-cep-alisveris-sepet-bilgileri-tr.plus-tr.site
 101-extra-sadece-online-ozel-indirim-alisveris-sepette.cepindeki-indirim.online
-101-extra-sadece-online-ozel-indirimli-alisveris-sepette-mobil.sepetss-tr.online
 101-extra-sadece-online-ozel-indirimli-alisveris-sepette-tr.mobilcitr.online
 101-extra-sadece-online-ozel-mobil-tr.shopinger.top
 101-extra-sadece-online-ozel-sepet-indirimleri-mobilde-tr.cepteburda.online
@@ -3130,7 +3129,6 @@ xfuaxlw4-afs.icu
 1241258888.gotdns.ch
 1245665444.duckdns.org
 1249124919.duckdns.org
-125122151251.duckdns.org
 125125125.duckdns.org
 1251557647511726.net
 1256121.xyz
@@ -3657,6 +3655,7 @@ xfuaxlw4-afs.icu
 96547kmnybasbrsnn.online
 9654sonfrlstarkmpny.online
 96574125sonfrstlarkmpnya.online
+965bsvrrkmpnyaprmsyn.online
 9685sonfrsltar.info
 9685sonfrsltar.pro
 968889999.duckdns.org
@@ -3968,6 +3967,7 @@ aktfburda.sbs
 aktflercdnbers.giize.com
 aktifbanklogin.ph
 aktifdyb.com
+aktifsorgupaneli.co
 aktradeall.com
 aktradeup.com
 aktuel-bim-bim.duckdns.org
@@ -4067,6 +4067,7 @@ alisveris-sepetinde-10.sbs
 alisveris-sepetinde-15.sbs
 alisveris-sepetinde-20.sbs
 alisveris-sepetinde-25.sbs
+alisveris-tr.com
 alisveris.my-homeip.de
 alisveriscebinde.store
 alisverisde.click
@@ -7447,6 +7448,7 @@ firsatsakmnpyaralikayi2027.online
 firsatsepetlerinlebusefer.sbs
 firsattaalkacmasin.shop
 firsaturunler.click
+firsaturunler.duckdns.org
 firsaturunler.xyz
 firsaturunlerisatis.xyz
 firsonlmks.opik.net
@@ -7886,6 +7888,7 @@ gibdijltalmobil.com
 gibgiris.com
 gibgovern.biz.id
 gibgovern.my.id
+gibgovernn.biz.id
 gibgovernn.my.id
 gibgovernn.web.id
 gibgovre.web.id
@@ -11317,6 +11320,7 @@ mobilservis-34.sbs
 mobilservis-61.sbs
 mobilservis-62.sbs
 mobilservis-65.sbs
+mobilservis-66.sbs
 mobilservisler-34.sbs
 mobilservisler-35.sbs
 mobilservisler-38.sbs
@@ -13200,6 +13204,7 @@ sahibindensatis.live
 sahibindensigorta.quest
 sahibindenteslimat.com
 sahibirdenguvnde.com
+sahibldendestekkasko.com
 sahiblndendestek.com
 sahiblndendestekaskon.com
 sahiblndendestekparamguvende.com
@@ -13223,6 +13228,7 @@ salmon-jenna-50.tiiny.site
 saltanatcicek.com
 samsoniteturkiye.com
 samsosi.net
+samuaykkolnnns.duckdns.org
 samuraiayikrsnnnz.duckdns.org
 samuraiaykkolnnn.duckdns.org
 sana-ozel-deniz.duckdns.org
@@ -13384,6 +13390,7 @@ sepetlikmagaza.duckdns.org
 sepetteal.online
 sepettefirsat.sbs
 sepettefrstkacmaz.duckdns.org
+sepettesistemnet.site
 sepetx.online
 sequi-repellat-non.top
 seras.s.gy
@@ -13406,6 +13413,7 @@ sessseehlheeh2r896hlvlhd3se.freeddns.org
 sevdecicek.com
 sevindirenler.com
 sevmemeyeyeminetmistim.sbs
+sezonsonu.kozow.com
 sfee.waitesguide.co
 sffshomesnetsfsf.duckdns.org
 sfiegy.surf
@@ -13727,6 +13735,7 @@ sorgu3169.site
 sorgu3333.click
 sorgualgec1.world
 sorgubirimi.org
+sorgucu.biz
 sorgudosya.net
 sorgulamatrafik.blogspot.com
 sorgupanel.fit
@@ -14366,7 +14375,6 @@ throwsdieepime.net
 thrygate.com
 thy2023gununde.duckdns.org
 thynovia.blog
-ticaret-tr.online
 tictb-webt-cept.myonlineportal.ch
 tidakipyz.company
 tidebreak.xyz
@@ -14951,7 +14959,6 @@ tvs-randvenuz.online
 tvs-randvenuz.site
 tvs-randvenuzs.com
 tvs-randvenuzs.site
-tvtr-randevu.web.app
 tvtrkkkrdnvvvuu.duckdns.org
 tvtrkogren.org
 tvtrkrndvu.co
@@ -16008,7 +16015,6 @@ yildizlarraftagel.duckdns.org
 yildizlarsscd.cfd
 yildizpazartesiurunleri.duckdns.org
 yildizvarburafta.duckdns.org
-yildora.live
 yildzfirstdunyasi.duckdns.org
 yildzurunlerkampanysi.duckdns.org
 yilsonfileskcmz.giize.com

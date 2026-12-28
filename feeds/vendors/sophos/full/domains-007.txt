@@ -1,3 +1,8 @@
+jolytur.com.tr
+jomenstas.duckdns.org
+jomera.shop
+jomera.site
+jomera.store
 jomesterest.com.tr
 jomesterr.com.tr
 jomestet.com.tr
@@ -33398,6 +33403,7 @@ mobilservis-44.sbs
 mobilservis-61.sbs
 mobilservis-62.sbs
 mobilservis-65.sbs
+mobilservis-66.sbs
 mobilservis-83.sbs
 mobilservis-84.sbs
 mobilservis-87.sbs
@@ -49992,9 +49998,3 @@ onlinegirisyapkredi.com
 onlinegirisykbcekilis.com
 onlinegise.xyz
 onlinegiseler.xyz
-onlinegiseleri.xyz
-onlinegiselerim.xyz
-onlinegiselerimiz.xyz
-onlinegiselerin.xyz
-onlinegiseleriniz.xyz
-onlinegiselerniz.xyz
