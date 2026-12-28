@@ -3456,7 +3456,6 @@ xfuaxlw4-afs.icu
 434gssg.giize.com
 4410686281275.cloud
 4441110441662592.cloud
-4444400123.duckdns.org
 453546545434.sbs
 45431231231.cfd
 457854431213.sbs
@@ -6199,6 +6198,7 @@ dijiitalkanal19235.sbs
 dijiitalkanal202627.sbs
 dijiitalkanal22342344234.sbs
 dijiitalkanal22523124234.sbs
+dijiitalkanal2316512.sbs
 dijiitalkanal23454631.sbs
 dijiitalkanal23465744234.sbs
 dijiitalkanal2424714.sbs
@@ -10849,6 +10849,7 @@ mardinkiziltepe1002.duckdns.org
 marentio.com
 marentis.gifts
 marentora.com
+marevdcvex.giize.com
 mariblecruky.info
 marielsorgupaneli.online
 mariotrswitch.com
@@ -14156,6 +14157,8 @@ tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
 tarmkoopmarksaduleuy.endofinternet.org
+tarmkoopmarksaduleuy.from-me.org
+tarmkoopmarksagruyy.endofinternet.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
@@ -14893,7 +14896,6 @@ ttaralikayindanselamlar.site
 ttaralikveocak.site
 ttarstasftt.nicepage.io
 ttdengunlergeciyor.site
-ttdenkampanyalarbasladi.site
 ttes.szfeisi.com
 ttilearalikveyenilikler.site
 ttilettilettilettile.site
@@ -16152,7 +16154,6 @@ yolcum360.com
 yolink.cloud
 yomeneskters.duckdns.org
 yonarackiralama.com
-yonelttir.live
 yonlen-buradan-sorgu.cyou
 yonlendiriliyor1234.blogspot.com
 yonlendiriliyorsunuz-amp.icu
