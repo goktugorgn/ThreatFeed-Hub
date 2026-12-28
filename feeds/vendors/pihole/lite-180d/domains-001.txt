@@ -5059,7 +5059,6 @@ xfuaxlw4-afs.icu
 3212245554555478855589997.xyz
 3212245554555478855589998.xyz
 3212245554555478855589999.xyz
-321321321.vercel.app
 3214basvrusonkmpnya.click
 3214basvrusonkmpnya.pro
 321x232321.duckdns.org
@@ -22919,7 +22918,6 @@ ptt.mobilservisleri-44.sbs
 ptt360avm.com
 pttaevm.com
 pttavkilometresrgu.web.app
-pttavm-arac-bilgileriniz.firebaseapp.com
 pttavm-arac-bilgileriniz.web.app
 pttavm-arac-gecmisi.firebaseapp.com
 pttavm-aracgecmisiogren.firebaseapp.com
@@ -22931,7 +22929,6 @@ pttavm-bireysel-siparis.com
 pttavm-com.ph
 pttavm-gecis-hizliykl.web.app
 pttavm-gecisbakiyenoktasi.web.app
-pttavm-guvenli-bilgilendirici.web.app
 pttavm-hemen-siparis.com
 pttavm-hemenogrenin.web.app
 pttavm-hizli-gecisyklemsiyap.web.app
