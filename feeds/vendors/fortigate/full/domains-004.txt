@@ -1,5 +1,3 @@
-jobsamazonsp.com
-jobsamzss.com
 jobscholar.com
 jobscouthq.com
 jobscouthq.net
@@ -6265,7 +6263,6 @@ kariyerkapim.online
 kariyermediamarkt.store
 kariyermerkez.com
 kariyerplanlamavestratejileri.shop
-kariyerportal.derestech.com
 kariyerteknosa.space
 kariyeryurticikargo.online
 karjalamasoratalamatoraksalamavanbah.net
@@ -64132,7 +64129,6 @@ portfolipzts-pztyolhizmetleri.com
 portfolyyo.com
 portfoy.1000yatirim.org
 portfoy.anadolumenkuldegerler.com
-portfoy.info
 portfoyakademi.online
 portfoyakis.online
 portfoyakis.today
@@ -99998,3 +99994,7 @@ sokmarketsubatfirssatlari.cfd
 sokmarketsubatindirimleri.cfd
 sokmarketsubatsepetim.cfd
 sokmarkett.cfd
+sokmarkett.duckdns.org
+sokmarkettekitiklakapinda.cfd
+sokmarketten.online
+sokmarketucuzalisverisfirsati.cfd
