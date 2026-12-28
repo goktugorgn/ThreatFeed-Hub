@@ -10099,6 +10099,7 @@ zynds.com
 101-de-ramazana-ozel-sepete-ekle.tr-mobilde-online-sepet.cfd
 101-de-sadece-bugune-ozel-extra-alisveris-shop-mobil-indirm-tr.onlines-tr.online
 101-de-sadece-bugune-ozel-extra-mobil-sepet-indirimleri-tr.e-magaza.online
+101-de-sadece-bugune-ozel-online-alisveris-tr.alisverisimmobil.store
 101-de-sadece-extra-bugune-ozel-online-shop-tr.uygunal.online
 101-de-sadece-online-ozel-extra-mobil-indirimleri-shop-tr.plus
 101-de-sadece-online-ozel-extra-mobil-indirimleri-shop-tr.plus-store-tr.online
@@ -10496,6 +10497,7 @@ zynds.com
 101-online-alisveris-bugune-ozel-firsatlar-internete-ozel.com
 101-online-alisveris-bugune-ozel-firsatlar-mobilde.com
 101-online-alisveris-mobil-extra-tr.bz4442.site
+101-online-alisveris-sepeti-tr-extra.strangled.net
 101-online-alisveris-tr.cebinde-giris.online
 101-online-bugune-ozel-indirimli-sepet-alisverisi-mobilde-tr.extrasepet.online
 101-online-extra-alisveris-pazar-ozel-store-tr.der034.site
@@ -10504,6 +10506,7 @@ zynds.com
 101-online-mobil-ozel-extra-tr.alisverisdemobilde.store
 101-online-mobil-sepet-extra-alisveris-tr.strangled.net
 101-online-mobile-ozel.online-sepet-tr.com
+101-online-ozel-alisveris-sepeti-tr.cepstore.store
 101-online-ozel.ooguy.com
 101-online-sadece-bugune-ozel-firsatlar-mobilde-tr.mooo.com
 101-online-sadece-bugune-ozel-indiirm-sepeti-mobil-tr.shopextra.online
@@ -10533,6 +10536,7 @@ zynds.com
 101-sadece-bugune-ozel-extra-mobil-sepet-indirimleri-tr.alisverisjet.online
 101-sadece-bugune-ozel-extra-sepet-alisveris-indirimi-tr.market-extra.online
 101-sadece-bugune-ozel-extra-sepet-indirimleri-mobil-online-tr.jet-shop.online
+101-sadece-bugune-ozel-extra-tr.cebimdeonline.store
 101-sadece-bugune-ozel-indirim-kampanyasi-sepette-extra-tr.cepte-bilgisel.online
 101-sadece-bugune-ozel-indirimli-sepet-mobile-ozel-extra-tr.sepetjet.online
 101-sadece-bugune-ozel-mobil-alisveris-sepeti-tr.online-store-tr.online
@@ -10542,6 +10546,7 @@ zynds.com
 101-sadece-bugune-ozel-online-alisveris-cep-indirimleri-tr.shopstore-tr.online
 101-sadece-bugune-ozel-online-alisveris-sepet-indirimleri-tr.sepetgo.online
 101-sadece-bugune-ozel-online-alisveris-tr.mobilde.lol
+101-sadece-bugune-ozel-online-bilgi-tr.strangled.net
 101-sadece-bugune-ozel-online-extra-indirim-tr.sepetextra.online
 101-sadece-bugune-ozel-online-indirim-alisveris-sepeti-tr.bilgishop.online
 101-sadece-bugune-ozel-online-mobil-indirim-sepeti-alisveris-tr.sepet-net.online
@@ -21721,6 +21726,7 @@ zynds.com
 74782378285.cloud
 748596prsmynnbsvr.info
 748596sonfrstlarmkn.online
+7485sonfrstlarkmnpy.online
 74998.site
 74ed77fc-8.b-cdn.net
 74g724g72.store
@@ -25263,6 +25269,7 @@ a101.odentiiabdoadeler.com
 a101.online
 a101.online-aktuel-web.com
 a101.online-aktuel.xyz
+a101.online-alisveris-onayin457.sbs
 a101.online-alisveris-sepetim.com
 a101.online-alisverisim.com.tr
 a101.online-alisverisyap.com.tr
@@ -25280,6 +25287,7 @@ a101.online-portal-giris.com
 a101.online-satisa-ozel.com
 a101.online-sepet.com.tr
 a101.online-sepetiim.com.tr
+a101.online-sepetin-siparis-45.sbs
 a101.onlineaktuel.com.tr
 a101.onlineaktuelim.com
 a101.onlinealisverislerim.com.tr
@@ -41931,6 +41939,7 @@ altinyunushotelcesme.com
 altinzone.online
 altiodeme.ga
 altisi.online
+altitarians.com
 altitudearea.top
 altitudeflattery.top
 altkaltkaltaltla.online
@@ -49877,6 +49886,7 @@ avisotokiralla.online
 avisotokiralla.tk
 avisotokoc.com
 avisotokoc.net
+avisotokoc.top
 avisotokocfilo.com
 avisotokockiralama.top
 avisotokoconline.com
@@ -49988,13 +49998,3 @@ avisturkiyes.online
 avisturkiyes.site
 avisverification.fr
 avisyaninda.ga
-avisyaninda.tk
-avisyeniyil.com
-avisyilsonukiralama.online
-avito.auth-cb.com
-avito.mycoinba.se
-avkarayolborcodmsi.duckdns.org
-avkarayolgcsblgstsm.duckdns.org
-avkarayolhgsbilgsistemi.com
-avkarayolugecishgs.com
-avkbilgigeciskarayol.com

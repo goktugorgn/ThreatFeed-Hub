@@ -12551,6 +12551,7 @@ a101.ocak-kampanyalari.co
 a101.ocak-kampanyasi.org
 a101.online
 a101.online-aktuel.xyz
+a101.online-alisveris-onayin457.sbs
 a101.online-alisveris-sepetim.com
 a101.online-alisverisyap.com.tr
 a101.online-ilan-islemler.com.tr
@@ -200085,6 +200086,7 @@ sahibinden-paramguvende.p-sepetim.com.tr
 sahibinden-paramguvende.p-sepetin.com.tr
 sahibinden-paramguvende.satin-aldim.com.tr
 sahibinden-paramguvende.satin-alim-merkezim.ru.com
+sahibinden-paramguvende.sbs
 sahibinden-paramguvende.sepet-hizmet.com.tr
 sahibinden-paramguvende.sepet-hizmetin.com.tr
 sahibinden-paramguvende.sepetim-tr.com.tr
@@ -203072,6 +203074,7 @@ satis-a101-online.site
 satis-dolaq.com
 satis-esahibindenparamguvende-com.tk
 satis-guvende.ru.com
+satis-guvendesahibinden.online
 satis-ilanlar.com
 satis-ile-ode.com
 satis-islemlerim.com
@@ -226977,12 +226980,14 @@ trendyol.online-alisverisler.com.tr
 trendyol.online-satis.com.tr
 trendyol.online-sepetin-siparis-15.sbs
 trendyol.online-sepetin-siparis-25.sbs
+trendyol.online-sepetin-siparis-35.sbs
 trendyol.online-servisim.com.tr
 trendyol.party
 trendyol.s-ode.net
 trendyol.s-sepetim.com.tr
 trendyol.s.tr-param-guvende.link
 trendyol.satinalimlarin.online
+trendyol.satis-guvendesahibinden.online
 trendyol.sepet-mobil.online
 trendyol.servis-islemleri-guvende-22.sbs
 trendyol.servsjethizmet.online
