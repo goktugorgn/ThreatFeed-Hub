@@ -5256,6 +5256,7 @@ bip-39.xyz
 bir-sigortam-nas-check-20261018.birsigortam-net-tr.workers.dev
 bir074.site
 biradetcalim.com
+biralsanavm.com
 birances.shop
 birbakmissinsepetedolmus.sbs
 bircan.22web.org
@@ -15691,7 +15692,6 @@ www-cepte-on-tb.my-homeip.de
 www-cepte-on-tb.myonlineportal.ch
 www-cepte-right-tb.myonlineportal.ch
 www-cepte-tb-result.myonlineportal.ch
-www-cepte-tbyour-web.myonlineportal.ch
 www-cepte-tool-tb.myonlineportal.ch
 www-cepte-tvb-notes.my-homeip.de
 www-cepte-tyb-youny.myonlineportal.ch
