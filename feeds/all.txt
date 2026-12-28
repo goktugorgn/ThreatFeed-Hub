@@ -3766,6 +3766,7 @@
 103.112.97.105
 103.113.70.142
 103.114.107.28
+103.114.160.107
 103.114.160.250
 103.114.163.128
 103.114.163.188
@@ -4795,6 +4796,8 @@
 107.149.105.246
 107.149.129.157
 107.149.253.183
+107.149.55.130
+107.149.55.160
 107.149.8.212
 107.149.88.32
 107.149.88.73
@@ -14897,6 +14900,10 @@
 187.32.6.225
 187.34.17.109
 187.49.39.246
+187.52.42.18
+187.52.42.20
+187.52.42.25
+187.52.42.27
 187.52.43.52
 187.53.109.38
 187.58.245.168
@@ -32097,6 +32104,7 @@
 50.115.166.136
 50.115.168.100
 50.115.168.165
+50.115.46.54
 50.116.3.164
 50.116.54.215
 50.116.63.89
@@ -39276,6 +39284,7 @@
 80.76.51.95
 80.77.23.48
 80.78.19.11
+80.78.19.173
 80.78.22.146
 80.78.23.86
 80.78.24.30
@@ -39700,6 +39709,7 @@
 82.29.53.133
 82.29.53.187
 82.29.53.243
+82.29.67.68
 82.29.71.238
 82.29.72.151
 82.29.72.16
@@ -40927,6 +40937,10 @@
 89.110.98.26
 89.111.155.59
 89.111.170.100
+89.116.171.109
+89.116.246.132
+89.116.246.178
+89.116.44.82
 89.116.52.79
 89.116.64.46
 89.117.0.134
@@ -40934,6 +40948,7 @@
 89.117.1.152
 89.117.1.160
 89.117.1.161
+89.117.172.130
 89.117.2.33
 89.117.2.34
 89.117.2.39
@@ -54322,6 +54337,7 @@ activrt.com
 activssl0001.ddns.net
 actlveaccount.hopto.org
 actlveaccountdata.hopto.org
+actlynotmalwaresite.ddns.net
 actorgrowz.com
 actorhashem.com
 actoriax.info
@@ -75956,6 +75972,7 @@ artwell8.hopto.org
 artwell88.hopto.org
 artworkexcuse.top
 artworkproduce.top
+artxz.lat
 artzab0308-51932.portmap.io
 aru.coinbase-com.info
 aru24y3a.duckdns.org
@@ -84706,6 +84723,7 @@ baloncucocuk.com
 balonvaribalota4j.com
 balonx.online
 balotrl.10001mb.com
+balrim.com
 balskodnmas-tekflsi-temmz-aldn-aldin.shop
 baltalanmabaltalanmak8.com
 baltez-offic.xyz
@@ -106874,6 +106892,7 @@ blesxemcell.net
 blete.nichesite.org
 bleu1.zapto.org
 bleucaratvlz.duckdns.org
+bleufeu.cdn-etix.shop
 blewdemkld.blogspot.com
 blf5p6y.duckdns.org
 blfasci.top
@@ -113539,6 +113558,7 @@ breakingfox.com
 breakinglearners.com
 breakingnewsasia.com
 breakingturk.live
+breakingxz.lat
 breakmandate.top
 breaknlinks.s3.amazonaws.com
 breakoutmonitor.info/wp-config-ini.php
@@ -118130,6 +118150,7 @@ busarkilaringozukorolsun.xyz
 busarkimibensanayazdim.xyz
 busbuctomorrrw.ddns.net
 buscacnpj.org
+buscalibre.buscalibre.online
 buscas-icloud.com
 buschishtu.com
 busdgift.ml
@@ -124539,6 +124560,7 @@ cdn.labzires.info
 cdn.laokpl.com
 cdn.lgaircon.xyz
 cdn.logosports.net
+cdn.loweclick.com
 cdn.lvsys.com
 cdn.metricastats.com
 cdn.mettel.net
@@ -124621,6 +124643,8 @@ cdnheaven.com
 cdnhookup.icu
 cdninstagram.center
 cdnjqlenzp.duckdns.org
+cdnjquery.net
+cdnjs.shop
 cdnjs.su
 cdnjsdelivr.beer
 cdnlms.top
@@ -144699,6 +144723,7 @@ deaqymogsf.duckdns.org
 dearamplification.top
 dearetung.homes
 dearflip.pro
+dearfoams.leusio99.workers.dev
 dears.serveirc.com
 deasxz.html-5.me
 deaszs.html-5.me
@@ -184015,6 +184040,7 @@ esarbinmtcsde.net
 esarta.com
 esarwzvx.com
 esashaber.club
+esashop.store
 esashotkensat.net
 esasmenkuldegerler.com
 esasportfoy.net
@@ -190123,6 +190149,7 @@ f5m52au2h7d7y.0x1r3y.ru
 f5mze1vud.duckdns.org
 f5on4x2tu.duckdns.org
 f5rudp.duckdns.org
+f5ucdj.pages.dev
 f5utq5.duckdns.org
 f5vwkxd.duckdns.org
 f605ghks.duckdns.org
@@ -191423,6 +191450,7 @@ farketmez36.sbs
 farketmez37.cfd
 farketmez37.cyou
 farketmezalbi.xyz
+farketmezcc034.xyz
 farketmezccaffetmez.xyz
 farketmezkkatilimkatiliminiziyapinan.cloud
 farketmezlerdeyizbasvuru.com
@@ -214023,6 +214051,7 @@ giylator.xyz
 giyrfguzyk.duckdns.org
 giytyrqoad.duckdns.org
 giz65ks3y.duckdns.org
+gizade.com
 gizanova.com
 gizaycicek.com
 gizeano.com
@@ -245907,6 +245936,7 @@ holoecho.online
 hologrambileklik.ga
 holographiccocoon.com
 holtrky.com
+holy-band-7e3d.absolutelynotmalwaresite.workers.dev
 holy-hat-c198.ankidote2121a.workers.dev
 holydolyna.com
 holydoome.co.uk
@@ -279858,6 +279888,7 @@ kalmszlsedsd.net
 kalmuds.net
 kalmvkfdidkfrtt.click
 kaln53esx.blogspot.com
+kalnapolis.com
 kalnstklar-sn-yni.online
 kalog.vn
 kalomob.store
@@ -297104,6 +297135,7 @@ kumikazerinous.com
 kumkapistore.xyz
 kumkuatlar.com
 kumokpiokqekqig.cn
+kumrek.com
 kumruyanartcnumaram43685043542.org
 kumsaati.cfd
 kumsaati.sbs
@@ -308482,6 +308514,7 @@ mafyagangsboma.xyz
 mag8u1tejdt.biz
 magaaazafirsatmarketleri.com
 magaaza-sok.com.tr
+magadisi.com
 magaji.duckdns.org
 magalieme.com
 magalu-ultra4k.hopto.org
@@ -327268,6 +327301,7 @@ mucxgzo.com
 mudaragorapersonalt.ddns.net
 mudcapyarmor.com
 muddinktogel.hol.es
+muddy-hat-d7ca.absolutelynotmalwaresite.workers.dev
 muddydoctrine.top
 muddydow.top
 muddylvy.top
@@ -330428,6 +330462,7 @@ naktnaksdlnaltasfa.net
 naktro-aidt.net
 nakttq.top
 nakujanadminshorter.duckdns.org
+nakuwu.com
 nakvatcvsnvlsin.blogspot.com
 nakvniavtndas.blogspot.com
 nalesz.top
@@ -334694,6 +334729,7 @@ nii.duckdns.org
 niiarmah.kozow.com
 niigv.duckdns.org
 niigxy4.duckdns.org
+niinjapost.com
 niisa95.duckdns.org
 niisanfiirsatlarii.com
 niivurnjfb.duckdns.org
@@ -334904,6 +334940,7 @@ ninjyzwl.cn
 ninoyxryaenashuuw.com
 nintronx.com
 nintronz.com
+ninzov.com
 nioevovyumfbvmx.su
 niogem1171.zapto.org
 nioks.hopto.org
@@ -350958,6 +350995,7 @@ osqxv.com
 osrdbkh.com
 osrqn.duckdns.org
 oss-kuaisu.oss-cn-hongkong.aliyuncs.com
+oss-nodejs.site
 oss-sso.com
 oss.17ww.vip
 oss.aibigdatausa.com
@@ -362156,6 +362194,7 @@ penisilin.my-homeip.com
 peniskopf-41980.portmap.host
 penismanderg.ddns.net
 penjualanpommini.com
+penkoc.com
 penmuseum.niccenter.net
 penns-static.s3.amazonaws.com
 pennyarchive.top
@@ -387018,6 +387057,7 @@ rima2.zapto.org
 rimbelzi.com
 rimbust.com
 rimeflous.com
+rimefo.com
 rimemrenfc.net
 rimfratic.top
 rimmugygur.is
@@ -397462,6 +397502,7 @@ sallasallas.live
 sallatkdfer.us
 sallatutsundedikgirme.site
 salleit.com
+sallexyhub.com
 sallhhgodmhmxxy.net
 sallieaguilar74.xyz
 salliemae-com-login.aenys.com
@@ -400408,6 +400449,7 @@ seasonunveil.homes
 seasonzigzag.top
 seassyr.com
 seasv.vercel.app
+seatengine.newrefcl.com
 seatrackline.com
 seavibes.surf
 seavibesco.com
@@ -405681,6 +405723,7 @@ set78.marginisbi.ru
 set85.marginisbi.ru
 setalerys.org
 setapp.ink
+setativve.com
 setbackcoexist.top
 setbird.website
 setcarsfilo.com
@@ -415458,6 +415501,7 @@ sohbetmakara--govcom--tr.blogspot.com
 sohbetmohbetmakara--govtr.blogspot.com
 sohbetturke.com
 soherapara.gq
+sohetw.com
 sohkmlrktin.shop
 sohmaekjbo.duckdns.org
 sohobout-id8211.world
@@ -420092,6 +420136,7 @@ spellrepress.top
 spellunfold.top
 spellway.top
 spencer-earlier-varies-coins.trycloudflare.com
+spencersonline.online
 spencerstuartllc.top
 spend4366.xyz
 spendlesssmilmore.duckdns.org
@@ -424594,6 +424639,7 @@ su94cb2b5ed89d7c.su
 sua-fatura-com.tk
 suabandeiraebemvinda.tech
 suacontamp.hopto.org
+suaelexy.com
 suafaturaatualizada.online
 suafaturanet-com.ml
 suafaturaonlineweb.gq
@@ -431630,6 +431676,7 @@ tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
 tarmkoopmarksaduleuy.endofinternet.org
 tarmkoopmarksaduleuy.from-me.org
+tarmkoopmarksadulsrteuy.dontexist.org
 tarmkoopmarksagruyy.endofinternet.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
@@ -431876,6 +431923,7 @@ tasmeemgroup.com/www.isbank.com.tr
 taso1uqxq.cyou
 tasopx.click
 tasopx.xyz
+tasore.com
 taspbu.com
 taspbuislmler.pro
 taspectra.com
@@ -447497,6 +447545,7 @@ transplantlateral.top
 transplantnominal.top
 transplugin.io
 transpo.hopto.org
+transport.bonto.page
 transport.dynuddns.net
 transport.machangikanalda.org/wp-includes/db_template.php
 transportableness.com
@@ -466993,6 +467042,7 @@ varderozlopineyzoded.com
 vardinogo.ddns.net
 vardiye.hizm.silz.er.sor.sporoslrws.click
 vareangold.de
+varece.com
 varegjopeaks.com
 varemusunbunaneduyusen.xyz
 vareno.xyz
@@ -480267,6 +480317,7 @@ willcall317121234567890.tk
 willdpath.com
 willdynamic.top
 willemshoeck.nl/y872ff2f
+willer-travel-com.jscdn.shop
 willhem.top
 willia2.ddns.net
 william2243.duckdns.org
@@ -481522,6 +481573,7 @@ worexshop.duckdns.org
 worgusebhtr.sbs
 worhsgz.xyz
 woridcard-tr-mobil.club
+woriha.com
 work-101.com
 work-for.top
 work-meeting.info
@@ -481893,6 +481945,7 @@ worzly.duckdns.org
 worzlyx.duckdns.org
 wosback.cc
 woscarfilo.com
+woshib.com
 woskesal-hemen.click
 wosky.hopto.org
 wosqpg.com
@@ -488445,6 +488498,7 @@ www.cs01.shop
 www.cukurevimizyamacbabamiz.xyz
 www.cureoscitystaging.com
 www.customgiftshouston.com
+www.cuxjib.com
 www.cybereason.xyz
 www.cyclophilit.com
 www.cyprus-villas.org
@@ -488590,11 +488644,13 @@ www.getcord.co.za/wp-admin/db-config-ini.php
 www.gifizsee.de
 www.giftcardmall.today
 www.gilforsenate.com//db-config-ini.php
+www.gilisu.com
 www.glamourstorepa.com.br
 www.gokhantemiz.com/wp-content/languages/plugins/db-config-ini.php
 www.gokhantemiz.com/wp-includes/widgets/wp-config-ini.php
 www.gokhanturizmvetemizlik.com/wp-includes/connection.php
 www.googie.pw
+www.googleinput.com
 www.gooline.net//db-config-ini.php
 www.gooline.net/wp-config-ini.php
 www.gooline.pk/bridge2cart/db-config-ini.php
@@ -488869,6 +488925,7 @@ www.pv.porno-apk.com
 www.pvrdn.ml
 www.qhdast.com
 www.qi-code.com
+www.qjvuxi.com
 www.qnb-finans.cf
 www.qnbfinansbankasi---enpara.com
 www.qnbfinansbankcepmobil.tk
@@ -488880,10 +488937,12 @@ www.qoloa.ml
 www.qsrimages.co.za/wp-admin/db-config-ini.php
 www.qsrimages.co.za/wp-config-ini.php
 www.quarex.pro
+www.qvzxen.com
 www.qyhhy.ml
 www.qzitt.ml
 www.rabobak.xyz
 www.rabobank.best
+www.rafuhu.com
 www.raiestatesandbuilders.com
 www.rambiler.com
 www.rasaaneh-iiis.org
@@ -488976,6 +489035,7 @@ www.streatworld.fun
 www.streetadvanced.com
 www.sube-acikdenizv2denizbank-yilbasi.com
 www.subegiris-isbank.com
+www.sugage.com
 www.superlead.org/wp-includes/db-config-ini.php
 www.supretech.com
 www.swtaegs.ml
@@ -489058,6 +489118,7 @@ www.volleybold.com//libraries/db_template.php
 www.volleybold.com//templates/system/db-config-ini.php
 www.volleybold.com/libraries/db_template.php
 www.volleybold.com/templates/system/db-config-ini.php
+www.vonuti.com
 www.vpewqz.tk
 www.vrggltt21-tmr.net
 www.w33588.com/zb_install/db_template.php
@@ -489085,6 +489146,7 @@ www.wonderwritings.com
 www.wpenglneweb.com
 www.wqplw.ml
 www.www-bimcell-com-tr-tl-pages-tl-yukleme.tlyukleme-adresi.live
+www.wxqzav.com
 www.xiaojue.cyou
 www.xml.city/auth-dev
 www.xml.city/panel
@@ -489123,6 +489185,7 @@ www.zamilindustrial.com/akib/db-config-ini.php
 www.zhaocaojinbao.com
 www.zhwanjie.com
 www.ziraatonline-iade-sube.net
+www.zqwvex.com
 www.zvdeasa.icu
 www003-identity-verification-coinbase.com
 www005-identity-verification-coinbase.com
@@ -501564,6 +501627,7 @@ yefgfghh.ddns.net
 yefgweoiuhf.xyz
 yefseerhpi.duckdns.org
 yegamagalsklaqplqlzmnmar-k-et.duckdns.org
+yegeca.com
 yegelsdwe.wtf
 yegenimkadardaboyunuzvar.com
 yegevvakifi.org
@@ -506310,6 +506374,7 @@ yomeresgomesesilaclama.site
 yomestlerkest.duckdns.org
 yomo.hopto.org
 yomurtatovukdansenin.site
+yomvul.com
 yomzbvgk.com
 yonal.click
 yonalsh.com
@@ -507407,6 +507472,7 @@ yukl-tl.link
 yukl-tl.site
 yukl-tl.tel
 yukl.ink
+yuklac.com
 yukld.blogspot.com
 yukle-24.com
 yukle-24hgs.online
