@@ -2788,7 +2788,6 @@ xfuaxlw4-afs.icu
 0tuvturkorg.duckdns.org
 1-0-1-kampanya.duckdns.org
 1-01raftakalmasin.duckdns.org
-100000101001111.duckdns.org
 10001kacmazfirsatlar.duckdns.org
 1001bufirsatdunyasi.duckdns.org
 1001firsatdunyasi.duckdns.org
@@ -3168,7 +3167,6 @@ xfuaxlw4-afs.icu
 1231231255.xyz
 123134353.click
 123213212121.duckdns.org
-12333222244422.webredirect.org
 12344asn1.click
 123512351235.duckdns.org
 1235616345234.sbs
@@ -3474,7 +3472,6 @@ xfuaxlw4-afs.icu
 486456841589.sbs
 48921492132.sbs
 489658656165.sbs
-491464798648774.duckdns.org
 4945176468564184486.duckdns.org
 49492914912.com
 49864516513.duckdns.org
@@ -3663,7 +3660,6 @@ xfuaxlw4-afs.icu
 8465184846516.duckdns.org
 850musterihizmetleri.xyz
 85441967233.cloud
-856346352.duckdns.org
 8595646basvrsnkmpnyaa.click
 8595646basvrsnkmpnyaa.info
 868686.online
@@ -4678,6 +4674,7 @@ avantajkaplda.com
 avantajli-firsatim.icu
 avantajrotasi.cyou
 avantajsepeti.sbs
+avararargtar.678678645645678.sbs
 avararargtar.7895463453.sbs
 avaregtb-thang-ceptetb.myonlineportal.ch
 avazazkirkanka.linkpc.net
@@ -5043,6 +5040,7 @@ baykaryatirimplatformu.live
 baz60321.site
 bbnnsnsdsdrtyqaasertse.com
 bbva-mobile.site
+bbva-online.com
 bbva0faiz.com
 bbvaaahizligiriiis4421.top
 bbvafaizsizler.com
@@ -6640,7 +6638,6 @@ ekimayiflrsatlarl.com
 ekimdekacirilmamali.sbs
 ekimfirsatlari.click
 ekimflrsatlariburada.com
-ekimlerhosgeldin.store
 ekincicekcilik.com
 eklmayiburadaozel.com
 eko-cepteteb.my-homeip.de
@@ -7142,6 +7139,7 @@ facebooklogin-news.ph
 facebooklogin-pets.ph
 facebooklogin-za-zone.ph
 facebooklogin21.blogspot.com
+facebooklogin222bank.com.ph
 facebooklogin33bank.com.ph
 facebookloginaccess-tr.com.ph
 facebookloginalpha.com.ph
@@ -10030,6 +10028,7 @@ kkmsorgulamaislemleri.web.app
 kknbabeex.shop
 kkooop.duckdns.org
 kkoopmar2.duckdns.org
+kkooptkmeys.duckdns.org
 kkoperatftarmmarket.blogdns.com
 kkopmar22.duckdns.org
 kkoptkmartin.duckdns.org
@@ -11043,7 +11042,6 @@ merkezrent.com
 merliva.cyou
 merso070401.site
 mert-basaran.com
-mertdanisma321.duckdns.org
 mertiyungalaa.duckdns.org
 mertiyungl.duckdns.org
 meruno.cyou
@@ -12936,7 +12934,6 @@ ruhsuzhizmetleri.click
 ruhsuzpanel2.click
 ruhsuzpanel2.shop
 ruhsuzpanel26.click
-ruhsuzpanel3.website
 ruhsuzpanel3.world
 ruhsuzpanel31.click
 ruhsuzpanel31.online
@@ -13071,7 +13068,6 @@ sahabinden.cc
 sahabinden.info
 sahaninyi-ldizlari.ph
 sahbindensipariskontrol.com
-sahib-in-den-get-ilan.shop
 sahib-in-den-para-m-guv-ende-get.store
 sahib-in-den-para-mguv-ende-get-ilan.shop
 sahibinden-get-ilan.cyou
@@ -14610,7 +14606,6 @@ tools-masak-ai-sri26.pages.dev
 toonie-bot.com
 toopmarkt.duckdns.org
 toplu-konut.com
-toplubloklar.vercelserver.com
 toplukonut0054975248.vercel.app
 toplukonut12.verceljs.com
 toplukonut81.verceljs.com
@@ -16264,6 +16259,7 @@ zhifabiao.com
 zhqparlids.shop
 zibomifac.company
 zinciretkinlik.online
+zipfilo.online
 zipfiloarackiralama.com
 zir-bank-turkiye.top
 zir-bankasi-financial.top
