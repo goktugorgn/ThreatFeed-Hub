@@ -1,5 +1,3 @@
-stephubs.shop
-steplabs.shop
 steproute.com
 steye-gtmek-icn-tkla-hemn.cfd
 stg.diyanetisleribakanligi.vercel.app
@@ -7314,7 +7312,6 @@ yapimarket.sbs
 yapimarketinsaaturunlerkarisik.com
 yapimarkettakimaleti.com
 yapimbl.com.tr
-yapimobil.aralik.firsatlari.sizlerle.newyearshappy.click
 yapimobilbasvurugiristr.vercel.app
 yapimobill.tr
 yapimobille.com.tr
