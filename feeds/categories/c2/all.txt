@@ -9022,6 +9022,7 @@
 38.132.101.38
 38.132.101.45
 38.132.99.167
+38.133.142.167
 38.134.148.20
 38.134.148.218
 38.134.148.74
@@ -11837,6 +11838,7 @@
 65.21.85.21
 65.222.202.53
 65.222.221.216
+65.38.109.17
 65.38.120.110
 65.38.120.38
 65.38.121.107
@@ -12111,6 +12113,7 @@
 701273316.dfgqdsd.ru
 704911833.dfgqdsd.ru
 706526125.dfgqdsd.ru
+706cf36c4eceb6de-79-169-220-221.serveousercontent.com
 70795143.dfgqdsd.ru
 7079792.dfgqdsd.ru
 708265139.dfgqdsd.ru
@@ -12287,11 +12290,13 @@
 77.239.124.108
 77.239.124.110
 77.239.124.119
+77.239.124.120
 77.239.124.13
 77.239.124.136
 77.239.124.140
 77.239.124.162
 77.239.124.181
+77.239.124.189
 77.239.124.247
 77.243.181.10
 77.243.181.238
@@ -12409,7 +12414,9 @@
 78.153.149.90
 78.153.155.152
 78.153.5.183
+78.154.103.22
 78.154.103.33
+78.154.103.9
 78.16.53.193
 78.174.19.225
 78.189.164.122
@@ -12501,6 +12508,7 @@
 79.143.186.94
 79.143.87.216
 79.160.207.214
+79.169.220.221
 79.172.212.216
 79.176.141.253
 79.178.241.165
@@ -13477,6 +13485,7 @@
 8c7jz68.yuexji.ru
 8c80.ltyrea.com
 8cf1utrb6.xyz
+8d73e971c0e9c656-79-169-220-221.serveousercontent.com
 8dl1rwb06hvnrookt.com
 8e067937d7d4.com
 8e82y3g74njbcd0y.net
@@ -18409,6 +18418,7 @@ b4umc76.w4v4ns.ru
 b5158d06cb11h.net
 b524f2a45dde8ff1c224c3245f009d9c.org
 b57098c6a254.net
+b5942bda929feed7-79-169-220-221.serveousercontent.com
 b5ba24k6xhxn7b.com
 b5e9a2d7f4c8e3b1a0d6f2e9c5b8a7d.com
 b5ido-8qg3j96fsd1.lol
@@ -26868,6 +26878,7 @@ estetic-online.com
 estmongolia.com
 estoniaforall.com
 estrabornhot.com
+estrellastar.org
 estudiaytrabajaencanada.com
 estudiperceptiva.com
 esube-tebcep-tr.com
@@ -27993,6 +28004,7 @@ files.pythanhosted.org
 files.qaubctgg.workers.dev
 files.secureway.fun
 files2.codecguide.com/K-Lite_Codec_Pack_1595_Full.exe
+filesatellite.com
 fileshareallfun24.com
 filesindrive.info
 filesplit.digital
@@ -31815,6 +31827,7 @@ hskduevskavxqh.xyz
 hskqmibwa.com
 hsmjecxa.com
 hsmlxp.com
+hsn3.eu
 hspnanxiuwhkcpj.ru
 hsqgcm.com
 hsr.col.tracer.tk
@@ -37748,6 +37761,7 @@ marilem.com
 marinabaysandsapp.cyou
 marinabaysandscasino-go.cyou
 marinabaysandscasinogo.cyou
+marinadev168.duckdns.org
 marineblogapi.azurewebsites.net
 mariovieira.zapto.org
 marishka.ddns.net
