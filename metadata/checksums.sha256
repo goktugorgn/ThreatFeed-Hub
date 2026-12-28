@@ -48,7 +48,7 @@ cb8dd5d8432953738127210fe504a73d1ae46cef6720e5026044b3c66b8fcbe9  feeds/url-host
 de73cd640f71afdc34b6ff03e41192e0bcc4642829ddfbc9d119b5838d0cc703  feeds/urls.txt
 406c7a66f27a702a4429df4ffd3400ff4ba3148102c3ed7781a29722fb24fae6  feeds/vendors/adguard/full/domains-001.txt
 39f09372acba1d44f631aa508e0c25760dc2171bbeee82d7f7b1dd7894105981  feeds/vendors/adguard/lite-180d/domains-001.txt
-b5bdd14cc2f57fb2438fb98b18c45c5970d38a091b7b05da666dfdc8131f1cdc  feeds/vendors/adguard/lite-365d/domains-001.txt
+36bffa50a8d1e3779d58081400e8dbf4aa3c2598a0f96bd5ed780cb21c17f701  feeds/vendors/adguard/lite-365d/domains-001.txt
 4d288ce5b4ae1693216c813fa48b6fa4ef0eae9e1cb88cbea9a4a09a17d8c237  feeds/vendors/adguard/lite-90d/domains-001.txt
 8770ea0a6811aef93d25d8457260f8d6ad03f3c1cc0caa373238c9d57668ce79  feeds/vendors/fortigate/full/domains-001.txt
 4ee58a84ab2644dacdf65ba0c08d927e6b46323e623d95dde4eb19979cf772e9  feeds/vendors/fortigate/full/domains-002.txt
@@ -59,7 +59,7 @@ a7b9aac938ac1e7a8e486b07af001c72c89fb248012d5a70dc88417b68b0f126  feeds/vendors/
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  feeds/vendors/fortigate/full/ipv6-001.txt
 39f09372acba1d44f631aa508e0c25760dc2171bbeee82d7f7b1dd7894105981  feeds/vendors/fortigate/lite-180d/domains-001.txt
 2fe5f02fe6acd7a066bb79c8737023d281c85fb756c8dbe11d882ec254cd055d  feeds/vendors/fortigate/lite-180d/ipv4-001.txt
-b5bdd14cc2f57fb2438fb98b18c45c5970d38a091b7b05da666dfdc8131f1cdc  feeds/vendors/fortigate/lite-365d/domains-001.txt
+36bffa50a8d1e3779d58081400e8dbf4aa3c2598a0f96bd5ed780cb21c17f701  feeds/vendors/fortigate/lite-365d/domains-001.txt
 5f7d6ae87c1f0d09f809b6eaddf3f99f90fb3daf13b35a130c2a52cc7e41a69b  feeds/vendors/fortigate/lite-365d/ipv4-001.txt
 4d288ce5b4ae1693216c813fa48b6fa4ef0eae9e1cb88cbea9a4a09a17d8c237  feeds/vendors/fortigate/lite-90d/domains-001.txt
 87e58314eb82687cc47512431c8a39955566b317594869930c68bc067b766204  feeds/vendors/fortigate/lite-90d/ipv4-001.txt
@@ -79,7 +79,7 @@ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  feeds/vendors/
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  feeds/vendors/paloalto/full/ipv6-cidr-001.txt
 39f09372acba1d44f631aa508e0c25760dc2171bbeee82d7f7b1dd7894105981  feeds/vendors/paloalto/lite-180d/domains-001.txt
 2fe5f02fe6acd7a066bb79c8737023d281c85fb756c8dbe11d882ec254cd055d  feeds/vendors/paloalto/lite-180d/ipv4-001.txt
-b5bdd14cc2f57fb2438fb98b18c45c5970d38a091b7b05da666dfdc8131f1cdc  feeds/vendors/paloalto/lite-365d/domains-001.txt
+36bffa50a8d1e3779d58081400e8dbf4aa3c2598a0f96bd5ed780cb21c17f701  feeds/vendors/paloalto/lite-365d/domains-001.txt
 5f7d6ae87c1f0d09f809b6eaddf3f99f90fb3daf13b35a130c2a52cc7e41a69b  feeds/vendors/paloalto/lite-365d/ipv4-001.txt
 4d288ce5b4ae1693216c813fa48b6fa4ef0eae9e1cb88cbea9a4a09a17d8c237  feeds/vendors/paloalto/lite-90d/domains-001.txt
 87e58314eb82687cc47512431c8a39955566b317594869930c68bc067b766204  feeds/vendors/paloalto/lite-90d/ipv4-001.txt
@@ -92,7 +92,7 @@ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  feeds/vendors/
 87e58314eb82687cc47512431c8a39955566b317594869930c68bc067b766204  feeds/vendors/pfsense/lite-90d/ipv4-001.txt
 406c7a66f27a702a4429df4ffd3400ff4ba3148102c3ed7781a29722fb24fae6  feeds/vendors/pihole/full/domains-001.txt
 39f09372acba1d44f631aa508e0c25760dc2171bbeee82d7f7b1dd7894105981  feeds/vendors/pihole/lite-180d/domains-001.txt
-b5bdd14cc2f57fb2438fb98b18c45c5970d38a091b7b05da666dfdc8131f1cdc  feeds/vendors/pihole/lite-365d/domains-001.txt
+36bffa50a8d1e3779d58081400e8dbf4aa3c2598a0f96bd5ed780cb21c17f701  feeds/vendors/pihole/lite-365d/domains-001.txt
 4d288ce5b4ae1693216c813fa48b6fa4ef0eae9e1cb88cbea9a4a09a17d8c237  feeds/vendors/pihole/lite-90d/domains-001.txt
 f538257de93aa60c8ab7c748909dd5d7cd1823d4e3222c5ca6290c7f1f9f0d51  feeds/vendors/sophos/full/domains-001.txt
 2221fd0d1f6b9bddd51fb20e9ba549525593fecdaa1241cd1a4cd69102676d86  feeds/vendors/sophos/full/domains-002.txt
@@ -108,8 +108,8 @@ a7b9aac938ac1e7a8e486b07af001c72c89fb248012d5a70dc88417b68b0f126  feeds/vendors/
 395b468aa25f8b25bb3da50a4c219bdbbc6b1c188e22c34cdaa1f5fb0ba01835  feeds/vendors/sophos/full/urls-001.txt
 39f09372acba1d44f631aa508e0c25760dc2171bbeee82d7f7b1dd7894105981  feeds/vendors/sophos/lite-180d/domains-001.txt
 2fe5f02fe6acd7a066bb79c8737023d281c85fb756c8dbe11d882ec254cd055d  feeds/vendors/sophos/lite-180d/ipv4-001.txt
-dd605c4c689a018a2bae053d0db74fa3e24e016b208201030fded457aecfe1ba  feeds/vendors/sophos/lite-365d/domains-001.txt
-31d6f182d4321dfc51eb1ac32b58544097d9b85564ba742ca79b51cd95f967e5  feeds/vendors/sophos/lite-365d/domains-002.txt
+7ba650c08b084d3eea1cc67bd3c1c2a3184a91e27f5fecdd052e023e6ebd15b1  feeds/vendors/sophos/lite-365d/domains-001.txt
+4f416a14273edd0111d9f93f7f0260acee302b7aee6b2773b6b7287a597d3854  feeds/vendors/sophos/lite-365d/domains-002.txt
 5f7d6ae87c1f0d09f809b6eaddf3f99f90fb3daf13b35a130c2a52cc7e41a69b  feeds/vendors/sophos/lite-365d/ipv4-001.txt
 4d288ce5b4ae1693216c813fa48b6fa4ef0eae9e1cb88cbea9a4a09a17d8c237  feeds/vendors/sophos/lite-90d/domains-001.txt
 87e58314eb82687cc47512431c8a39955566b317594869930c68bc067b766204  feeds/vendors/sophos/lite-90d/ipv4-001.txt
