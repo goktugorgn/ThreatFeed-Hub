@@ -5290,6 +5290,7 @@ xfuaxlw4-afs.icu
 52213212254122455122455224590.xyz
 52213212254122455122455224591.xyz
 52213212254122455122455224592.xyz
+52213212254122455122455224593.xyz
 52235236fsd523.click
 52308235fdhj235.click
 5234183747924819.duckdns.org
@@ -6700,7 +6701,6 @@ ankarapulse.cyou
 ankarasummit.com
 ankarasummit.ph
 ankaravezne.com
-ankarazirvesi.org
 anket.mku-edu.com
 ankleblanketcandle.com
 ankrltsasrabeklemeden.com
@@ -6873,7 +6873,6 @@ aracccimmuayyenee.com
 aracciiimmuayyyenedede.com
 araccimmuayenen.xyz
 araccimmuayeyen.com
-araccmuayene-tuvturk-randvu.web.app
 aracetketbakyuklmye.web.app
 aracgo.net
 aracim360-etiketbakiyldolum.web.app
@@ -7930,6 +7929,7 @@ basvurrrkmpnyaaprsmynn12371237.online
 basvurrrprsmynnkmpnyaa94823482.online
 basvurrrrkmpnyaasnfrslatttr.info
 basvurrvn.sbs
+basvursbz.sbs
 basvursendmn.sbs
 basvursendr.sbs
 basvursendsmr.sbs
@@ -12706,6 +12706,7 @@ flemmrktm.click
 flemrktmhm.click
 fleokncast.gleeze.com
 flerdensewxede.duckdns.org
+flexi.my-homeip.de
 flibberjibby.com
 flibot.org
 fliboty.cfd
@@ -18618,6 +18619,7 @@ loadwatchdpd.ink
 loadwatcherdpd.ink
 loayrexdru.sbs
 loayrexdru.top
+locachecker.online
 locachecker.site
 localcito.com
 location-findmydevice.info
@@ -20632,7 +20634,6 @@ natoankarazirvesi.com
 natoankarazirvesi.ph
 natocyber.com
 natopress.org
-natosummit.org
 natosummitankara.com
 natosummitankara.com.tr
 natosummitankara.org
@@ -21592,6 +21593,7 @@ online-sepetin-siparis-35.sbs
 online-sepetin-siparis-45.sbs
 online-sepetin-siparis-55.sbs
 online-sepetin-siparis-65.sbs
+online-sepetiniz-guvende-15.sbs
 online-shoptrx.online
 online-siparis-mobilde-tr.online
 online-siparis-ver-101-tr-mobil.duckdns.org
@@ -25153,6 +25155,7 @@ sharepoint.nngresearch.net
 sharkninija.com
 sharkturkiye.com
 shb-guvenlimuhasebeodemesi.duckdns.org
+shbguvenlikaskobilgilendirme.duckdns.org
 shdvdd.com
 she-g8f.pages.dev
 shifts.icu
@@ -27051,6 +27054,7 @@ tkoopmeygun.duckdns.org
 tkoopmrkmartn.duckdns.org
 tkoopngo.com.tr
 tkoopt.duckdns.org
+tkopgnlermey.duckdns.org
 tkopgunlermey.duckdns.org
 tkrbkupasionline.com
 tkrbonline.com
@@ -28718,7 +28722,6 @@ waybilltrack.xyz
 waysmakeyourlifebetter.com
 wbdssologin.app
 wbnsn-tapurandvusun.info
-wbnsn-tapurandvusun.net
 wbnsn-tapurandvusun.online
 wdyenisafakvm.com
 wealthlift.click
