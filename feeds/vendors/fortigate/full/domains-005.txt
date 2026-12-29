@@ -1,3 +1,11 @@
+sokmarketkapinda.duckdns.org
+sokmarketkapinda1.duckdns.org
+sokmarketkapinda10.duckdns.org
+sokmarketkapinda11.duckdns.org
+sokmarketkapinda12.duckdns.org
+sokmarketkapinda13.duckdns.org
+sokmarketkapinda14.duckdns.org
+sokmarketkapinda15.duckdns.org
 sokmarketkapinda16.duckdns.org
 sokmarketkapinda17.duckdns.org
 sokmarketkapinda18.duckdns.org
@@ -11545,6 +11553,7 @@ tarmkopds.sells-it.net
 tarmkoperatif.blogdns.com
 tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
+tarmkopmarksgruysgly.is-saved.org
 tarmkopmarksgruyyu.hobby-site.org
 tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
@@ -21595,6 +21604,7 @@ tr-odeme-ilanlar.com
 tr-odeme-onay.online
 tr-odeme-online.sa.com
 tr-odeme-servislerim.com
+tr-odeme.com
 tr-odeme.online
 tr-odeme.sa.com
 tr-odemeadimi.com
