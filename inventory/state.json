@@ -1,7 +1,7 @@
 {
-  "attempted": "2026-12-29T22:31:40.633087+00:00",
-  "delta": "2026-12-29T22:31:40.633087+00:00",
-  "duration": 36.344,
+  "attempted": "2026-12-29T23:31:35.638688+00:00",
+  "delta": "2026-12-29T23:31:35.638688+00:00",
+  "duration": 35.491,
   "full": "2026-12-29T19:31:35.988934+00:00",
   "hashes": {
     "feeds/all.txt": "8a718c4cbdfc77191e3597b5d598555afb57ae00d3d2f8dd68b6a8c8f23d1343",
@@ -53,9 +53,9 @@
     "feeds/url-hosts.txt": "cb8dd5d8432953738127210fe504a73d1ae46cef6720e5026044b3c66b8fcbe9",
     "feeds/urls.txt": "de73cd640f71afdc34b6ff03e41192e0bcc4642829ddfbc9d119b5838d0cc703",
     "feeds/vendors/adguard/full/domains-001.txt": "a63e50781619949115bd7c15695f8b8f5d1a2b86e3b95317f57ea1fafbfc8c2e",
-    "feeds/vendors/adguard/lite-180d/domains-001.txt": "dc135ccd0c44aea4925fa111fdbc20cd9fb7678695aff2ebe178b1852698301b",
-    "feeds/vendors/adguard/lite-365d/domains-001.txt": "4a2b836cd4a6c0d9251d281982b6a24917ae121161efc721178e74829b412364",
-    "feeds/vendors/adguard/lite-90d/domains-001.txt": "a5748282adf2931fb7ffbeb8ffcbe79e91518ff161a46f5f21591b617681d16e",
+    "feeds/vendors/adguard/lite-180d/domains-001.txt": "da5531f051462bd2068c7db4b7cb602aa645a023a88007e067cd7196dde28459",
+    "feeds/vendors/adguard/lite-365d/domains-001.txt": "bb1be0e72c28889bb56ad7584706efb6beb8939b6b752bb806efe2fd58e911cb",
+    "feeds/vendors/adguard/lite-90d/domains-001.txt": "bac543db03a119143b60cac5e269ecf89c0eea260ec2d8f49bfa1af8a3373f20",
     "feeds/vendors/fortigate/full/domains-001.txt": "bb74ed7d28f1605ba07f638d6691fe4ff28a0e693b88a42a186e8f99b8dfd276",
     "feeds/vendors/fortigate/full/domains-002.txt": "253c22ce210fa60ec817530d4d5e5a2920ed7808f918de2a0540febb79ba39c3",
     "feeds/vendors/fortigate/full/domains-003.txt": "7732fd649bf5e505103deb87f841984defa3d7c7e71136f01bdd5e96efd682b6",
@@ -63,11 +63,11 @@
     "feeds/vendors/fortigate/full/domains-005.txt": "5603d6776baa559b8acd45ace33908ed64d0de7abc97c08fcccfa59ab7c3976e",
     "feeds/vendors/fortigate/full/ipv4-001.txt": "276d39082f35348ec8cada2ac31623b4936263b8656ac08d339dc06b27785b13",
     "feeds/vendors/fortigate/full/ipv6-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "feeds/vendors/fortigate/lite-180d/domains-001.txt": "dc135ccd0c44aea4925fa111fdbc20cd9fb7678695aff2ebe178b1852698301b",
+    "feeds/vendors/fortigate/lite-180d/domains-001.txt": "da5531f051462bd2068c7db4b7cb602aa645a023a88007e067cd7196dde28459",
     "feeds/vendors/fortigate/lite-180d/ipv4-001.txt": "eb23ffd73fb3a6e8609795f9bca38719e6ac7feacf90bb7a256ed2bd1dd5070a",
-    "feeds/vendors/fortigate/lite-365d/domains-001.txt": "4a2b836cd4a6c0d9251d281982b6a24917ae121161efc721178e74829b412364",
+    "feeds/vendors/fortigate/lite-365d/domains-001.txt": "bb1be0e72c28889bb56ad7584706efb6beb8939b6b752bb806efe2fd58e911cb",
     "feeds/vendors/fortigate/lite-365d/ipv4-001.txt": "0c7e395bde170f09898524631bb19d6dd5efe1e494e0fdc04191468ef92ddb2b",
-    "feeds/vendors/fortigate/lite-90d/domains-001.txt": "a5748282adf2931fb7ffbeb8ffcbe79e91518ff161a46f5f21591b617681d16e",
+    "feeds/vendors/fortigate/lite-90d/domains-001.txt": "bac543db03a119143b60cac5e269ecf89c0eea260ec2d8f49bfa1af8a3373f20",
     "feeds/vendors/fortigate/lite-90d/ipv4-001.txt": "c9310cd9cfda0bbc2ab7d31fca993248012c4cdf5ca6aa7d094fd89405cd6b9b",
     "feeds/vendors/opnsense/full/ipv4-001.txt": "276d39082f35348ec8cada2ac31623b4936263b8656ac08d339dc06b27785b13",
     "feeds/vendors/opnsense/full/ipv6-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -83,11 +83,11 @@
     "feeds/vendors/paloalto/full/ipv4-cidr-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "feeds/vendors/paloalto/full/ipv6-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "feeds/vendors/paloalto/full/ipv6-cidr-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "feeds/vendors/paloalto/lite-180d/domains-001.txt": "dc135ccd0c44aea4925fa111fdbc20cd9fb7678695aff2ebe178b1852698301b",
+    "feeds/vendors/paloalto/lite-180d/domains-001.txt": "da5531f051462bd2068c7db4b7cb602aa645a023a88007e067cd7196dde28459",
     "feeds/vendors/paloalto/lite-180d/ipv4-001.txt": "eb23ffd73fb3a6e8609795f9bca38719e6ac7feacf90bb7a256ed2bd1dd5070a",
-    "feeds/vendors/paloalto/lite-365d/domains-001.txt": "4a2b836cd4a6c0d9251d281982b6a24917ae121161efc721178e74829b412364",
+    "feeds/vendors/paloalto/lite-365d/domains-001.txt": "bb1be0e72c28889bb56ad7584706efb6beb8939b6b752bb806efe2fd58e911cb",
     "feeds/vendors/paloalto/lite-365d/ipv4-001.txt": "0c7e395bde170f09898524631bb19d6dd5efe1e494e0fdc04191468ef92ddb2b",
-    "feeds/vendors/paloalto/lite-90d/domains-001.txt": "a5748282adf2931fb7ffbeb8ffcbe79e91518ff161a46f5f21591b617681d16e",
+    "feeds/vendors/paloalto/lite-90d/domains-001.txt": "bac543db03a119143b60cac5e269ecf89c0eea260ec2d8f49bfa1af8a3373f20",
     "feeds/vendors/paloalto/lite-90d/ipv4-001.txt": "c9310cd9cfda0bbc2ab7d31fca993248012c4cdf5ca6aa7d094fd89405cd6b9b",
     "feeds/vendors/pfsense/full/ipv4-001.txt": "276d39082f35348ec8cada2ac31623b4936263b8656ac08d339dc06b27785b13",
     "feeds/vendors/pfsense/full/ipv4-cidr-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -97,9 +97,9 @@
     "feeds/vendors/pfsense/lite-365d/ipv4-001.txt": "0c7e395bde170f09898524631bb19d6dd5efe1e494e0fdc04191468ef92ddb2b",
     "feeds/vendors/pfsense/lite-90d/ipv4-001.txt": "c9310cd9cfda0bbc2ab7d31fca993248012c4cdf5ca6aa7d094fd89405cd6b9b",
     "feeds/vendors/pihole/full/domains-001.txt": "a63e50781619949115bd7c15695f8b8f5d1a2b86e3b95317f57ea1fafbfc8c2e",
-    "feeds/vendors/pihole/lite-180d/domains-001.txt": "dc135ccd0c44aea4925fa111fdbc20cd9fb7678695aff2ebe178b1852698301b",
-    "feeds/vendors/pihole/lite-365d/domains-001.txt": "4a2b836cd4a6c0d9251d281982b6a24917ae121161efc721178e74829b412364",
-    "feeds/vendors/pihole/lite-90d/domains-001.txt": "a5748282adf2931fb7ffbeb8ffcbe79e91518ff161a46f5f21591b617681d16e",
+    "feeds/vendors/pihole/lite-180d/domains-001.txt": "da5531f051462bd2068c7db4b7cb602aa645a023a88007e067cd7196dde28459",
+    "feeds/vendors/pihole/lite-365d/domains-001.txt": "bb1be0e72c28889bb56ad7584706efb6beb8939b6b752bb806efe2fd58e911cb",
+    "feeds/vendors/pihole/lite-90d/domains-001.txt": "bac543db03a119143b60cac5e269ecf89c0eea260ec2d8f49bfa1af8a3373f20",
     "feeds/vendors/sophos/full/domains-001.txt": "e800879393885ec86daf2406d4085ff2aab187e4954e7b2bea3642413523fd72",
     "feeds/vendors/sophos/full/domains-002.txt": "29d2ccd16e86d40b00f73c9692d56a0f86070156a4d658620996d3cef35676aa",
     "feeds/vendors/sophos/full/domains-003.txt": "2f7a12199bdf6187a6b534f43c8ccf7e33d03e8d29d80be738a25829917c43d4",
@@ -112,12 +112,12 @@
     "feeds/vendors/sophos/full/domains-010.txt": "e26e1673b0b438324f06a2a2e13eadc9896d8c70645c6d160b60bb1f5d3d55be",
     "feeds/vendors/sophos/full/ipv4-001.txt": "276d39082f35348ec8cada2ac31623b4936263b8656ac08d339dc06b27785b13",
     "feeds/vendors/sophos/full/urls-001.txt": "395b468aa25f8b25bb3da50a4c219bdbbc6b1c188e22c34cdaa1f5fb0ba01835",
-    "feeds/vendors/sophos/lite-180d/domains-001.txt": "dc135ccd0c44aea4925fa111fdbc20cd9fb7678695aff2ebe178b1852698301b",
+    "feeds/vendors/sophos/lite-180d/domains-001.txt": "da5531f051462bd2068c7db4b7cb602aa645a023a88007e067cd7196dde28459",
     "feeds/vendors/sophos/lite-180d/ipv4-001.txt": "eb23ffd73fb3a6e8609795f9bca38719e6ac7feacf90bb7a256ed2bd1dd5070a",
-    "feeds/vendors/sophos/lite-365d/domains-001.txt": "3ef3f63abab14be65fce079821d1c8ca658ba3948c97341f2b4ba01288a3098f",
-    "feeds/vendors/sophos/lite-365d/domains-002.txt": "9b770c61f19be9cb3468abbccee1020aab3c198713c17858f231d70e42b2a309",
+    "feeds/vendors/sophos/lite-365d/domains-001.txt": "9dd2aa06ce0420aad47c42a5fb70856f8bf0e8671d5dd8b71f00904bfa538c4f",
+    "feeds/vendors/sophos/lite-365d/domains-002.txt": "f5207835dbc8935c7793f1e6d2bb7644cb2cbb7ced18c47a32c08d4d178e39dd",
     "feeds/vendors/sophos/lite-365d/ipv4-001.txt": "0c7e395bde170f09898524631bb19d6dd5efe1e494e0fdc04191468ef92ddb2b",
-    "feeds/vendors/sophos/lite-90d/domains-001.txt": "a5748282adf2931fb7ffbeb8ffcbe79e91518ff161a46f5f21591b617681d16e",
+    "feeds/vendors/sophos/lite-90d/domains-001.txt": "bac543db03a119143b60cac5e269ecf89c0eea260ec2d8f49bfa1af8a3373f20",
     "feeds/vendors/sophos/lite-90d/ipv4-001.txt": "c9310cd9cfda0bbc2ab7d31fca993248012c4cdf5ca6aa7d094fd89405cd6b9b",
     "feeds/vendors/watchguard/full/ipv4-001.txt": "276d39082f35348ec8cada2ac31623b4936263b8656ac08d339dc06b27785b13",
     "feeds/vendors/watchguard/full/ipv4-cidr-001.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -2176,15 +2176,22 @@
       "duration": 36.344,
       "removed": 0,
       "total": 514774
+    },
+    {
+      "added": 0,
+      "at": "2026-12-29T23:31:35.638688+00:00",
+      "duration": 35.491,
+      "removed": 0,
+      "total": 514774
     }
   ],
   "include_url_hosts": false,
   "mode": "delta",
-  "revision": "bab45ea9439148fdac3d7e55ed01d572",
+  "revision": "61cb99b0e7144eb18b39210471ab5f21",
   "schema": 1,
   "sources": {
     "sgb": {
-      "delta": "2026-12-29T22:31:40.633087+00:00",
+      "delta": "2026-12-29T23:31:35.638688+00:00",
       "downloaded": 198,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-29T19:31:35.988934+00:00",
@@ -2194,11 +2201,11 @@
       "status": "healthy",
       "total": 514815,
       "valid": 198,
-      "watermark": "2026-12-29T22:31:40.633087+00:00"
+      "watermark": "2026-12-29T23:31:35.638688+00:00"
     }
   },
   "statistics": {
-    "added": 2,
+    "added": 0,
     "categories": {
       "c2": 58067,
       "cyber-attack": 1517,
@@ -2220,7 +2227,7 @@
     "modified": 0,
     "published": 514774,
     "removed": 0,
-    "revision": "bab45ea9439148fdac3d7e55ed01d572",
+    "revision": "61cb99b0e7144eb18b39210471ab5f21",
     "total": 514774,
     "types": {
       "domain": 488206,
@@ -2228,5 +2235,5 @@
       "url": 6927
     }
   },
-  "successful": "2026-12-29T22:31:40.633087+00:00"
+  "successful": "2026-12-29T23:31:35.638688+00:00"
 }
