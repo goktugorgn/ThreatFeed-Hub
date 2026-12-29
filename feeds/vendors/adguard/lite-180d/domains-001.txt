@@ -7467,7 +7467,6 @@ autodiscover.1254598989899893.duckdns.org
 autodiscover.1254598989899894.duckdns.org
 autodiscover.862413415907186110.duckdns.org
 autodiscover.basvurumonayysizhesapsorugulama.duckdns.org
-autodovidka.vip
 autogoarackiralama.com
 autopilotatt.com
 autoselectzone.com
@@ -10942,6 +10941,7 @@ eaveac.giize.com
 eavukatdava.com
 eavukatgib.com
 eazyrentcar.com
+eba-auth.pages.dev
 ebagiris.com
 ebagiris.net
 ebamebi.com
@@ -26100,7 +26100,6 @@ strategiefeim.online
 stratuscore.live
 stream.evsahibibasvuru.com
 streamforgeonline.co
-streamnf.live
 streepinoks.world
 strong-taiyaki-b6233a.netlify.app
 studio.evsahibibasvuru.com
