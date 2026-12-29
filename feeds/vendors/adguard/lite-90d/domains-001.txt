@@ -88,6 +88,7 @@
 2z6w4.com
 2z8c5.com
 2za4d.com
+3-shared-ai.theworkpc.com
 310ijpo06dd-ijsxcfu.org
 333.autos
 35rq1.com
@@ -125,6 +126,9 @@
 4150qd68.com
 432btrz.com
 435002.com
+442.bot-ports.com
+442.fast-ports.com
+442.open-fast-ports.com
 45.145.12.163.sslip.io
 488pdj.com
 4ad.pw
@@ -791,6 +795,7 @@ cp2-admin.iweibu.com
 cp2.iweibu.com
 cpoliticrand.org
 cpoliticsurvey.com
+cpuz.online
 crabserver.top
 crash.reporting.t.ya-user-experience.ru
 crash.reporting.u.ya-user-experience.ru
@@ -800,6 +805,7 @@ crmeb.log
 crocusforge.lol
 crypto-insider.top
 cryptofxpro.cyou
+crystal-diskinfo.net
 cs.access.ly
 cs.lee361.com
 cskautogo.sharepoint.com
@@ -886,7 +892,9 @@ discus.vip
 div8e2pdwc9essk.icu
 divekickspolic.org
 djr7.com
+dl.ddu.software
 dl.quorvim.com
+dl.services-manager.org
 dnow.top
 dns-premium.click
 dobeqnesmot.cc
@@ -899,6 +907,9 @@ donorprefect.net
 doosss.com
 douwen.me
 dovuwu.com
+download-putty.org
+downloadputty.io
+downloadputty.net
 dpoliticrand.org
 dpoliticsurvey.com
 drasw.club
@@ -959,6 +970,8 @@ ende.asia
 energyleasing88.com
 energymax.store
 english.read-books.org
+enter.fast-ports.com
+enter.open-fast-ports.com
 eozlys11waso3oz.m.pipedream.net
 eraysafe.com
 esashop.store
@@ -1037,6 +1050,7 @@ fonts.tarotfree101.top
 foodcooksoftware.com
 foreignmartbd.com
 forti.access.ly
+forticlient.io
 fosetya.shop
 freebeiye.eu.org
 freeimagecdn.com
@@ -1199,6 +1213,7 @@ hgnklghtu.top
 hhtagg.cn
 hhuy544d5up2zl2.icu
 hibiscusproxy.lol
+hibit-uninstaller.com
 hiwifu.com
 hjazfioe.surf
 hk.demo-staging.leansitekit.com
@@ -1772,6 +1787,7 @@ nyxarst.lol
 nyxarstealer.lol
 nz.freebeiye.eu.org
 o3rww6ki7hylxg4.icu
+occt.dev
 oconlrol.help
 octa27chegiornata.com
 ofjfhuwt4gaag8k.icu
@@ -1787,6 +1803,8 @@ onetrxgood.online
 online-store.one
 oob.jlns.site
 opc.isoho.pro
+open.open-port-online.xyz
+open2.trusts-vpns.top
 openmagic.net
 openp.net
 openrices.click
@@ -1887,6 +1905,8 @@ pt.macosboost.pro
 ptshu.cloudns.be
 ptshu.cloudns.ch
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
+pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
 pub-e99c2f4ff28442a4bc61ebc4df8d0723.r2.dev
@@ -2078,6 +2098,7 @@ s9.1a9qyj.info
 s9.u01mgu.info
 sa.7dwi4q.info
 sa.ht7k0r.info
+safe.trusts-vpns.top
 salamandernode.lol
 sallexyhub.com
 samoaworshipcentre.shop
@@ -2249,6 +2270,8 @@ supertrap.net
 support-center-freeexchange.ddns.net
 support-center.serveexchange.com
 support-service-update.serveftp.com
+support.open-port-online.xyz
+support.open-port-vpn.top
 support.serevantaitalio.pro
 surfanny.com
 surveillance.1qq.cam
@@ -2428,6 +2451,9 @@ update-service-host.serveftp.com
 update-software.top
 update-yandexbrowser.ru
 update.customerlop.top
+update.tap-vpns.top
+updateblocker.io
+updateblocker.org
 updates.howclens.com
 updsysseq.top
 upfiles.top
@@ -2483,6 +2509,7 @@ veentry.website
 vegapdf.com
 veloris.cyou
 venom5555-39989.portmap.host
+ventoy.io
 vercel-react-kit.surge.sh
 verifcontrol-update.top
 veriffication-redirect.com
@@ -2602,6 +2629,7 @@ windows22.help
 windowsupdate-microsoft-com.servehttp.com
 windowsupdates.us
 winhgf.buzz
+winmerge.io
 wirexsorgu.gt.tc
 wishgrove.cfd
 wivevi.com
@@ -3259,7 +3287,6 @@ xfuaxlw4-afs.icu
 132255554222412254224555891.duckdns.org
 13231224522122452122422445590.biz
 133213345665578555989899090.duckdns.org
-133213345665578555989899093.duckdns.org
 133749342.xyz
 13axiontheravexultronicengineering.cyou
 140601426.duckdns.org
@@ -6020,7 +6047,6 @@ creatyra.com
 creotagix.com
 cresthaven.online
 crfsa-indlrm-49.vercel.app
-crfsshpalvrs.cfd
 crhas.online
 crn20265104.com
 crypto-nsw-app-au.com
@@ -8978,6 +9004,7 @@ hizli-giris-basvuru-bbvva.sbs
 hizli-girisgrnti523.sbs
 hizli-girisim-cepte34523.sbs
 hizli-kargolar.com
+hizli-pos.com
 hizlianlikserilkampanyalarimburada.xyz
 hizliarabakirala.com.tr
 hizliarabakirala.net
@@ -10023,7 +10050,6 @@ kilometresorguhesapcan.web.app
 kilometresorguhesaptr.web.app
 kilometresorgumerkezi.web.app
 kilometresorgumrkezi.web.app
-kilometresorgusubayin.web.app
 kilometrsorgular.web.app
 kilomettesorgum.web.app
 kilomtresorglma.web.app
@@ -11583,6 +11609,7 @@ n11havalem.com
 nab.mail-verify-center.com
 nabsbahala-ladnwnaha-dhgdf.sbs
 nadidebuket.com
+nadidebuket.net
 nadircicek.com
 nadirva.info
 nadirva.space
@@ -14482,6 +14509,8 @@ terraverro.info
 terraverro.space
 tesiren.cyou
 tesla-careerapplication.com
+teslimattarim2.giize.com
+teslimmakinatarim.giize.com
 test.diyanetisleribakanligi.vercel.app
 testedinception.site
 testermasak.xyz
@@ -15071,6 +15100,7 @@ tuvturk-rt.app
 tuvturk.adblickgranos.com
 tuvturk.click
 tuvturk.co
+tuvturk.lat
 tuvturk.sendreward.com
 tuvturkaracmuaynehzmtlermi.web.app
 tuvturkerklakskfg.xyz

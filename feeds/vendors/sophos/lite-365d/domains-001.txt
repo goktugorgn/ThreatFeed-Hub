@@ -201,6 +201,7 @@ gameingarea.com
 2z6w4.com
 2z8c5.com
 2za4d.com
+3-shared-ai.theworkpc.com
 310ijpo06dd-ijsxcfu.org
 31d58c226fc5a0aa976e13ca9ecebcc8.com
 333.autos
@@ -248,6 +249,9 @@ gameingarea.com
 4150qd68.com
 432btrz.com
 435002.com
+442.bot-ports.com
+442.fast-ports.com
+442.open-fast-ports.com
 442fe7151fb1e9b5.com
 45.145.12.163.sslip.io
 488pdj.com
@@ -1647,6 +1651,7 @@ cp2.iweibu.com
 cpoliticrand.org
 cpoliticsurvey.com
 cpppemwjewjoiwejow.sale
+cpuz.online
 crabserver.top
 crahdhduf.com
 crash.reporting.t.ya-user-experience.ru
@@ -1684,6 +1689,7 @@ cryptomeshforge8.lol
 cryptomeshforge9.lol
 cryptopricebadgequickglance.pro
 cryptoratesfiatconverter.pro
+crystal-diskinfo.net
 crystaldisk24.ru
 crystalpdf.com
 crystalxrat.top
@@ -1892,7 +1898,9 @@ div8e2pdwc9essk.icu
 divekickspolic.org
 diytab.com
 djr7.com
+dl.ddu.software
 dl.quorvim.com
+dl.services-manager.org
 dl.wel1.ru
 dlderi.com
 dllpgd.click
@@ -1949,10 +1957,13 @@ dowlfles.online
 downlf.online
 downlfl.online
 download-file.today
+download-putty.org
 download-version.1-5-8.com
 download.get-version.com
 download.newupdate.app
 download.totpro.app
+downloadputty.io
+downloadputty.net
 downpro.net
 dpoliticrand.org
 dpoliticsurvey.com
@@ -2086,6 +2097,8 @@ enhanceblabber.cc
 enjoy-free-blue-badge.vercel.app
 enroll-reward.netlify.app
 enslaveculprit.digital
+enter.fast-ports.com
+enter.open-fast-ports.com
 entrnow.com
 entruhub.com
 env-check.daemontools.cc
@@ -2307,6 +2320,7 @@ forget-canal-chancellor-mas.trycloudflare.com
 form-apply-here-meta.vercel.app
 formatf.ru
 forti.access.ly
+forticlient.io
 fosetya.shop
 foto3969.link
 founiodrai.digital
@@ -2703,6 +2717,7 @@ hgnklghtu.top
 hhtagg.cn
 hhuy544d5up2zl2.icu
 hibiscusproxy.lol
+hibit-uninstaller.com
 highfleetenterprise.com
 highrisecarriers.shop
 hightkdhe.store
@@ -4006,6 +4021,7 @@ oakenfjrod.ru
 oaklandwaterdamage.com
 oakwusya.love
 ocam-pc.com.cn
+occt.dev
 occupy-blushi.sbs
 oconlrol.help
 ocr.opusaccel.top
@@ -4072,6 +4088,8 @@ oob.jlns.site
 oop.uuokxx.com
 oopae.icu
 opc.isoho.pro
+open.open-port-online.xyz
+open2.trusts-vpns.top
 openanyworddocument.com
 openclawcli.vercel.app
 openmagic.net
@@ -4453,7 +4471,9 @@ pub-45c2577dbd174292a02137c18e7b1b5a.r2.dev
 pub-4ed7b8ecee744dea930d74ba4ac74285.r2.dev
 pub-575e7adf57f741ba8ce32bfe83a1e7f4.r2.dev
 pub-620528e2dc874e16937673265aa23d39.r2.dev
+pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
 pub-9682d5896df841679c5a17eb41273f89.r2.dev
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev
 pub-b7ce0512b9744e2db68f993e355a03f9.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 pub-e3fe7db48d6c471d97997e022528a52f.r2.dev
@@ -4845,6 +4865,7 @@ sadliu.com
 saf3asg.giize.com
 safe-accepted-salem-early.trycloudflare.com
 safe-picvault.info
+safe.trusts-vpns.top
 safedatabox.net
 safedoc-storage.info
 safedoc-vault.info
@@ -5273,6 +5294,8 @@ support-center.serveexchange.com
 support-onion.club
 support-service-update.serveftp.com
 support-zoom.us
+support.open-port-online.xyz
+support.open-port-vpn.top
 support.serevantaitalio.pro
 supportzm.com
 surfanny.com
@@ -5722,8 +5745,11 @@ update.coinmarketsap.com
 update.customerlop.top
 update.kaspersky.icu
 update.stuseamandesilt.org
+update.tap-vpns.top
 update.update-fall.com
 updatebeacon.duckdns.org
+updateblocker.io
+updateblocker.org
 updatefile-cf.dgital
 updatefile-cf.top
 updatefilescf.top
@@ -5857,6 +5883,7 @@ velodium.latrpcsecnoweb.pro
 veloris.cyou
 venom5555-39989.portmap.host
 ventagl.cyou
+ventoy.io
 vercel-react-kit.surge.sh
 verifcontrol-update.top
 veriffication-redirect.com
@@ -6134,6 +6161,7 @@ windwsecurity.run
 winedebt.info
 winfoss1.kozow.com
 winhgf.buzz
+winmerge.io
 winrar-tw.com
 winrar-x64.com
 winrar-zip.com
@@ -15994,7 +16022,6 @@ bufirstbirkeregelir.giize.com
 bufiyatakcmz.duckdns.org
 bufiyatkcmzkmpny.duckdns.org
 bufrscrfsa.cfd
-bufrskcrfsa.cfd
 bufrstllarkcdmzxynivrsion.sa.com
 bufrstlrkacmz.duckdns.org
 bufy-web-lyt.myonlineportal.ch
@@ -16360,7 +16387,6 @@ buyhatch.store
 buyhatch.xyz
 buyhujufede-readesede.lol
 buyilyenikampanyalarimizicinsonfirsat.sbs
-buykfrskcrfsa.cfd
 buylineat.com
 buynest.gifts
 buypeak.gifts
@@ -20178,7 +20204,6 @@ e-ilan-online-sepet.com
 e-ilan-online.com
 e-imza-filo.com
 e-imza-sozlesme.com
-e-imza.org.tr
 e-islemler-online-saglik.com
 e-islemler-online-sagliklar.com
 e-islemtuv.site
@@ -21373,7 +21398,6 @@ energyrecruitpro.pro
 enerjisauretim.evre.ai
 enervscler.com
 enervscler.net
-enfrskcrfsa.cfd
 enginehq.site
 enginehubs.site
 enginelabs.site
@@ -27764,7 +27788,6 @@ hemgends.duckdns.org
 hemislemnokta-sonuc.net
 hemmnislemnolnei.net
 hemnaisnltaas.net
-hemnalinrndvu.cfd
 hemnehemehsmsxmsm.cyou
 hemngvmhc.net
 hemngvnc.net
@@ -28569,6 +28592,7 @@ hizli-onay.cfd
 hizli-onay.click
 hizli-onay.sbs
 hizli-online-islemler.com
+hizli-pos.com
 hizli-pratik.click
 hizli-seri-entry-g.ink
 hizli-siparis-baglanti.com
@@ -34738,7 +34762,6 @@ kosgebdestekbasvuru.com
 kosgebdestekhizmetleri.com
 kosgebdestekk.click
 kosgebdestekleri.cfd
-kosgebform.click
 kosgebform.duckdns.org
 kosgebformu.click
 kosgebgirisimcionline.com
@@ -39436,6 +39459,7 @@ nabereebebegburdaherkes.pro
 nabsbahala-ladnwnaha-dhgdf.sbs
 nadafilo.com
 nadidebuket.com
+nadidebuket.net
 nadircicek.com
 nadirg.shop
 nadirgold.co
@@ -39916,7 +39940,6 @@ newwy3-dolores76.sbs
 newyearcleaning.one
 newyearsales.homes
 newyearscrfrgunleri.cfd
-newyearshappys.click
 newyearunveils.online
 nexafin.capital
 nexamodel.22web.org
@@ -40533,8 +40556,6 @@ nv4r8z1p6.lol
 nvashdashdhashd87sadasdnd2.click
 nvcsja.homes
 nvi-l.digital
-nvi-s.digital
-nvi-w.digital
 nvidia-aidat.netlify.app
 nvidia-destek.vercel.app
 nvidiapapara.com.ph
@@ -49977,24 +49998,3 @@ standardgoodevil.com
 standardroughmeant.digital
 standart-giris-ler.myonlineportal.ch
 stanley15.shop
-stanley20.shop
-stanleyaftercore.xyz
-stanleyafterrise.xyz
-stanleyafterzero.xyz
-stanleyatlas.xyz
-stanleyaurix.xyz
-stanleyaurora.xyz
-stanleyaviron.xyz
-stanleyazo.xyz
-stanleybaseline.xyz
-stanleycalyrex.xyz
-stanleycatalyst.xyz
-stanleyceltron.xyz
-stanleycordi.xyz
-stanleycosmos.xyz
-stanleycryonix.xyz
-stanleydarkflow.xyz
-stanleydraxen.xyz
-stanleyechanges.xyz
-stanleyechoes.xyz
-stanleyember.xyz
