@@ -1,7 +1,3 @@
-stanleydarkflow.xyz
-stanleydraxen.xyz
-stanleyechanges.xyz
-stanleyechoes.xyz
 stanleyember.xyz
 stanleyermemis.xyz
 stanleyermis.xyz
@@ -3190,7 +3186,6 @@ tr17-guncelsikaytler.sbs
 tr18-guncelsikaytler.sbs
 tr32432432535324324.duckdns.org
 tr3424354354354351.duckdns.org
-tr3bianse.com.tr
 tr42-guncelsikaytler.sbs
 tr44-guncelsikaytler.sbs
 tr45-guncelsikayetler.sbs
