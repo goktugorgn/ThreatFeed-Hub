@@ -1,11 +1,11 @@
 {
-  "added": 15,
+  "added": 9,
   "categories": {
     "c2": 58068,
     "cyber-attack": 1517,
     "financial-phishing": 262163,
-    "malware": 76354,
-    "phishing": 116667
+    "malware": 76355,
+    "phishing": 116675
   },
   "codes": {
     "BP": "financial-phishing",
@@ -17,14 +17,14 @@
     "PH": "phishing"
   },
   "filtered": 0,
-  "inventory": 514793,
+  "inventory": 514802,
   "modified": 0,
-  "published": 514752,
+  "published": 514761,
   "removed": 0,
-  "revision": "b55828c978804297836c0912cb77075c",
-  "total": 514752,
+  "revision": "3072db16185e42378f412f220cf78866",
+  "total": 514761,
   "types": {
-    "domain": 488184,
+    "domain": 488193,
     "ipv4": 19641,
     "url": 6927
   }
