@@ -10518,7 +10518,6 @@ dijitaletkinlik.online
 dijitalfast-hizal.duckdns.org
 dijitalfast-hizlikampanya.duckdns.org
 dijitalfast-kampanya.sbs
-dijitalform.sbs
 dijitalformgiris.sbs
 dijitalgeliridarebaskanligi.com
 dijitalgiris-bilginet.sbs
@@ -11757,7 +11756,6 @@ esube-teb-com-tr.my-homeip.de
 esube-teb-com-tr.myonlineportal.de
 esube-teb-online.my-homeip.de
 esube-teb.my-homeip.de
-esube-teraportfoy.com
 esube.cepteteb-online.com
 esube.fbreferans.com
 esube.fibvportfoy.com
@@ -12565,6 +12563,8 @@ fileonlinemagaza.b-cdn.net
 fileonlineteslimat.com
 filepazarison.giize.com
 fileperakendealisverismerkezi.cyou
+fileperakendeticaretmerkezimarket.cfd
+fileperakendeticaretmerkezimarket.shop
 filepremium24market.shop
 filesfunyunsd.giize.com
 filesiento.sbs
@@ -21668,6 +21668,7 @@ onliine-sbm.org
 online-7d4x-garantibbva.ro-actualizare.com
 online-alisveris-bugune-ozel-mobil.bilgilendirme101.site
 online-alisveris-cep-ozel-tr.101estra.site
+online-alisveris-cepte-mobil-tr.stores101.site
 online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-extra-bugune-ozel-tr.101bzza.site
 online-alisveris-extra-mobile-ozel-tr.432101.site
@@ -23645,7 +23646,6 @@ referansicbc.com
 referansin-foyatirim.com
 referansinfo.com
 referansinfoyatirim.com
-referansmenkuldeger.com
 referansonlinefba.com
 referansportal.app
 referansportal.online
@@ -28233,6 +28233,7 @@ ugrlusbesndyzbiz.cfd
 ugrlusbesndyzbiz.online
 ugrsbebirincisi.duckdns.org
 uguogashdashdhashd923asda.click
+ugur98nasz.duckdns.org
 ugurlusbsndeyz.duckdns.org
 ugyruzic.online
 uhggsdgdsggdgshdsgdsusd.site
@@ -28772,6 +28773,7 @@ vonexis-camp-pro-flrsat.com
 vonexis-camp-pro.com
 vonexiscamppro.com
 vorfy.org
+vortexrentacar.com
 vortexza.com
 vortody.cyou
 votenza.info
@@ -29786,7 +29788,6 @@ yatirim-hesabi-tr-10.online
 yatirim.finansmaninfo.biz
 yatirim.oykportfolio.com
 yatirim.oykportfolio.online
-yatirimci-merkezi.com
 yatirimci-merkezi.net
 yatirimfinans.com
 yatirimfinansman.pro
