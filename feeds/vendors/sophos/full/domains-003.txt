@@ -38674,6 +38674,7 @@ aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
 aktuelceple.info.tr
+aktuelceple.name.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -49997,4 +49998,3 @@ aviskurumsalfilo.com
 aviskurumsalfilo.net
 aviskurumsalfilokiralama.com
 aviskurumsalotokoc.com
-avisle-kirala.com

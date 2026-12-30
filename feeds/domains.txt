@@ -42884,6 +42884,7 @@ aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
 aktuelceple.info.tr
+aktuelceple.name.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -94981,6 +94982,7 @@ burada-nisan.biz.tr
 burada-nisan.com.tr
 burada-nisan.info.tr
 burada-nisan.net.tr
+burada-nisan.tv.tr
 burada-nisan.web.tr
 burada-olan-baska-yerde-yok.com
 burada-olmak-iyi-hissettirir.xyz
@@ -106578,6 +106580,7 @@ ciftciyedestek.xyz
 ciftciyeozelkampanyalar.click
 ciftciyeozelkampanyalarim.click
 ciftciyeyardimkampanyasi.com
+cifteyudum.loseyourip.com
 cifticiyedestek.com
 ciftlikdiyari.com
 ciftpay.tk
@@ -211678,6 +211681,7 @@ hemenotomotiv.com.tr
 hemenotomotivkirala.net
 hemenotorentacar.net
 hemenotorentacar.online
+hemenotorentacars.com
 hemenozelbasvurubinnce.tech
 hemenpaket.xyz
 hemenpaketyukle.com
@@ -321087,6 +321091,7 @@ online-mobil-aidat-iade-basvurusu-e-devlet-vatandas-2021.xyz
 online-mobil-aidat-iade-basvurusu-edevlet-2021.xyz
 online-mobil-alisveris-indirimli-101-mobil.linkpc.net
 online-mobil-alisveris-sadece-bugune-ozel-extra-tr.101pzla.site
+online-mobil-alisverise-ozel-tr.loroza121.site
 online-mobil-cep-tr.com
 online-mobil-egiris.ml
 online-mobil-egiris.tk
@@ -403919,6 +403924,7 @@ sz95sv2b.ru
 sza31.site
 szahibinden.com
 szanfr.top
+szbn.top
 szbnp.com
 szburada.shop
 szcebnvarknkmsealmsns.shop
@@ -426609,6 +426615,7 @@ ttkl.cc
 ttklscksclsc.net
 ttkoop.duckdns.org
 ttkoopklylrysnh.dyndns-web.com
+ttkoopklylrysnhlyesle.homeftp.org
 ttkoopklylrysnhlyl.selfip.org
 ttkpqa.buzz
 ttkslsckscscczx.net
@@ -437387,6 +437394,7 @@ uygunalisverlerler.rest
 uygunarabakirala.com.tr
 uygunarabakirala.net
 uygunarabakiralama.com.tr
+uygunaracfilo.com.tr
 uygunarackirala.com.tr
 uygunarackirala.net
 uygunarackirala.xyz
