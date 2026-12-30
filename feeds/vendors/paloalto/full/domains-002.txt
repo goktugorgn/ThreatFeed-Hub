@@ -38668,6 +38668,7 @@ aktuelcebindecom.com
 aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -50418,6 +50419,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -99996,5 +99998,3 @@ denizbankgiris.co.vu
 denizbankgiris.com
 denizbankgiris.epizy.com
 denizbankgiris.fr.gd
-denizbankgirisaktif.shop
-denizbankgirisbaglantisi.com

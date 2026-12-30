@@ -38668,6 +38668,7 @@ aktuelcebindecom.com
 aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -49997,4 +49998,3 @@ avislekirala.online
 avislekiralakapinagelsin.cf
 avislekiralakapinagelsin.gq
 avislekiralakapinagelsin.ml
-avislekiralik.online

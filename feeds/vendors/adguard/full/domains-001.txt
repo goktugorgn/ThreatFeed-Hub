@@ -138668,6 +138668,7 @@ aktuelcebindecom.com
 aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -150418,6 +150419,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -313512,6 +313514,7 @@ kocotofilo.net
 kocotokiralama.online
 kocotomobil.com
 kocotomonlineodeme.com
+kocotorentcars.com
 kocotorezervasyon.com
 kocotorezervasyon.net
 kocplatform-set.com
@@ -349083,6 +349086,7 @@ online-sepetin-siparis-65.sbs
 online-sepetin.com.tr
 online-sepetiniz-guvende-15.sbs
 online-sepetiniz-guvende-25.sbs
+online-sepetiniz-guvende-35.sbs
 online-sepette.com.tr
 online-septler-aktif.pro
 online-servis-iletisim.site
@@ -379304,6 +379308,7 @@ rndevunuhzlgerceklestrrrrrrr.net
 rndevunuzzslasdsddnsh.net
 rndevunvigovtr.blogspot.com
 rndevusorgunvi.net
+rndevutvturkk.com
 rndevuuhzmtleriim.com
 rndevuuhzmtlerim.com
 rndevuvar.net
@@ -384828,6 +384833,7 @@ sahibinden.ilan-tedarik.com
 sahibinden.ilan-ticaret.com.tr
 sahibinden.ilan-urun-ode.com.tr
 sahibinden.ilan-urun.com.tr
+sahibinden.ilan-webde.com
 sahibinden.ilan.com.co
 sahibinden.ilan.com.de
 sahibinden.ilan.com.se
@@ -424581,6 +424587,8 @@ trendyol.online-satis.com.tr
 trendyol.online-sepetin-siparis-15.sbs
 trendyol.online-sepetin-siparis-25.sbs
 trendyol.online-sepetin-siparis-35.sbs
+trendyol.online-sepetiniz-guvende-15.sbs
+trendyol.online-sepetiniz-guvende-25.sbs
 trendyol.online-servisim.com.tr
 trendyol.online-store.top
 trendyol.order38131.shop
