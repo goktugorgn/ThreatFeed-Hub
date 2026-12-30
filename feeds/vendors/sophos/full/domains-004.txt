@@ -1,3 +1,4 @@
+avislekiralakapinagelsin.ml
 avislekiralik.online
 avislekolaykirala.com
 avisleonlinekirala.com
@@ -417,6 +418,7 @@ avsgroupcarline.online
 avsgroupfilo.com
 avsgroupfilo.online
 avsgroupfilom.online
+avsgroupgo.com
 avsgroupgo.online
 avsgroupgocar.online
 avsgrouphemenkirala.online
@@ -1230,6 +1232,7 @@ ayydahduahud.net
 ayydv.com
 ayyildizbayimtv.com
 ayyildizburs.org
+ayyildizfilo.com
 ayyildizgenclik.org
 ayyildizhgs.org
 ayyildizkurum.org
@@ -32168,6 +32171,7 @@ byavail.top
 byayatirim.xyz
 bybit--login-aouth.webflow.io
 bybit--s-aauth-b.webflow.io
+bybit-beta.vercel.app
 bybok-cont-tday.click
 bybyjaoraa.com
 bycrrise.com
@@ -34541,9 +34545,11 @@ casotaa.info
 casper-market-le-aktuel-urunlerim.site
 casper-marketle-aktuel-urunlerim.online
 casperkamikaze.online
+casperleon.sbs
 caspermarka.sorgupanel.net
 caspermarketleaktuelurunleria101.site
 caspermarketleheranheryerdenet.site
+casperneon.sbs
 caspernotebook3344.duckdns.org
 caspernotebook3347.duckdns.org
 casperslab.io
@@ -38120,6 +38126,7 @@ ciddenolabilirmiacaba.online
 ciddi.click
 ciencias-exactas.com.ar
 cifarotab.com
+cifcidenhalka.theworkpc.com
 cifcihascnamns.net
 cifcilerlebura.duckdns.org
 cifcilider.online
@@ -49991,10 +49998,3 @@ denizbankfree.tk
 denizbankgb.com
 denizbankgetlife.tk
 denizbankgetonline.tk
-denizbankgg.tk
-denizbankgiriis.co.vu
-denizbankgiris-yap.site
-denizbankgiris.co.vu
-denizbankgiris.com
-denizbankgiris.epizy.com
-denizbankgiris.fr.gd
