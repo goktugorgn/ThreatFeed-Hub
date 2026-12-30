@@ -3248,7 +3248,6 @@ xfuaxlw4-afs.icu
 127985698545789555899855998.xyz
 127985698545789555899855999.xyz
 128181281818218812.webredirect.org
-1288400002992.webredirect.org
 12912929299292121212.webredirect.org
 1291919199191912.webredirect.org
 12919219919293129121.webredirect.org
@@ -3834,7 +3833,6 @@ a1o1alsvrs.duckdns.org
 a1o1alsvsypyrz.duckdns.org
 a1o1devamet.click
 a1o1dunyasi.vercel.app
-a1o1haftanlnfrstlari.duckdns.org
 a1o1halftaninflrsatlari.duckdns.org
 a1o1indirim.com.tr
 a1o1indirim.vercel.app
@@ -4513,6 +4511,7 @@ aras.takipsorgula.club
 arcaleus.com
 arcelikbayileri.com
 arcmrysunrshckcs.store
+arcmsqyensansdanismanlik.blogspot.com
 arcmsyenedanismanlik.blogspot.com
 arcmsyenesdanismanlik.blogspot.com
 arcmsyensansdanismanlik.blogspot.com
@@ -4723,6 +4722,7 @@ avantajkaplda.com
 avantajli-firsatim.icu
 avantajrotasi.cyou
 avantajsepeti.sbs
+avararargtar.32423543535.sbs
 avararargtar.3453345345.sbs
 avararargtar.678678645645678.sbs
 avararargtar.78664563785634.sbs
@@ -6204,6 +6204,7 @@ desteksosyal.net
 destination-continent-academy-remind.trycloudflare.com
 detailsarrival.com
 detaybakiye.lol
+detaysepet.com
 determine-renewal-lawn-starter.trycloudflare.com
 deuedu.ccwu.cc
 dev.diyanetisleribakanligi.vercel.app
@@ -6314,6 +6315,7 @@ dijital-yatirim.online
 dijitalbasvuru-kredi.sbs
 dijitalbbvaagiiriisincepte36422.top
 dijitalbbvaagirsim46523.top
+dijitalbbvaamobile35.top
 dijitalbbvvaa21554.top
 dijitalbbvvaa3251.top
 dijitalbbvvaa325321.top
@@ -7740,6 +7742,7 @@ freladsnadw.duckdns.org
 freshkinu.com
 frkmetzcccaffttmeezz.online
 frkmetzcccaffttmeezz.sbs
+frkmetzcccaffttmeezz.xyz
 frlww.com
 frozennebularhy.top
 frsatarlnal.com
@@ -10144,7 +10147,6 @@ kkdldsnfds.shop
 kkilometresorguhesap.web.app
 kkmmpnyaabasvruprmsynn965841.info
 kkmnsks.shop
-kkmsorgulamaislemleri.web.app
 kknbabeex.shop
 kkooop.duckdns.org
 kkoopmar2.duckdns.org
@@ -10213,17 +10215,10 @@ kmpybsvrrprmsyn534.online
 kmpynlrefsanetukenyr1o1.xyz
 kmpysrnfrstlar1238.online
 kmsl-basv.duckdns.org
-kmsorgulaamaislemleri.web.app
 kmsorgulamahizmetleri.com
 kmsorgulamahizmetlerii.web.app
 kmsorgulamahizmetlerim.com
-kmsorgulamaiislemleri.web.app
 kmsorgulamaiislemleri1.web.app
-kmsorgulamaislemleri1.web.app
-kmsorgulamaislemleri2.web.app
-kmsorgulamaislemleri3.web.app
-kmsorgulamaislemlerican.web.app
-kmsorgulamaislemleritr.web.app
 kmsorgulamammaiaiz.web.app
 kmsorgulamammizz34.web.app
 kmsorgulamaonlinee.web.app
@@ -11912,6 +11907,7 @@ nopanel-366213.top
 nopanel-463125.top
 nopanel-466335.top
 nopanel-92562.top
+nordelino.com
 nordline.vip
 north-faceturkiye.com
 northernavenue.info
@@ -12127,6 +12123,7 @@ online-ceptetebde.my-homeip.de
 online-extra-mobile-ozel-alisveris-sepeti-tr.ccwu.cc
 online-forwarding.my-homeip.de
 online-islem.sbs
+online-migros.myddns.me
 online-mobil-alisveris-ozel-tr.101pzla.site
 online-mobil-alisveris-sadece-bugune-ozel-extra-tr.101pzla.site
 online-mobil-alisverise-ozel-tr.loroza121.site
@@ -15870,7 +15867,6 @@ www-cepteteb.my-homeip.de
 www-ceptetebmobil-com-tr.my-homeip.de
 www-ceptetep-com-kampanya.my-homeip.de
 www-ceptetep-com-kampanyalar.my-homeip.de
-www-ceptetepde-emekli.my-homeip.de
 www-ceptetepden-emekliye.my-homeip.de
 www-chargeweb-cptb-vptan1.myonlineportal.ch
 www-codtbde-extend-list.myonlineportal.ch
