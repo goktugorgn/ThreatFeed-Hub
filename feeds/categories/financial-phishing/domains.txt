@@ -78728,6 +78728,7 @@ e-sbe-tebde.click
 e-sbe-tebde.site
 e-sbimcell.net
 e-sbimcells.net
+e-sbm.online
 e-secure--paramguvende-get-sahibinden--com.tk
 e-secure-girisyap-sahibinden-com.tk
 e-secureget.online
@@ -188955,6 +188956,7 @@ ptt.govxc.cc
 ptt.govyr.cc
 ptt.govyu.vip
 ptt.gowt.top
+ptt.gptch.eu.cc
 ptt.guvenle-ode.sbs
 ptt.gvo1.top
 ptt.gzjzu.qpon
