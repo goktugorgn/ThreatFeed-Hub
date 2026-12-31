@@ -3372,7 +3372,6 @@ xfuaxlw4-afs.icu
 11rl.link
 11x2335451.duckdns.org
 1201828182181.webredirect.org
-120219292929388.webredirect.org
 1204010259.click
 121212121212912912.webredirect.org
 12127127127217127.webredirect.org
@@ -3381,7 +3380,6 @@ xfuaxlw4-afs.icu
 12182188182343.webredirect.org
 1218818128127177.webredirect.org
 122026.quest
-1220294899922.bounceme.net
 12213212254122455122455224590.sbs
 12213212254122455122455224591.sbs
 12213212254122455122455224592.sbs
@@ -5153,7 +5151,6 @@ ayliscicekcilik.com
 aylizcicekcilik.com
 aynnnnnn.duckdns.org
 ayrica-cepteteb.my-homeip.de
-ayrica-ceptetebde.my-homeip.de
 ayricalikl-ceptetebde.my-homeip.de
 ayricalikla-ceptetebde.my-homeip.de
 ayricaliklar-mobildeyiz.my-homeip.de
@@ -6781,7 +6778,6 @@ e9342s4sh6h243ss.mywire.org
 e9fe9el63l55l39s.opik.net
 eadalet.online
 eadaletsorgu.net
-eadli.org
 eadlisorgu.org
 eadliyebirim.org
 eadliyekurum.org
@@ -12589,6 +12585,7 @@ panelabi.xyz
 panelabi1.xyz
 panelabi2.top
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 panelsorgu.online
 panelsorgu1.world
@@ -13556,6 +13553,7 @@ sahibinden-guvenli-odeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme-sifir-alisveris.lovable.app
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.tr-siparisget.online
+sahibinden-para-guvende.gt.tc
 sahibinden-param-guvende-tr.siparis-onayi.shop
 sahibinden-param-guvende.bilgi-ilan-tr.online
 sahibinden-param-guvende.bilgi-ilan.online
@@ -15594,6 +15592,7 @@ uyapbdk.com
 uyapborcbilgisi.org
 uyapborcsorgu.org
 uyapcoktumu.com.tr
+uyapdavalarim.xyz
 uyapgov.app
 uyapgovtr.com
 uyaphazine.com

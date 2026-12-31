@@ -10443,7 +10443,6 @@ deniz-mobil-com-promosyyon-aninnda.duckdns.org
 deniz-mobil-com-promosyyon-cebinde.duckdns.org
 deniz-mobil-com-promosyyon-ceptenn.duckdns.org
 deniz-mobil-com-promosyyon-direkt.duckdns.org
-deniz-mobil-com-promosyyon-ekrani.duckdns.org
 deniz-mobil-com-promosyyon-fast.duckdns.org
 deniz-mobil-com-promosyyon-giriss.duckdns.org
 deniz-mobil-com-promosyyon-guncel.duckdns.org
@@ -22405,6 +22404,7 @@ panelabi.xyz
 panelabi1.xyz
 panelabi2.top
 panelciler-1.xyz
+panelciler-2.xyz
 panelciler.xyz
 panelsorgu.buzz
 panelsorgu.online
@@ -22579,7 +22579,6 @@ paribuaraba-sansi.link
 paribuaraba-yakala.com
 paribuaraba-yakala.info
 paribuaraba-yakala.link
-paribuarabaavantaj.com
 paribuarabaayricalik.com
 paribuarabacekilisikazan.com
 paribuarabafirsatlari.com
@@ -22592,7 +22591,6 @@ paribuarabakazanc.com
 paribuarabakazanci.com
 paribuarabakazanclari.com
 paribuarabakazandirir.com
-paribuarabapromosyon.com
 paribuarabaruyasi.com
 paribuarabasansim.com
 paribuarabasansin.com
@@ -24571,6 +24569,7 @@ sahibinden-guvenliodeme-sifir-alisveris.lovable.app
 sahibinden-guvenliodeme.ilan-siparis-servisi.online
 sahibinden-guvenliodeme.tr-siparisget.online
 sahibinden-order.com
+sahibinden-para-guvende.gt.tc
 sahibinden-param-guvende-tr.siparis-onayi.shop
 sahibinden-param-guvende.bilgi-ilan-tr.online
 sahibinden-param-guvende.bilgi-ilan.online
@@ -28097,7 +28096,6 @@ turkbasin.blog
 turkcell-garantibbva-ria.com.ph
 turkcell-maliye.ph
 turkcell-ui.netlify.app
-turkcell.tamamla-sip.com
 turkcellpasajmagazm.store
 turkcelpasaj.store
 turkcurrent.blog
@@ -28587,6 +28585,7 @@ uyapbilisim.com
 uyapborcbilgisi.org
 uyapborcsorgu.org
 uyapcoktumu.com.tr
+uyapdavalarim.xyz
 uyapgov.app
 uyapgovtr.com
 uyapgovtr.nl

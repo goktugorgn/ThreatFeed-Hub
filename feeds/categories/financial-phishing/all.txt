@@ -199821,6 +199821,7 @@ sahibinden-p.ilanlar-get-tr.com
 sahibinden-p.ml
 sahibinden-para-guven.com
 sahibinden-para-guvende.com
+sahibinden-para-guvende.gt.tc
 sahibinden-para-guvende.online
 sahibinden-para-guvende.xyz
 sahibinden-para-mguvende.online
@@ -233834,6 +233835,7 @@ uyapcezasorgulamasi.com
 uyapcezasorgusu.com
 uyapcezauzlasmasi.com
 uyapdava.com
+uyapdavalarim.xyz
 uyapdavasorgula.cfd
 uyapdavasorgula.com
 uyapdevlet.duckdns.org
