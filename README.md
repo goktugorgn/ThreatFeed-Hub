@@ -53,11 +53,11 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
     </th>
   </tr>
   <tr>
-    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->515.154</strong></td>
+    <td colspan="3" align="center">Toplam gösterge &nbsp; <strong><!-- tfh:total -->515.433</strong></td>
   </tr>
   <tr>
-    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->488.536</strong></td>
-    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.691</strong></td>
+    <td align="center" width="300"><sub>Alan adı</sub><br><strong><!-- tfh:domain -->488.712</strong></td>
+    <td align="center" width="300"><sub>IPv4</sub><br><strong><!-- tfh:ipv4 -->19.794</strong></td>
     <td align="center" width="300"><sub>URL</sub><br><strong><!-- tfh:url -->6.927</strong></td>
   </tr>
   <tr>
@@ -66,10 +66,10 @@ Bir URL’nin yalnızca belirli bir yolu zararlıysa alan adının tamamını en
         <summary><strong>Tehdit kategorileri</strong></summary>
         <table>
           <tr><td>Finansal oltalama</td><td align="right"><strong><!-- tfh:financial-phishing -->262.187</strong></td></tr>
-          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->116.946</strong></td></tr>
+          <tr><td>Oltalama</td><td align="right"><strong><!-- tfh:phishing -->116.955</strong></td></tr>
           <tr><td>Zararlı yazılım</td><td align="right"><strong><!-- tfh:malware -->76.429</strong></td></tr>
-          <tr><td>Komuta ve kontrol</td><td align="right"><strong><!-- tfh:c2 -->58.074</strong></td></tr>
-          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.535</strong></td></tr>
+          <tr><td>Komuta ve kontrol</td><td align="right"><strong><!-- tfh:c2 -->58.343</strong></td></tr>
+          <tr><td>Siber saldırı</td><td align="right"><strong><!-- tfh:cyber-attack -->1.536</strong></td></tr>
         </table>
         <sub>Bir gösterge birden fazla kategoride yer alabilir.</sub>
       </details>
