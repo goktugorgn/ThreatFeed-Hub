@@ -3579,7 +3579,6 @@ xfuaxlw4-afs.icu
 226619126422.cloud
 2277127456212.net
 2278795512591263.cloud
-2300000000020349.webredirect.org
 2345762334.lol
 23626212451235436.giize.com
 239929292920101993.webredirect.org
@@ -3600,7 +3599,6 @@ xfuaxlw4-afs.icu
 256012686228.cloud
 256659166120572.cloud
 25825122.xyz
-2591106860.cloud
 2612611.xyz
 26126981262298.cloud
 2616160175.cloud
@@ -4729,6 +4727,8 @@ arcmsyensansdanismanlik.blogspot.com
 arcmuaynerndvu.web.app
 arcmyenedanismanlik.blogspot.com
 arcovox.org
+arcsafensansdanismanlik.blogspot.com
+arcstrwqnsansdanismanlik.blogspot.com
 arentfilo.com
 arentfilo.net
 argea-ai.org
@@ -4863,6 +4863,7 @@ asgar7z777ggg.duckdns.org
 asgasras123123.duckdns.org
 asgdashas.art
 asghdasha.art
+asgorsss.dns.army
 ashenravenfort.top
 ashlarfen.com
 asics-indirim.com
@@ -5318,7 +5319,6 @@ bbva-mobile.site
 bbva-online.com
 bbva0faiz.com
 bbvaaahizligiriiis4421.top
-bbvafaizsizler.com
 bbvaislemler.duckdns.org
 bbvaonline.duckdns.org
 bbvvafirsatincepte78452.sbs
@@ -7633,7 +7633,6 @@ fdkfkdaskfd.click
 fdsafasdcadf.duckdns.org
 fdsfdsfsfsf.shop
 fdsjfdshfsdfsdfs.com
-fdsjfksdjfsdf.com
 fdsjkjsdfsd.shop
 fdsmfndsfnsd.shop
 fearevolve.com
@@ -9632,7 +9631,6 @@ ile-sepet-islemleri.info.tr
 ile-sepet-islemleri.net
 ile-sepet-islemleri.net.tr
 ile-sepet-islemleri.org.tr
-ile-siparis-olustur.com
 ile-siparisiniz.com.tr
 ile-siparislerinizde.com.tr
 ile-siparisver.com.tr
@@ -9933,7 +9931,6 @@ istanbulbelgimbasvur.xyz
 istanbulcicekci.net
 istanbulhizli.duckdns.org
 istanbulkamu.org
-istanbulkartbasvuru.lol
 istanbulkartbasvuru.pro
 istanbulkartbasvurutr.com
 istanbulkartbasvurutr.lol
@@ -10284,6 +10281,7 @@ kentora.online
 kervcvea.giize.com
 kesicitakimmarket.com
 kesvandrel-tr.com
+ketatolaras.dns.army
 ketencicek.com
 kgm-gom.cfd
 kgm-gov.biz
@@ -11405,7 +11403,6 @@ merkezcicekcilik.com
 merkezdensizlere.abrdns.com
 merkezi-hekim-randevu-sistemi.xyz
 merkeziadeveyatirim.com
-merkezrent.com
 merliva.cyou
 merso070401.site
 mert-basaran.com
@@ -13123,6 +13120,7 @@ randumanduman.net
 randuvuturtur.lol
 randuvuturturk.lol
 randvvuhzmtlerrim.com
+ranvsunuztvk.net
 raponto.xyz
 rasncbfncnm.com
 rasygowiloru.pro
@@ -13168,6 +13166,7 @@ rehbetapuu.digital
 rehinlesim.live
 rehinlesim.site
 rehost.page
+rejected.click
 reklamgorilcan.sbs
 reklamimgeldi.sbs
 reklamkristel.sbs
@@ -14255,7 +14254,6 @@ speedydevran.sbs
 spettegelsnfrstlarextra.xyz
 spleneedidercyberneticians.info
 spnsorlubasvurular.vercel.app
-spnsorlureklambrda.duckdns.org
 spnsr-rklm-burdn-aralik.com
 spnsrgthmn.click
 sponsor---cekilisler.online
@@ -15015,7 +15013,6 @@ tokimntokimm-knt-projem.com
 tokisahibibasvurusu.xyz
 tokkibasvurunkasim.com
 toksigirdxiyeri.icu
-tokyo.bounceme.net
 tomsturkiye.com
 tools-masak-ai-sri26.pages.dev
 toonie-bot.com
@@ -15179,7 +15176,6 @@ trelvasko.agency
 trend-burada-tr.online
 trend-gunvenligiris.vip
 trendcepte.store
-trendly-shops.online
 trendlysepet.online
 trendoldumdestek.workers.dev
 trendpay.net
@@ -15353,7 +15349,6 @@ turkcellpasajmagazm.store
 turkcelpasaj.store
 turkey-a1capital.com
 turkey.gov.online
-turkeysystems.org
 turkeywish.com
 turkfinex.digital
 turkgm-gov.cc
@@ -15931,6 +15926,7 @@ websimdi-alisveriskapinda.sbs
 websimdi-sipariskapinda.sbs
 website6691572.nicepage.io
 website6691779.nicepage.io
+websolventrihub.com
 webspaceviip.com
 websubayrntlrimizirstl4.xyz
 webtr-islemler-getalisveris.online
@@ -16497,6 +16493,9 @@ yfirsatsaakmnpy.click
 yglasan.world
 yhazykahylo.online
 yhnbgh.click
+yht-bilet.com.tr
+yht-bilet.online
+yht-bilet.tr
 yieldup.ch
 yigebaciko.shorts.gy
 yil-promosyonlari-cepteteb.my-homeip.de
