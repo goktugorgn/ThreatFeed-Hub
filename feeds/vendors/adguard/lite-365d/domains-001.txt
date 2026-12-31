@@ -919,6 +919,7 @@ assis-programupdate.top
 assist-logs.oss-accelerate.aliyuncs.com
 assistenza-sim.it
 associatecountrynotifications.digital
+assure.trocloud.store
 ast.ols-img-12.workers.dev
 astorialaza.com
 astralune.vip
@@ -2356,6 +2357,7 @@ frntrs-analytics-863060591218.europe-west1.run.app
 frntrs-analytics.dedyn.io
 fruit9.wiki
 fruitroot.xyz
+fruity-gifts-start-4239.loca.lt
 fruwertrwasq23.top
 fsputnik.com
 ftduk.com
@@ -6273,6 +6275,7 @@ x.trustx.cc
 x14hidgz0ez.s3.ap-south-1.amazonaws.com
 x1jyxo2t89i6lm4.icu
 x1opay.co
+x3u.eu
 x4r7z.com
 x7vk2m9q.top
 x7z6n.com
@@ -7135,7 +7138,6 @@ xlabslover.lol
 101-tr-mobil-siparis-ver-internete-ozel.com
 101-tr-mobile-ozel-sadece-online-sepet-indirimi-shop.bilgilendirme.online
 101-tr-sadece-online-ozel-sepet-indirimleri-tr.secure-tr.online
-101-yilbasina-ozel-firsatlar.online
 101.3mysfirstl4.art
 101.kaliteliurunler.shop
 101.mubarekler.shop
@@ -14885,6 +14887,7 @@ bir-sigortam-nas-check-20261018.birsigortam-net-tr.workers.dev
 bir074.site
 biradetcalim.com
 biralanabirharikaekmekveriyorum.space
+biralsanaavm.com
 biralsanavm.com
 biramodi-folepara.lol
 birances.shop
@@ -17204,6 +17207,7 @@ cepfirsat.online
 cepfirsati.cyou
 cepgarantisube.ph
 cepgarantisubeci.ph
+cepgram.com
 cepindeki-indirim.online
 cepkanyon.com
 cepkisalt-tr.site
@@ -17364,7 +17368,6 @@ ceptetebmobili.my-homeip.de
 ceptetebte-tr.my-homeip.de
 ceptetep-firsat.my-homeip.de
 cepteteteb-cepteteb.duckdns.org
-ceptetrmrkt.net.tr
 ceptex.online
 ceptiko.online
 ceptonik.com
@@ -20471,6 +20474,7 @@ ebasvuru-online-rtr.cfd
 ebay-garantibbva-grab.ph
 ebbvadijitalonizlemenugapptr.space
 ebebek.deepee.com
+ebebek.marckbikes.com
 ebebek.piglr.com
 ebebekbasvuru.site
 ebebekonline.shop
@@ -21400,6 +21404,7 @@ emklipromosyonu.click
 emklpromsyon.cfd
 emlakatasehirrrssl.duckdns.org
 emlakfiyatkarsilastirmasi.sbs
+emlakgo.net
 emlakjetmuhasebe.org
 emlakkatilim.pzbsin.com
 emlakkonut-toki.com
@@ -26409,7 +26414,6 @@ guzel-servis-checkerid2985205.geobi.eu
 guzel-turkiye-servis-hosting.thomuel.it
 guzelanilarbiriktirdik.com
 guzelapp1-fd4eb5ee687a.herokuapp.com
-guzelgunler.live
 guzelgunlerbizim.com
 guzelgunlerdeyizbugn.shop
 guzelgunlere-ormana-dogaya.sbs
@@ -34465,7 +34469,6 @@ kobi-projebasvuru.com
 kobi-projegelistirme.com
 kobi-sube.duckdns.org
 kobibilgi.click
-kobibilgilendirme.cfd
 kobibilgilendirmeleri.com
 kobidestek-formu.org
 kobidestekbasvurusu.com
@@ -35105,7 +35108,6 @@ kredionaylamaca.sbs
 kredionaylamamerkezi.space
 kredionaymerkezi.sbs
 krediradar.org
-kredisterim.sbs
 kredisubesizekran.sbs
 kredit-bsvrrular.online
 kredit-yeniyil.com
@@ -40497,7 +40499,6 @@ npqhfu.buzz
 npugovua.cfd
 nq8h0vi.s.gy
 nqwetah.blogspot.com
-nrlfinansonline.com
 nrmzwk.online
 nrrhrsctyylnmase.com
 nrtuynewrnernq.click
@@ -41400,7 +41401,6 @@ onleaktarvesrgulaekrni.cfd
 onliekstaynida.online
 onliekstrucuz.online
 onliine-sbm.org
-onliinesbm.org
 onlimeislemenurnbonus.space
 online-182.cfd
 online-182.click
@@ -49415,7 +49415,6 @@ sonfirsaattkmpnyaabsvrr.art
 sonfirsaattkmpnyaabsvrr.click
 sonfirsaattkmpnyaabsvrr.live
 sonfirsaattkmpnyaabsvrr.online
-sonfirsat.my-homeip.com
 sonfirsatadresi.net
 sonfirsatindirimleri-kapinda.com.tr
 sonfirsatindirimleri-kapinda.info
@@ -55205,6 +55204,7 @@ uygunarabakirala.com.tr
 uygunarabakirala.net
 uygunarabakirala.xyz
 uygunarabakiralama.com.tr
+uygunarabakiralama.xyz
 uygunaracfilo.com.tr
 uygunarackirala.com.tr
 uygunarackirala.xyz
@@ -55212,14 +55212,18 @@ uygunarackiralama.org
 uyguncep.online
 uyguncicekcilik.com
 uygundijital.sbs
+uygunfilokirala.com.tr
 uygunfilokirala.net
 uygunfilokirala.online
+uygunfilokiralama.com.tr
 uygunfilom.com
 uygunfiyatlihamburger.com
 uygunfiyatliurun.duckdns.org
 uygungunlerdyzblzer.duckdns.org
 uygunindirimlerr.duckdns.org
 uygunkategori.duckdns.org
+uygunkiralama.com.tr
+uygunkiralama.xyz
 uygunkurumsalfilo.com
 uygunlarkisasureli.sbs
 uygunode.com
@@ -57861,6 +57865,7 @@ yengizrisin.com
 yengunyenheyecanherseyburdaesenedersn.click
 yengzlis2026.com
 yeni-bm-yenifirsatlarim.vercel.app
+yeni-cepteteb.my-homeip.de
 yeni-gorus-acisi.sbs
 yeni-onlnesrgula-ekrani.sbs
 yeni-parti-bagis.com
@@ -57868,7 +57873,6 @@ yeni-parti.uk
 yeni-piyasa.info
 yeni-safha.guru
 yeni-token.online
-yeni-yil-basvur.click
 yeni-yil-basvur.cyou
 yeni-yil-basvur.forum
 yeni-yil-basvur.lol
