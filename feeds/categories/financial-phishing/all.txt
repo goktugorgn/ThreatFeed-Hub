@@ -199314,6 +199314,7 @@ sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservisi-15.sbs
+sahibinden-get.mobilservisi-61.sbs
 sahibinden-get.mobilservisim.com
 sahibinden-get.mobilservisin-10.sbs
 sahibinden-get.mobilservisin-33.sbs

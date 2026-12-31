@@ -15662,7 +15662,6 @@ hizli-seri-entry-g.ink
 hizli-siparis-baglanti.com
 hizli-siparis-linki.com
 hizli-siparis-onaylama-baglantisi.com
-hizli-siparis-sayfasi.com
 hizli-siparisislem.com
 hizli-tuvttr.site
 hizli-yapgecisin-yk.web.app
@@ -24474,6 +24473,7 @@ sahibinden-get.mobilservis-67.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
+sahibinden-get.mobilservisi-61.sbs
 sahibinden-get.mobilservisin-10.sbs
 sahibinden-get.mobilservisin-25.sbs
 sahibinden-get.mobilservisin-33.sbs
