@@ -225979,6 +225979,7 @@ trendyol.online-sepetin-siparis-25.sbs
 trendyol.online-sepetin-siparis-35.sbs
 trendyol.online-sepetiniz-guvende-15.sbs
 trendyol.online-sepetiniz-guvende-25.sbs
+trendyol.online-sepetiniz-guvende-55.sbs
 trendyol.online-servisim.com.tr
 trendyol.party
 trendyol.s-ode.net
