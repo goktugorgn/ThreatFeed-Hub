@@ -3388,7 +3388,6 @@ xfuaxlw4-afs.icu
 12213212254122455122455224596.sbs
 12213212254122455122455224597.sbs
 12213212254122455122455224598.sbs
-1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255994.xyz
 1222233122455666512255995.xyz
@@ -5423,6 +5422,7 @@ bildiriidari.org
 bildirimcepte.com
 bileto.com.tr
 biletsitenizallma.site
+biletsorgulama.web.app
 bilge-shop.online
 bilgenta.online
 bilgi-ilan-tr.online
@@ -6013,7 +6013,6 @@ cepteteb-pro.my-homeip.de
 cepteteb-sube.my-homeip.de
 cepteteb-subem.my-homeip.de
 cepteteb-tr.my-homeip.de
-ceptetebdeniz.my-homeip.de
 ceptetebli-mobil.my-homeip.de
 ceptetebmobil.my-homeip.de
 ceptetebmobili.my-homeip.de
@@ -7584,7 +7583,6 @@ fairalligator.com
 faizhaberleri.top
 faizsiz100bin.blogspot.com
 faizsizfinansman.cfd
-fakedooomm.duckdns.org
 faldreni.digital
 falhooveboozy.org
 fancy-peony-9fdf1b.netlify.app
@@ -13158,7 +13156,6 @@ rehost.page
 rejected.click
 reklamgorilcan.sbs
 reklamimgeldi.sbs
-reklamkristel.sbs
 rekokekosserrt.sbs
 relay.storonger.com
 release-whatsapp.icu
@@ -15869,7 +15866,6 @@ web-haberler-sayaclar.sbs
 web-hemensipariskapinda.sbs
 web-isiticisiparislerim.duckdns.org
 web-odemekapisi.duckdns.org
-web-online-alisveris.sbs
 web-signal.org
 web-simdisipariskapinda.sbs
 web-siparisisiticilari.duckdns.org
@@ -15991,7 +15987,6 @@ wwptt-express.m-o-bau-sonnenschutztechnik.de
 wwptt-tr-express.andangatesautomation.com
 wwptturkey.osterholzergoldstube.de
 wwvietdeliver.cleanpol.de
-www-abc-tb-cpte.myonlineportal.ch
 www-ac-ptetb-looms.myonlineportal.ch
 www-ac-tb-cpte.myonlineportal.ch
 www-acep-only-tvb.myonlineportal.ch
