@@ -6156,6 +6156,7 @@ a1o1devamet.click
 a1o1dunyasi.vercel.app
 a1o1haftanlnfrstlari.duckdns.org
 a1o1halftaninflrsatlari.duckdns.org
+a1o1hftninfrsltriyldizlari.duckdns.org
 a1o1indirim.com.tr
 a1o1indirim.vercel.app
 a1o1kasmkampanyalar.shop
@@ -6639,6 +6640,7 @@ akyaman-lodrefiku.lol
 akyatirim-tr.cfd
 akyatirim.info
 akyatirim.online
+akyatirim.sol.site
 akyquiz.site
 al-g.myonlineportal.ch
 al-rndev-smdi-hemen.duckdns.org
@@ -8408,6 +8410,7 @@ bbva-online.com
 bbva-ziraatbank.com.ph
 bbva0faiz.com
 bbvaaahizligiriiis4421.top
+bbvaaast.shop
 bbvafaizsizler.com
 bbvagarantimobiladres.ph
 bbvagarantiwebiadeleri.ph
@@ -10510,7 +10513,6 @@ desteksosyal.net
 destekyardim.com
 destekyardim.net
 destekyardimlari.net
-destekyardimlarim.com
 destekyatirimmenkuldegerler.com
 destination-continent-academy-remind.trycloudflare.com
 detailsarrival.com
@@ -11277,7 +11279,6 @@ edevlet.buzz
 edevlet.netlify.app
 edevlet.tcvatandas.org
 edevlet.vatandasgiris.org
-edevlet1.net
 edevletgib.org
 edevletgiris.biz.tr
 edevletonaylidiplomasatisi.github.io
@@ -15399,6 +15400,7 @@ hirespoint.com
 hiringamazonsp.com
 hiringamzss.com
 hisbuket.duckdns.org
+hissepaylasim.biz
 hissesepetim.com
 historik-dibayn-tgr.ink
 historyclean.cfd
@@ -16147,7 +16149,6 @@ hzligcslerinolsn.cfd
 hzligecsxrgulamalarrii.com
 hzlinrdn.cfd
 hzlirand.cfd
-hzlirandevlarr.com
 hzlirhblr.cfd
 hzlirnad.cfd
 hzlirnd.cfd
@@ -20585,6 +20586,7 @@ mobilsepetlerservisintr.online
 mobilsepetllerservisim.online
 mobilsepetllerservislerim.online
 mobilservis-34.sbs
+mobilservis-38.sbs
 mobilservis-43.sbs
 mobilservis-44.sbs
 mobilservis-61.sbs
@@ -22104,6 +22106,7 @@ orchidmist.gifts
 order3194.shop
 orentacar.org
 orfinkredi.com
+orfinkredi.net
 organix.hizmetler.temizlik.firma.korosnfnso.click
 organizeislers.click
 orhanceylan.art
@@ -28306,7 +28309,6 @@ tuvturkistasyonlari.ph
 tuvturkklakskfa.xyz
 tuvturklse.com
 tuvturkmuayene.duckdns.org
-tuvturkmuayene.org
 tuvturkrandevu.ink
 tuvturkrandevumuayene.com
 tuvturkrandevun.com
@@ -29152,7 +29154,6 @@ websube-akbank.ph
 webte-182.com
 webte182.com
 webteislembbva.fun
-webtkrmsal.web.app
 webtr-islemler-getalisveris.online
 webtr.cfd
 webtrader.gedikinveoyatirimtr.com
