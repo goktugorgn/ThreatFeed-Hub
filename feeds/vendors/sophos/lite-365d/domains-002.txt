@@ -1,9 +1,3 @@
-srgulamaveaktarmalarekrnai.sbs
-srgulamaveynlendirmesrvisi.cfd
-srgulamaveynlendrmeservisi.cyou
-srgulaveaktaronlne.cfd
-srgulavegerialaktar.cyou
-srgulavegerialma.cyou
 srgulavegriaktarmaservisi.cyou
 srgulavetamamlama-ekrani.cfd
 srgumynerndvu.cfd
@@ -7867,7 +7861,6 @@ yeni-parti.uk
 yeni-piyasa.info
 yeni-safha.guru
 yeni-token.online
-yeni-yil-basvur.cyou
 yeni-yil-basvur.lol
 yeni-yil-cepteteb.my-homeip.de
 yeni-yila-indirim-kacirma.com.tr
