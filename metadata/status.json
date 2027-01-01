@@ -3,20 +3,37 @@
     "sgb": "T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı • https://siberguvenlik.gov.tr/zararli-baglantilar"
   },
   "branch": "feeds",
-  "changed": [],
-  "duration": 26.937,
-  "finished": "2027-01-01T04:32:14.410142+00:00",
+  "changed": [
+    "feeds/vendors/adguard/lite-180d/domains-001.txt",
+    "feeds/vendors/adguard/lite-365d/domains-001.txt",
+    "feeds/vendors/adguard/lite-90d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-180d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-365d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-90d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-180d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-365d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-90d/domains-001.txt",
+    "feeds/vendors/pihole/lite-180d/domains-001.txt",
+    "feeds/vendors/pihole/lite-365d/domains-001.txt",
+    "feeds/vendors/pihole/lite-90d/domains-001.txt",
+    "feeds/vendors/sophos/lite-180d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-002.txt",
+    "feeds/vendors/sophos/lite-90d/domains-001.txt"
+  ],
+  "duration": 43.38,
+  "finished": "2027-01-01T05:32:16.027374+00:00",
   "last_error": null,
-  "manifest_id": "512cb455c61d871973f5d1ddc97a76a7eead0aaae366be773b3d395a89c93845",
+  "manifest_id": "eb26ba898261bd5f1e3f7ec9348b3782ec7be778b2ce92bdc77c6fe45e88e959",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "7a1a7386fea54aa9b1c6aa8cb8a1c49f",
+  "revision": "fa23de398e3c463080eee03b706e6423",
   "sources": {
     "sgb": {
-      "delta": "2027-01-01T04:31:47.473182+00:00",
+      "delta": "2027-01-01T05:31:32.647020+00:00",
       "downloaded": 494,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-31T20:31:51.549721+00:00",
@@ -26,11 +43,11 @@
       "status": "healthy",
       "total": 515559,
       "valid": 493,
-      "watermark": "2027-01-01T04:31:47.473182+00:00"
+      "watermark": "2027-01-01T05:31:32.647020+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2027-01-01T04:31:47.473182+00:00",
+  "started": "2027-01-01T05:31:32.647020+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",

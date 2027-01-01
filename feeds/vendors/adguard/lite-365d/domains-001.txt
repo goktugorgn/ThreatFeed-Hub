@@ -38664,7 +38664,6 @@ migros-sanal-marketim.vercel.app
 migros-sanalmarket.vercel.app
 migros-sanalmarketi.vercel.app
 migros-sanalmarketim.vercel.app
-migros-sanalmarketin.vercel.app
 migros-tr.com
 migros-yilbasi.ddns.net
 migros.bounceme.net
@@ -40140,7 +40139,6 @@ newaktuelalma.cfd
 newapi.pro
 newbaykar-store.info
 newbaykar.site
-newbbvayear.my-homeip.com
 newbooker.com
 newcrfrgunleri.cfd
 newdirectionhub.org
