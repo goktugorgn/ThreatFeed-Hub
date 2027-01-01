@@ -3390,7 +3390,6 @@ xfuaxlw4-afs.icu
 122241224551222455590.duckdns.org
 1222412541225452255890.duckdns.org
 1222412541225452255891.duckdns.org
-12229828189122.duckdns.org
 12239928837727.servecounterstrike.com
 12245112245542224554254591.xyz
 12245112245542224554254592.xyz
@@ -3632,6 +3631,7 @@ xfuaxlw4-afs.icu
 33x311mm74.duckdns.org
 341957735.cloud
 34232579.xyz
+3456743673.sbs
 346534534521312532.giize.com
 360arabam.com
 360aracim.vercel.app
@@ -3883,6 +3883,7 @@ xfuaxlw4-afs.icu
 83434563.xyz
 83434834.xyz
 84165315851623.duckdns.org
+845613865436815.3456743673.sbs
 846135483558348.duckdns.org
 8465184846516.duckdns.org
 850musterihizmetleri.xyz
@@ -5320,6 +5321,7 @@ bedavasorgunzq2026.click
 bedavasorgupanel14x.click
 bedavasorgupanelim.online
 bedavatelegramsorgu.click
+bedel.lol
 beebbebe.duckdns.org
 befawoponeny.company
 begdirect.org
@@ -5422,7 +5424,6 @@ bilgilendirmeportali2.web.app
 bilgilendirmesayfam.org
 bilgilendirmesler.date
 bilgilendirmetakgu-516ff.web.app
-bilgilendirmezamani.abrdns.com
 bilgimahkeme.org
 bilgimerkezicepte7852.sbs
 bilgin.gifts
@@ -7571,6 +7572,7 @@ fathomtally-bot.com
 fatihnvsdc.shop
 fatihozdemir.com
 faturasorgu.com.tr
+favoriler-dolap.com
 faxtronics.com
 fb-form.pages.dev
 fb-pro-faz1.muddy-dust-6102.workers.dev
@@ -8591,7 +8593,6 @@ haberler124114.sbs
 haberler124221.sbs
 haberler12531.sbs
 haberler125323.sbs
-haberler125423.sbs
 haberler125423428.sbs
 haberler12628.sbs
 haberler12644.sbs
@@ -11227,7 +11228,6 @@ masakdosya.org
 masakinceleme.com
 masakmahkeme.net
 masakmahkeme.org
-masaksorgu.net
 masaksorgusu.com
 masaktakip.com
 masakuzlasma.com
@@ -12536,7 +12536,6 @@ panelabi2.top
 panelciler-1.xyz
 panelciler-2.xyz
 panelciler.xyz
-panelsorgu.online
 panelsorgu1.world
 pansy.lovingjaw.info
 pantherbuilders.xyz
@@ -15951,7 +15950,6 @@ www-asize-tbde-cpte.myonlineportal.ch
 www-asritb-cepte-ayrica.myonlineportal.ch
 www-ast-cpt-ayricalik.myonlineportal.ch
 www-astry-tbde-cepte.myonlineportal.ch
-www-at-ayricalik-tb.myonlineportal.ch
 www-atbde-ayricalik-dunyasi.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch
 www-aurtb-webtan-cptayrica.myonlineportal.ch
@@ -16512,7 +16510,6 @@ yuce-mizandanm.com
 yucemizandanim.pro
 yudumdayudum.kozow.com
 yudumlayudum.loseyourip.com
-yudumyudum.online
 yuhujukulu-dereteye.lol
 yukifabrikasatisi.com
 yukimora.live
