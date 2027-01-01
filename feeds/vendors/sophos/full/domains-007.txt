@@ -1,3 +1,5 @@
+javetodimi.online
+javex.city
 javex.legal
 javex.network
 javex.online
@@ -6276,6 +6278,7 @@ karacasalikapi.com
 karacasell.shop
 karacasepet.homes
 karacasepet.shop
+karacaseppete.dns.army
 karacasevincli.com
 karacashop.club
 karacashop.homes
@@ -9652,6 +9655,7 @@ kesucxia1.net
 kesug.com
 kesvandrel-tr.com
 ket583232.shop
+ketasola.dns.army
 ketatolaras.dns.army
 ketencicek.com
 ketepenksa.icu
@@ -49994,7 +49998,3 @@ onlineaidatislemleri.net
 onlineaidatislemleri.org
 onlineaidatlargirisgov.de
 onlineaidatodeme.com
-onlineaidatodemehizmetleri.com
-onlineaidatodemelerim.net
-onlineaidatodemetr.live
-onlineaidatodemetr.online

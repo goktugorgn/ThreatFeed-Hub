@@ -57654,6 +57654,7 @@ karacasales.shop
 karacasell.shop
 karacasepet.homes
 karacasepet.shop
+karacaseppete.dns.army
 karacashop.club
 karacashop.homes
 karacashopping.homes
@@ -58438,6 +58439,7 @@ kespola.surf
 kessml.com
 kestrelbreeze.site
 kesvandrel-tr.com
+ketasola.dns.army
 ketatolaras.dns.army
 ketencicek.com
 ketepenksa.icu

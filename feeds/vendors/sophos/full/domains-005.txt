@@ -34539,6 +34539,7 @@ facebook-login-facebook-win-webwinearnfast.ph
 facebook-login-facebook-win-webwinearnnew.ph
 facebook-login-facebook-win-webwingift.ph
 facebook-login-fast-facebook-webcash.ph
+facebook-login-fast.org.ph
 facebook-login-guide.com.ph
 facebook-login-help-de.com.ph
 facebook-login-help-jakarta.com.ph
@@ -34786,6 +34787,7 @@ facebookloginlal.com.ph
 facebookloginlal.net.ph
 facebookloginlam.com.ph
 facebookloginlambda.net.ph
+facebookloginlambdax.com.ph
 facebookloginlamp.net.ph
 facebookloginlan.com.ph
 facebookloginlan.net.ph
@@ -49996,5 +49998,3 @@ gets-sahibindenparamguvende.ga
 gets-sahibindenparamguvende.gq
 gets-sahibindenparamguvende.ml
 gets-sahibindenparamguvende.tk
-gets-satisim.com.tr
-gets-secritysahibindenonline.com
