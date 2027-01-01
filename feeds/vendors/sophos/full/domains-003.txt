@@ -41181,6 +41181,7 @@ alisveris-paramguvende.com
 alisveris-pay-guvenli.com
 alisveris-pay-secure.com.tr
 alisveris-saati-com-tr.cfd
+alisveris-sadece-online-tr.mobildes101.site
 alisveris-sahibinden.com.tr
 alisveris-sat.com
 alisveris-secure-odeme.com
@@ -49997,4 +49998,3 @@ avis-kiralama.com
 avis-kiralama.com.tr
 avis-kurumsal.com
 avis-odeme.com.tr
-avis-online-kira-lama.com

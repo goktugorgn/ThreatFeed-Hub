@@ -1,3 +1,12 @@
+www-asc-on-tb.myonlineportal.ch
+www-asist-web-cptet.myonlineportal.ch
+www-asize-tbde-cpte.myonlineportal.ch
+www-asritb-cepte-ayrica.myonlineportal.ch
+www-ast-cpt-ayricalik.myonlineportal.ch
+www-astry-tbde-cepte.myonlineportal.ch
+www-async-cebte.myonlineportal.ch
+www-async-cebteteb.myonlineportal.ch
+www-at-ayricalik-tb.myonlineportal.ch
 www-atbde-ayricalik-dunyasi.myonlineportal.ch
 www-atime-zonetb-cepte.myonlineportal.ch
 www-aurtb-webtan-cptayrica.myonlineportal.ch
@@ -14540,6 +14549,7 @@ yilbasinda-sizlerle.org.tr
 yilbasinda-sizlerle.tv.tr
 yilbasinda-sizlerle.web.tr
 yilbasinda101.icu
+yilbasindabunlarkacmaz.online
 yilbasindadurmuyoruzarkadasizlerleoynuyoruz.sbs
 yilbasindafaisiz.online
 yilbasindafaisizfirsatin.online
