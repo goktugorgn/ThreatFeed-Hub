@@ -1,3 +1,4 @@
+javex.legal
 javex.network
 javex.online
 javex.pro
@@ -99997,4 +99998,3 @@ softlesssocking.com
 softlyx.sbs
 softmilo.digital
 softmusicplaylist.com
-softpilotx.digital

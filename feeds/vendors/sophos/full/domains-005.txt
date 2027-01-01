@@ -38339,6 +38339,7 @@ firsat-kredin.sbs
 firsat-market-ptt-avm.online
 firsat-mbl.click
 firsat-merkezi.xyz
+firsat-migros.myddns.me
 firsat-mobildenizbaharkampanya.com
 firsat-mobildenizbasvurgiris.com
 firsat-mobildenizde.com
@@ -49997,4 +49998,3 @@ gets-sahibindenparamguvende.ml
 gets-sahibindenparamguvende.tk
 gets-satisim.com.tr
 gets-secritysahibindenonline.com
-gets-securtiysahibinden-odeme.com
