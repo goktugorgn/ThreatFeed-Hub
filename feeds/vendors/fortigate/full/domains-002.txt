@@ -41095,6 +41095,7 @@ alisveris-banaozel.com.tr
 alisveris-bilgi.com
 alisveris-carrefoursa.vercel.app
 alisveris-carrefuorsa.online
+alisveris-cepte-extra.ne101.site
 alisveris-cepte.net
 alisveris-detay.com
 alisveris-detay.online
@@ -50612,6 +50613,7 @@ avsarckirahizmet.com.tr
 avsarckirahizmet.xyz
 avsarotokiralama.online
 avsarotomobil.online
+avsautoonline.com
 avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
@@ -99996,5 +99998,3 @@ denizbankaidatgiris.com
 denizbankaidatiade.com
 denizbankaidatiadeleri.com
 denizbankaidatiadelerim.com
-denizbankaidatiadelerimiz.com
-denizbankaidatiadem.com

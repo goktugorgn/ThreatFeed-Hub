@@ -1,3 +1,4 @@
+avis-odeme.com.tr
 avis-online-kira-lama.com
 avis-online-kirala.com
 avis-online-kirala.info
@@ -612,6 +613,7 @@ avsarckirahizmet.com.tr
 avsarckirahizmet.xyz
 avsarotokiralama.online
 avsarotomobil.online
+avsautoonline.com
 avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
@@ -49996,5 +49998,3 @@ denizbankaidatgiris.com
 denizbankaidatiade.com
 denizbankaidatiadeleri.com
 denizbankaidatiadelerim.com
-denizbankaidatiadelerimiz.com
-denizbankaidatiadem.com

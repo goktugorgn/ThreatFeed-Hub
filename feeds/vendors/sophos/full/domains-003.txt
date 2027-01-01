@@ -41095,6 +41095,7 @@ alisveris-banaozel.com.tr
 alisveris-bilgi.com
 alisveris-carrefoursa.vercel.app
 alisveris-carrefuorsa.online
+alisveris-cepte-extra.ne101.site
 alisveris-cepte.net
 alisveris-detay.com
 alisveris-detay.online
@@ -49997,4 +49998,3 @@ avis-kirala.com
 avis-kiralama.com
 avis-kiralama.com.tr
 avis-kurumsal.com
-avis-odeme.com.tr

@@ -3187,7 +3187,6 @@ xfuaxlw4-afs.icu
 101-extra-sadece-bugune-ozel-alisveris-mobil-cep-indirimi-tr.storex-tr.online
 101-extra-sadece-bugune-ozel-alisveris-online-urun-bilgileri-tr.indirimsel-tr.online
 101-extra-sadece-bugune-ozel-alisveris-sepeti-indirim-tr.cepsatis-tr.online
-101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.360-mobil-pro.com
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cde7444.site
 101-extra-sadece-bugune-ozel-alisveris-sepeti-tr.cepteindirims-tr.online
 101-extra-sadece-bugune-ozel-alisveris-shop-bilgileri-cepte.magazada.site
@@ -4298,6 +4297,7 @@ alienatedflleinted.info
 align-jade-inexpensive-textiles.trycloudflare.com
 aliihsanizol1998.ddnsgeek.com
 alirezaehv1.mariehv7.qzz.io
+alisveris-cepte-extra.ne101.site
 alisveris-detay.com
 alisveris-detayi.com
 alisveris-guvende-10.sbs
@@ -4998,6 +4998,7 @@ avsaraclar.com
 avsaracmerkezi.com
 avsaractr.com
 avsaracturkiye.com
+avsautoonline.com
 avsbaerd.giize.com
 avsbayisi.com
 avsbireysel.com
@@ -5749,7 +5750,6 @@ bundansonrasahalar.duckdns.org
 bunlarsana.abrdns.com
 bunuarayanburada.sbs
 bunuduyandayanamaz.xyz
-bunuencoksenisters.sbs
 bunugorunceinanamazsin.xyz
 bunuhemeniste.sbs
 bunuherkeskonusacak.xyz
@@ -6397,7 +6397,6 @@ desteksosyal.com
 desteksosyal.net
 destination-continent-academy-remind.trycloudflare.com
 detailsarrival.com
-detaybakiye.lol
 detaysepet.com
 determine-renewal-lawn-starter.trycloudflare.com
 deuedu.ccwu.cc
@@ -7610,7 +7609,6 @@ fearevolve.com
 fedserv.thenewsip.site
 feelsprizz.net
 feints.cfd
-fekolakki.co
 felfelikolen.sbs
 fenvatru.cfd
 ferhatgelbanaat.duckdns.org
@@ -7820,6 +7818,7 @@ firsaturunler.click
 firsaturunler.duckdns.org
 firsaturunler.xyz
 firsaturunlerisatis.xyz
+firsatyudumdaciftciler.gleeze.com
 firsonlmks.opik.net
 firssatsadahhshad02.click
 firstclasstaste.app
@@ -8381,7 +8380,6 @@ govee-turkiye.com
 govfbi.ru
 govtr-toplu-konut-idaresi-baskanligi-toki.workers.dev
 gozderestaurant.sbs
-gozlerinbaskabaska.sbs
 gpayid.cfd
 gptcg.eu.cc
 gptdn.eu.cc
@@ -10097,12 +10095,10 @@ kampanyafirstlair.sbs
 kampanyalar.teb.com.se
 kampanyaligunlerim.xyz
 kampanyaliurunler.duckdns.org
-kampanyallarkacmaazz.com
 kampanyamarketonline.duckdns.org
 kampanyaonlineozel.duckdns.org
 kampanyaszamanikauveytile.cfd
 kampkaravanoutdoor.live
-kamppanyalarryuzbirdee.com
 kamuarabulucu.org
 kamuborcbilgisi.org
 kamudavadosyalari.org
@@ -10931,7 +10927,6 @@ loadwatcharamex.xyz
 loadwatchdhl.xyz
 loadwatchdpd.ink
 loadwatcherdpd.ink
-loayrexdru.sbs
 locachecker.online
 locachecker.site
 lodofagida.site
@@ -11170,6 +11165,7 @@ markanizinpesindeyiz.com
 market-hizli-mobil-indirimler.duckdns.org
 market-migros.bounceme.net
 market-migros.ddns.net
+market-migros.duckdns.org
 market386.com
 marketai.tr
 marketbugun.cfd
@@ -13077,6 +13073,7 @@ randuvuturtur.lol
 randuvuturturk.lol
 randvvuhzmtlerrim.com
 ranvsunuztvk.net
+ranvsunuztvks.site
 raponto.xyz
 rasncbfncnm.com
 rasygowiloru.pro
@@ -13134,6 +13131,7 @@ renavora.gifts
 rencararackiralama.com
 rendeburg.com
 renfilo.com
+renfilo.online
 renkc.boyala.shop
 renklicicek.net
 renkliticaret.com
@@ -13615,6 +13613,7 @@ sahibindengets.ileservishizmetleri.com
 sahibindenguncel.com
 sahibindeniletisimdestek.com
 sahibindenin.com.tr
+sahibindenkaskoiletisim.com
 sahibindenkaskomdestek.com
 sahibindenler.shop
 sahibindenonlinedestek.com
@@ -13828,7 +13827,6 @@ seras.s.gy
 serenvo.cyou
 serkandanismanlik.sbs
 serverlane.pro
-servetsayar.top
 servis-hizmet.online
 servis-islemleri-guvende-22.sbs
 servis-islemleri-guvende-37.sbs
@@ -14036,7 +14034,6 @@ slycaronline.com
 smaltine-galosh.shop
 smartkidbaron.com
 smartlocalguide.life
-smartoffer.lol
 smartsyncbox.com
 smdsndehmnbsvr.click
 snapchat.academy
@@ -14177,6 +14174,7 @@ sorgupanelhizmetii.click
 sorgupaneli.co
 sorgupaneli.my
 sorgupaneli.rest
+sorgupaneli.space
 sorgupaneli1.click
 sorgupaneli1.world
 sorgupaneli2026.click
@@ -15388,6 +15386,7 @@ tuvsudilearaclarburadasuperr.com
 tuvtkrkdkkdgsd.net
 tuvtrkrandvualma.web.app
 tuvtrkrandvubrdan.web.app
+tuvtrksefiritekkalem.xyz
 tuvtrukaracmuayne.web.app
 tuvtrurkakdddsa.net
 tuvturk-ad.online
@@ -16204,7 +16203,6 @@ www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-windowtb-weptan-ayrica.myonlineportal.ch
 www-wptecpte-vertizy-tptan.myonlineportal.ch
 wwwbnq.sannevanommen.nl
-wwwptt-tr.tracking-online.website
 wwwtr.cfd
 wwww-ayricaliklar-kapisi-com.my-homeip.de
 wybot.vip
