@@ -35,33 +35,33 @@
     "feeds/vendors/sophos/lite-365d/domains-002.txt",
     "feeds/vendors/sophos/lite-90d/domains-001.txt"
   ],
-  "duration": 37.016,
-  "finished": "2027-01-01T09:32:09.515129+00:00",
+  "duration": 30.907,
+  "finished": "2027-01-01T10:32:00.634971+00:00",
   "last_error": null,
-  "manifest_id": "97687314b7da8174aba8cc0f7b89dc40bad8822f15d48dad26646a23c5705719",
+  "manifest_id": "695f7a30066ebd2395fb0f6029075ada96bc025cecc8ad265d4eeadea542c628",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "455640366aeb464e9d9717772b924c6c",
+  "revision": "c42c2ecb2e0d4843947f01575366cd59",
   "sources": {
     "sgb": {
-      "delta": "2027-01-01T09:31:32.498626+00:00",
-      "downloaded": 11,
+      "delta": "2027-01-01T10:31:29.727625+00:00",
+      "downloaded": 12,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2026-12-31T20:31:51.549721+00:00",
       "invalid": 0,
       "mode": "delta",
       "requests": 1,
       "status": "healthy",
-      "total": 515570,
-      "valid": 11,
-      "watermark": "2027-01-01T09:31:32.498626+00:00"
+      "total": 515571,
+      "valid": 12,
+      "watermark": "2027-01-01T10:31:29.727625+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2027-01-01T09:31:32.498626+00:00",
+  "started": "2027-01-01T10:31:29.727625+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
