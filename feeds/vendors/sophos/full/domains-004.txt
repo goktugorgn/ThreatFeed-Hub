@@ -629,6 +629,7 @@ avscarrent.avsonlinee.xyz
 avscarrent.genel-merkez.com.tr
 avscarrent.onlinebireysel.com.tr
 avscarrental.net
+avscars.net
 avscarsfilo.com
 avscarturkey.com
 avscarturkey.net
@@ -741,6 +742,7 @@ avskiralamafilo.online
 avskiralamakiralama.net
 avskiralamamerkezi.com
 avskiralamanoktasi.com
+avskiralamaofisi.com
 avskiralamatr.com
 avskiralamayeri.com
 avskiralik.com
@@ -815,6 +817,7 @@ avssfilokiralama.com
 avsskiirala.com
 avsturkiye.com
 avsturkiyefilo.com
+avsviprent.com
 avsyanimda.com
 avsyaninda.com
 avtajlisubegiris.org
@@ -49995,6 +49998,3 @@ denizbankaidatiadem.com
 denizbankaidatiademiz.com
 denizbankaidatiaden.com
 denizbankaidatiadesi.com
-denizbankaidatiadesii.com
-denizbankaidatlari.com
-denizbankaktif.com

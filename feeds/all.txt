@@ -80983,6 +80983,7 @@ avscarrent.avsonlinee.xyz
 avscarrent.genel-merkez.com.tr
 avscarrent.onlinebireysel.com.tr
 avscarrental.net
+avscars.net
 avscarsfilo.com
 avscarturkey.com
 avscarturkey.net
@@ -81097,6 +81098,7 @@ avskiralamafilo.online
 avskiralamakiralama.net
 avskiralamamerkezi.com
 avskiralamanoktasi.com
+avskiralamaofisi.com
 avskiralamatr.com
 avskiralamayeri.com
 avskiralik.com
@@ -81173,6 +81175,7 @@ avssfilokiralama.com
 avsskiirala.com
 avsturkiye.com
 avsturkiyefilo.com
+avsviprent.com
 avsvmcloud.com
 avsyanimda.com
 avsyaninda.com
@@ -182579,6 +182582,7 @@ enuygunarabakirala.com.tr
 enuygunarabakiralama.com
 enuygunarabakiralama.com.tr
 enuygunarabakiralama.xyz
+enuygunarac.net
 enuygunaracinikirala.com
 enuygunarackirala.com.tr
 enuygunarackirala.rest
@@ -318829,6 +318833,7 @@ migros-stanley.hasmwasd.click
 migros-tr.club
 migros-tr.com
 migros-yilbasi.ddns.net
+migros-yilbasiozel.myddns.me
 migros.bounceme.net
 migros.cc
 migros.ekstra.pro
@@ -423481,6 +423486,7 @@ stanley-sokmarket.org.tr
 stanley-temmuz.com.tr
 stanley-temmuz.net.tr
 stanley-temmuz.tv.tr
+stanley-termos-turkiye.com
 stanley-termos.sa.com
 stanley.ekstra.pro
 stanley.shwkwmdk.app
