@@ -11182,6 +11182,7 @@ alisveris-kapinizda.name.tr
 alisveris-kapinizda.net.tr
 alisveris-kapinizda.org.tr
 alisveris-kapinizda.tv.tr
+alisveris-migros.myddns.me
 alisveris-mobil-extra-tr.101geze.site
 alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
@@ -11448,6 +11449,7 @@ amzncrew.com
 amznkmps.loseyourip.com
 amzssapplication.com
 ana-sayfa-web.biz
+anabayiotoplus.com
 anabniyahtolbanur.lol
 anadexa.live
 anadolu.menkulcuzdanim.com
@@ -12019,7 +12021,6 @@ aradigimfiyatigordum.cfd
 aradiginburadavar.sbs
 aradigindanbilefazlasi.xyz
 aradiginherseyibirarada.sbs
-aradignindrmlrburda.duckdns.org
 aradiklarinesyalarburada.sbs
 arafandana.34578567565856.sbs
 arafandana.4234324322.sbs
@@ -15087,10 +15088,7 @@ binancxteec.com
 binancxtmbb.com
 binancxtr.com
 binatolme.pro
-binbirlndirimler-kapinakadar.com.tr
 binbirlndirimler-kapinakadar.online
-binbirlndirimler-kapinda.online
-binbirlndirimlerkapindaa.online
 bindeath99.cfd
 binfrstlariekm.duckdns.org
 bingul154saz.mywire.org
@@ -16479,7 +16477,6 @@ buradadahadauygun.com
 buradadahauygun.com
 buradahazirsanizyenidengel.com
 buradahemensagliklanve.digital
-buradahepbirazkaldik.com
 buradahepbirazmutlusunuz.com
 buradahepbirliktekaldik.com
 buradahepyenidenbulunur.com
@@ -35010,7 +35007,6 @@ kosgb1000.com
 kosgeb-basvur.com
 kosgeb-basvuruform.com
 kosgeb-destek.com
-kosgeb-destek.duckdns.org
 kosgeb-destekkredisi.com
 kosgeb-form.com
 kosgeb-hibe-basvuru.cfd
@@ -36069,7 +36065,6 @@ linkedin-garantibbva.ph
 linkifier.click
 linkislemmerkezin.com
 linkkisalt-tr.site
-linkkisalt.duckdns.org
 linkkisaltmobil.com
 linkkslat-spnsor-tr.site
 linklerister.click
@@ -36113,7 +36108,6 @@ listtem.22web.org
 lithotrack.xyz
 little-wave.ink
 littlezenith.com
-lity-hliz-gitiirici.sbs
 liva-fit.com
 liva-fit.net
 livangiyiimtasarimevix.duckdns.org
@@ -38637,7 +38631,6 @@ migros-online.vercel.app
 migros-onlineextra.vercel.app
 migros-sanal-marketim.vercel.app
 migros-sanalmarket.vercel.app
-migros-sanalmarketim.vercel.app
 migros-tr.com
 migros-yilbasi.ddns.net
 migros-yilbasiozel.myddns.me
@@ -39815,7 +39808,6 @@ nasnatasd.duckdns.org
 nasntasad.duckdns.org
 nasntwtw.duckdns.org
 naspbasvrusuyp.mooo.com
-nastadsatas.blogspot.com
 nastasdatwrr.blogspot.com
 nastastasdasad.duckdns.org
 nastbattt.duckdns.org
@@ -41162,7 +41154,6 @@ ocaklndirimlerikacmiyor.sbs
 ocaklndirimlerikacmiyor.shop
 ocaklndirimleritunbulile.shop
 ocaklndirimtrendleri.shop
-ocaklndirmlerikcmaz.com
 ocakmbl.cfd
 ocakmblsbe.sbs
 ocakotuzsns.duckdns.org
@@ -44415,6 +44406,7 @@ ptt.avmsiparisolustur.com
 ptt.govsf.life
 ptt.govtr.top
 ptt.gptch.eu.cc
+ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
 ptt.guvenle-ode.sbs
@@ -46568,7 +46560,6 @@ sadeceonlindsrdtft101.ct.ws
 sadeceonlinefrsiarltyh.blogdns.com
 sadeceonlineicingecerli.sbs
 sadeceonlinheroz101.ct.ws
-sadeceonlinozlfrstx.ct.ws
 sadeceonlinozlmbjlw101.ct.ws
 sadeceonlsfirstladwrfstr.blogdns.org
 sadeceonsfirsaltybkkmk.blogspot.com
@@ -47579,6 +47570,7 @@ sancak2.cfd
 sancaktanek.gleeze.com
 sanchar6t.in
 sanchez.tr
+sanchezz.online
 sandbox.diyanetisleribakanligi.vercel.app
 sandegelbasvrkazan81.click
 sandvoyage.com
@@ -49998,3 +49990,11 @@ sozlesmeniz-sahibinden.kurumsal-online-islem.com
 sozlesmeotokoc.com
 sozlesmepolice.com
 sozlesmepolice.net
+sozlesmepolice.org
+sozlesmepolice.tech
+sozlesmepolicem.net
+sozlesmepoliceniz.sbs
+sozlesmepolicesi.net
+sozlesmepolicesi.org
+spacekeep.online
+spacetidyllc.com
