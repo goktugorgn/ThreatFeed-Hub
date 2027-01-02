@@ -5,24 +5,30 @@
   "branch": "feeds",
   "changed": [
     "feeds/vendors/adguard/lite-180d/domains-001.txt",
+    "feeds/vendors/adguard/lite-365d/domains-001.txt",
     "feeds/vendors/fortigate/lite-180d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-365d/domains-001.txt",
     "feeds/vendors/paloalto/lite-180d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-365d/domains-001.txt",
     "feeds/vendors/pihole/lite-180d/domains-001.txt",
-    "feeds/vendors/sophos/lite-180d/domains-001.txt"
+    "feeds/vendors/pihole/lite-365d/domains-001.txt",
+    "feeds/vendors/sophos/lite-180d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-001.txt",
+    "feeds/vendors/sophos/lite-365d/domains-002.txt"
   ],
-  "duration": 26.355,
-  "finished": "2027-01-02T03:31:58.018166+00:00",
+  "duration": 34.709,
+  "finished": "2027-01-02T04:32:04.554506+00:00",
   "last_error": null,
-  "manifest_id": "b793259b9f18ebf59c794088485b1a1d7710423781dc821f442d5728b704ced9",
+  "manifest_id": "7ae72a58b4499596a06efc0f53b973baf553e48417f4ccacded852975a6430db",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "42770c00b1154486979a4d8fbff039c0",
+  "revision": "ae1d85e39d534754ad836fd09c425ecd",
   "sources": {
     "sgb": {
-      "delta": "2027-01-02T03:31:31.663083+00:00",
+      "delta": "2027-01-02T04:31:29.845390+00:00",
       "downloaded": 60,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2027-01-01T22:46:50.673806+00:00",
@@ -32,11 +38,11 @@
       "status": "healthy",
       "total": 515619,
       "valid": 60,
-      "watermark": "2027-01-02T03:31:31.663083+00:00"
+      "watermark": "2027-01-02T04:31:29.845390+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2027-01-02T03:31:31.663083+00:00",
+  "started": "2027-01-02T04:31:29.845390+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
