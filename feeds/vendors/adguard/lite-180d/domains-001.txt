@@ -4916,7 +4916,6 @@ xfuaxlw4-afs.icu
 125125121.xyz
 125125125.duckdns.org
 1251557647511726.net
-125415554558998993.duckdns.org
 1254598989899890.duckdns.org
 1254598989899893.duckdns.org
 1254598989899894.duckdns.org
@@ -7578,7 +7577,6 @@ asitigehagy.online
 askbayan.22web.org
 askfaskgasogasg.blogspot.com
 aslan13nigdem.mywire.org
-aslanapp-bd0eefc497ce.herokuapp.com
 aslangelburayaannemherseyhazr25.click
 asleoaslaeodsla.online
 aslicezasorgu.org
@@ -9573,7 +9571,6 @@ cehte-som.lol
 cekememezlikvar.sbs
 cekilis--araba.live
 cekilis--binance.com
-cekilis--paribu.com
 cekilis--sans.online
 cekilis-binance.com
 cekilis-burada.online
@@ -14993,6 +14990,7 @@ hemenbilgial.abrdns.com
 hemenburada.abrdns.com
 hemencicekci.com
 hemenfilo.com.tr
+hemenfilocar.xyz
 hemenfilokirala.com.tr
 hemenfilokirala.net
 hemenfilokiralama.com.tr
@@ -20538,7 +20536,6 @@ mobilservisler-55.sbs
 mobilservisler-57.sbs
 mobilservisler-61.sbs
 mobilservisler-64.sbs
-mobilservisler-68.sbs
 mobilservisler-83.sbs
 mobilservisler-85.sbs
 mobilservisler-87.sbs
@@ -22377,7 +22374,6 @@ paribu--araba.live
 paribu--arabacekilisi.com
 paribu--arabam.com
 paribu--cekilis.live
-paribu--cekilisi.com
 paribu--technology.com
 paribu-app.digital
 paribu-araba-cekilis.live
@@ -22845,7 +22841,6 @@ persempeyildizlari.duckdns.org
 persenkdide.site
 persfile.giize.com
 pervizcicek.com
-pestquiltsurprise.com
 petalux.gifts
 petlunax.com
 pevogyjizuhi.pro
@@ -29132,7 +29127,6 @@ wovendaily.org
 wpllink.cloud
 wpsorgu.top
 wqasdfcasgvf.com
-wravio.info
 wrenledgerco.com
 wrenspire.org
 wrqrasgfqqwr.sbs

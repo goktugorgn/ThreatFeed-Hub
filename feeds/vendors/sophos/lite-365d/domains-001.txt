@@ -11181,7 +11181,6 @@ alisveris-ilanim-671824.com
 alisveris-islemsepetiniz.sbs
 alisveris-kapinizda.info.tr
 alisveris-kapinizda.name.tr
-alisveris-kapinizda.net.tr
 alisveris-kapinizda.org.tr
 alisveris-kapinizda.tv.tr
 alisveris-migros.myddns.me
@@ -22936,7 +22935,6 @@ fb-cliksa242.com
 fb-form.pages.dev
 fb-pro-faz1.muddy-dust-6102.workers.dev
 fb-profile27183.today
-fb-profileid11137532.com
 fb-redicarit.com
 fb-redicrit.sbs
 fb-whell-spin.sbs
@@ -27946,6 +27944,7 @@ hemenebels.net
 hemenebels.store
 hemenebels.xyz
 hemenfilo.com.tr
+hemenfilocar.xyz
 hemenfilokirala.com.tr
 hemenfilokirala.net
 hemenfilokiralama.com.tr
@@ -40219,7 +40218,6 @@ newsy0-ut85.cfd
 newton-passive-income.net
 newunveil.com
 newunveil.online
-newunveiled.com
 newunveiled.online
 newunveils.com
 newunveils.online
@@ -49998,3 +49996,5 @@ sozlesmepoliceniz.sbs
 sozlesmepolicesi.net
 sozlesmepolicesi.org
 spacekeep.online
+spacetidyllc.com
+spalirm.vu

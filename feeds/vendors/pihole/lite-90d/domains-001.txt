@@ -3403,7 +3403,6 @@ xfuaxlw4-afs.icu
 1228282919903.webhop.me
 122991888277.servehttp.com
 12301203124.click
-1231231255.xyz
 123134353.click
 123213212121.duckdns.org
 12344asn1.click
@@ -8807,6 +8806,7 @@ hemenaracmerkezi.com
 hemenauto.com.tr
 hemenburada.abrdns.com
 hemenfilo.com.tr
+hemenfilocar.xyz
 hemenfilokirala.com.tr
 hemenfilokirala.net
 hemenfilokiralama.com.tr
@@ -13009,7 +13009,6 @@ rafa15acdsjkjcakxk12k3x123123c12.cfd
 rafacicek.sbs
 rafaelinko.online
 rafaeltokyotebmeb.sbs
-rafaelx.online
 rafateb.space
 rafdakalmasinyildizlar.duckdns.org
 rafoteb.space
