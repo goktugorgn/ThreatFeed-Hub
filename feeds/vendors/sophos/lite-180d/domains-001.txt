@@ -8716,7 +8716,6 @@ binanciapools.top
 binanciasgreece.top
 binanciaspool.top
 binanciassouth.top
-binanciaturkey.help
 binatolme.pro
 binfrstlariekm.duckdns.org
 bingul154saz.mywire.org
@@ -15290,7 +15289,6 @@ hgsyklebrcsrgu.shop
 hgsyklebrcsrgu.xyz
 hgsyklehgssrgla.cfd
 hgsyklemelerde.duckdns.org
-hgsykleprahgsykle.cfd
 hgsyklezmnipraykle.cfd
 hgsyklodesmdi.cfd
 hgszmnidmflofe.cfd
@@ -28675,6 +28673,7 @@ vakifssank-ai.com
 vakifssank-tr.com
 vakiifbankonline.org.ph
 vakiifbnk.com
+vakiiifbn.com
 vakko.appmira.co
 vakko.hesapkapama.com
 vakkof1.vercel.app

@@ -10252,7 +10252,6 @@ acik-deniz-online.my-homeip.de
 acik-deniz.my-homeip.de
 acik-denizden.my-homeip.de
 acik-hemenbireyselafillidenizbasvur.za.com
-acik-kural-duyuru.my-homeip.com
 acik-web-gir.casa
 acikaktifekran.abrdns.com
 acikdeniz-denizbankasi.com.ph
@@ -22059,7 +22058,6 @@ esube.hedefonmusteripanel.com
 esube.hedefonportfoyum.com
 esube.iknmusteri.online
 esube.misyongroup.com
-esube.my-homeip.com
 esube.my-homeip.de
 esube.osmnlportfoy.com
 esube.prbmenkulyatirim.com
@@ -24166,7 +24164,6 @@ fuhukulupiloseide.lol
 fukaruara.cfd
 fulfibivicederedere.xyz
 fulfilling-perfection-mayman.up.railway.app
-full-cow.static.domains
 full-cowenada.static.domains
 fullerjp09.workers.dev
 fulsse53213.duckdns.org
@@ -44121,7 +44118,6 @@ prmsynnkmpny143.online
 prmsynnkmpnyaabsv2569858477.info
 prmsynnkmpnyaabsv2569858477.online
 prmsynnkmpnyaabsvr.info
-prmsynnkmpnyaabsvrr.info
 prmsynnkmpnyabsv217543.online
 prmsynnkmpnyabsvr123913.online
 prmsynnkmpnyabsvrrrsnfrstlarr.info
@@ -55594,6 +55590,7 @@ vakifssank-ai.com
 vakifssank-tr.com
 vakiifbankonline.org.ph
 vakiifbnk.com
+vakiiifbn.com
 vakitbasvuru2026.com
 vakitline.com
 vakitnakitnakitpiramite.org
