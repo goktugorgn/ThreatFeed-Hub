@@ -10871,6 +10871,7 @@ aktifgirisparibu.xyz
 aktifhazirancarki.duckdns.org
 aktifimkep.com
 aktifkvytpromosion.duckdns.org
+aktifsepet.com.tr
 aktifsorgupaneli.co
 aktifyasam.life
 aktifziraatekrandijtal.duckdns.org
@@ -11006,6 +11007,7 @@ albaraka.teb.com.se
 albarakaaiprojects.com
 albarakafinanceeg.com
 albarakagiris.teb.com.se
+albarakalogin.teb.com.se
 albarakamenkulkiymetler.com
 albarakamenkulyatirim.com
 albayquery.space
@@ -11192,9 +11194,12 @@ alisveris-mobil-sepet-tr.cebimde.store
 alisveris-mobile-ozel-online-tr.101desite.site
 alisveris-odemesepeti.com
 alisveris-online-cep-extra-tr.101stores.site
+alisveris-online-cep-mobil-tr.lrs101.site
 alisveris-online-kampanya.fun
 alisveris-online-mobil-extra-tr.zashop3321.site
+alisveris-online-mobil-tr.101desite.site
 alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
+alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
 alisveris-online-ozel-sadece-mobilde-tr.101estras.site
@@ -13006,6 +13011,7 @@ avmbireyselsatislar.com
 avmbireyselsepet.com
 avmhemenal.com
 avmkampanyasi.com
+avmonlinesiparislerim.com
 avmptt.com
 avmsiparislerim.com
 avmsiparisolustur.com
@@ -16075,6 +16081,7 @@ bsvrkmpnyaprmsynnnn.live
 bsvrkmpnyaprmsynnnn.pro
 bsvrkmpnyyprmsynnkrdi214785930.info
 bsvrkmpnyyprmsynnkrdi214785930.pro
+bsvrkpnpy42399.online
 bsvrmilkdefaburda.sbs
 bsvrprmsyn4353.online
 bsvrprmsynnnkmpnyaaa.art
@@ -19470,6 +19477,7 @@ dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
 dijiitalkanal4563231.sbs
 dijiitalkanal53223.sbs
+dijiitalkanalgiris12632123.sbs
 dijiitallbbvva332.top
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
@@ -20679,6 +20687,7 @@ ebasvurtoki.com
 ebasvuru-online-rtr.cfd
 ebay-garantibbva-grab.ph
 ebbvadijitalonizlemenugapptr.space
+ebebek.antecharger.com
 ebebek.deepee.com
 ebebek.marckbikes.com
 ebebek.piglr.com
@@ -24086,6 +24095,7 @@ frstlndrmleribrdaa.mooo.com
 frstlr124.kmnpyfrstlarrbsvr139154.online
 frstlrbuhaftab1mde.xyz
 frstlrkmnpya85699.online
+frstlrkmpny45436.online
 frstlrkmpnyssbsvrrrprmoo.info
 frstlrkmpnyssbsvrrrprmoo.live
 frstlrnsmdjs.shop
@@ -26393,7 +26403,6 @@ gununfirsati.cfd
 gununfirsati.org.tr
 gununfirsatiburada.com
 gununfirsatii.cfd
-gununfirsatlari.com
 gununfirsatlarikapida.me
 gununfirsatlarindan.online
 gununfirsatlarindeyiz.com
@@ -34352,6 +34361,7 @@ kmpnyabasvurrrprmsyn1786985.info
 kmpnyabasvurrrprmsyn1786985.pro
 kmpnyabsvbrrprmsynn147852.online
 kmpnyabsvbrrprmsynn147852.pro
+kmpnyabsvrormsyn4235.online
 kmpnyabsvrr138213.click
 kmpnyabtmsnhiceylbz.giize.com
 kmpnyacklsbsvru.info
@@ -34763,6 +34773,7 @@ kofteciyusufum.com
 kohlhoff-edelstahlverarbeitung.de
 kojacuxubuse.shorts.gy
 kokfiloarackiralama.com
+kokinacicek.com
 kokinacicekcilik.com
 kolasdhahsdhash234sadh299.click
 kolay-basvur.cfd
@@ -36262,6 +36273,7 @@ locachecker.online
 locachecker.site
 localcito.com
 localgallery.cyou
+locapanel.online
 location-findmydevice.info
 lockertrail.com
 lodgeharbor.com
@@ -38616,6 +38628,7 @@ migomerhabaq.sbs
 migros-cebinde.vercel.app
 migros-extramobilem.vercel.app
 migros-extraonline.vercel.app
+migros-market.redirectme.net
 migros-marketcepte.vercel.app
 migros-marketsanal.vercel.app
 migros-mobilgiris.vercel.app
@@ -38624,6 +38637,7 @@ migros-online.myftp.biz
 migros-online.vercel.app
 migros-onlineextra.vercel.app
 migros-sanal-marketim.vercel.app
+migros-sanallq.ddns.net
 migros-sanalmarket.vercel.app
 migros-tr.com
 migros-yilbasi.ddns.net
@@ -41608,8 +41622,11 @@ online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
 online-alisveris-mobil-ozel-tr.101serc.site
+online-alisveris-mobil-tr.birs101.site
 online-alisveris-mobil-tr.biza101.site
+online-alisveris-mobilde-tr.101de.site
 online-alisveris-mobilde-tr.101dese.site
+online-alisveris-mobilde-tr.stors101.site
 online-alisveris-onayin15.sbs
 online-alisveris-onayin19.sbs
 online-alisveris-onayin22.sbs
@@ -41618,6 +41635,7 @@ online-alisveris-onayin457.sbs
 online-alisveris-onayin66.sbs
 online-alisveris-onayin89.sbs
 online-alisveris-onayin92.sbs
+online-alisveris-ozel-cepte-tr.ops101.site
 online-alisveris-sadece-extra-mobil-tr.101bzza.site
 online-alisveris-sadece-extra-mobil-tr.101ok54.site
 online-alisveris-sepeti-tr.utlrashop.top
@@ -41634,6 +41652,7 @@ online-bilgisi.online
 online-bireysel-mobil-tr.sbs
 online-bsv.cfd
 online-cebteteb.my-homeip.de
+online-cep-extra-alisveris-tr.mobls101.site
 online-cep-teb-giris.my-homeip.de
 online-cepte-siparis-mobilde-tr-bilgi.online
 online-cepte-sponsor-tr.site
@@ -42532,6 +42551,7 @@ ozel-online-cepte-tr.site
 ozelarackiralama.com
 ozelbankacilik25.com
 ozelekran4.abrdns.com
+ozelekran5.abrdns.com
 ozelekran6.abrdns.com
 ozelekran9.abrdns.com
 ozelfirsatlarim.sbs
@@ -42711,6 +42731,7 @@ paramguvende-banaozel.my
 paramguvende-banaozel.sbs
 paramguvende-getilan.com
 paramguvende-getilan.my
+paramguvende-satis-get.online
 paramguvende.cfd
 paramguvende.my
 paramguvende.tr-siparisonay.online
@@ -44061,6 +44082,7 @@ prmoookmpnyaaabsvrrr.info
 prmoookmpnyaaabsvrrr.pro
 prmosynnkmpnyakrediibasvr.pro
 prmsnykmpnyaagrnt.info
+prmsnynblknmbsa3543.online
 prmsnynkbmp412.online
 prmsnynkmpnyabasrvr6546.online
 prmsnynkmpnybsvr45.online
@@ -46380,6 +46402,7 @@ s-guvenlisatisonay.com
 s-guvenlisigortaodemenoktasi.duckdns.org
 s-okarketlerin.shop
 s-onay-siparis-online.com
+s-param-guvende-islemlerim-sa.com
 s-param-guvende.ode-al-hizmeti.com
 s-param-guvende.s-onayi-tr.sbs
 s-param-guvende.servis-hizmetleri.online
@@ -54203,6 +54226,7 @@ ttkasimaralik2026.site
 ttkklnnnx.duckdns.org
 ttkkmmmevmmynn.org
 ttkoop.duckdns.org
+ttkoopdansongunn.dvrdns.org
 ttkoopklylrysnh.dyndns-web.com
 ttkoopklylrysnhlyesle.homeftp.org
 ttkoopklylrysnhlyeslekrt.dontexist.com
@@ -58376,6 +58400,7 @@ yilmaz-ticaret-motor-ile-siparisi-tamamlayiniz.com
 yilsonfileskcmz.giize.com
 yilsonfilessube.giize.com
 yilsonfirsatdunya.giize.com
+yilsonu-cepteteb-kampanyalari.my-homeip.de
 yilsonuindirimlera101-com.duckdns.org
 yilsonukampanya.my-homeip.de
 yilsonupromosyonlari-teb.my-homeip.de
@@ -59113,6 +59138,7 @@ zimoravul.com
 zimorodoktv.online
 zinaatkampanyam.shop
 zinavolabs.store
+zincir.onlinebasvuru.yyuyy.com
 zinciretkinlik.online
 zincirozel.cfd
 zincirsok.cfd
