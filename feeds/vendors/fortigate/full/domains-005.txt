@@ -1,3 +1,4 @@
+sockjudiciary.top
 sockproofread.top
 sockstandby.top
 socla1.net
