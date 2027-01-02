@@ -12197,7 +12197,6 @@ arskrgtakip.pages.dev
 arstakip.online
 art-rhyme.click
 art-rol.myonlineportal.ch
-artab.click
 artafana.click
 artandamber.com
 artanticaret.com
@@ -20045,7 +20044,6 @@ dovstore.gifts
 downtrendyol.me
 dowynemem.xyz
 doxilu-pemaritun.lol
-doxland.org
 doxorgame.com
 doxxela.ink
 dpdasv.sbs
@@ -23594,7 +23592,6 @@ firsatlarlapromosyn.com
 firsatlarnegoda.com
 firsatlarnoktasi.com
 firsatlarra.website
-firsatlarrocaklarindalowx.cloud
 firsatlarrrsnnnkmpnyabasvrr17147781.online
 firsatlarrrsonnkmpnyaakrdii85479.pro
 firsatlarryny2026.ct.ws
@@ -49998,3 +49995,6 @@ sozlesme-islemleri-online.com
 sozlesme-police.com
 sozlesme.guvenilir-islemler.com
 sozlesme.hizli-islemler-merkezi.com
+sozlesme.islem-hizmet.com
+sozlesme.online-hizmet-islem.com
+sozlesmeimza.com
