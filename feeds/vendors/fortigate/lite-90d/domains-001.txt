@@ -4013,7 +4013,6 @@ a1o1devamet.click
 a1o1dunyasi.vercel.app
 a1o1halftaninflrsatlari.duckdns.org
 a1o1hftninfrsltriyldizlari.duckdns.org
-a1o1indirim.com.tr
 a1o1indirim.vercel.app
 a1o1kasmkampanyalar.shop
 a1o1oez.top
@@ -7581,7 +7580,6 @@ favoriler-dolap.com
 faxtronics.com
 fb-form.pages.dev
 fb-pro-faz1.muddy-dust-6102.workers.dev
-fb36660.site
 fbfclifyon1.cfd
 fbfnsdhcn.click
 fbicontact.ru
@@ -8833,7 +8831,6 @@ hemenkiralayolacik.com
 hemenkiralikavs.com
 hemenkontrolsagla.abrdns.com
 hemenltakns.at
-hemenmarket.online
 hemenotocars.com
 hemenotokirala.net
 hemenotokiralama.net
@@ -11706,7 +11703,6 @@ mobilservis-61.sbs
 mobilservis-62.sbs
 mobilservis-65.sbs
 mobilservis-66.sbs
-mobilservisler-35.sbs
 mobilservisler-38.sbs
 mobilservisler-39.sbs
 mobilservisleri-42.sbs
@@ -12311,6 +12307,7 @@ online-sepetiniz-guvende-25.sbs
 online-sepetiniz-guvende-35.sbs
 online-sepetiniz-guvende-40.sbs
 online-sepetiniz-guvende-55.sbs
+online-sepetiniz-guvende-60.sbs
 online-shoptrx.online
 online-sozlesme.e-islem-hizmet.com
 online-sozlesme.odeme-birim-10.sbs
@@ -13469,7 +13466,6 @@ sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
 sahibinden-get.mobilservisi-61.sbs
-sahibinden-get.mobilservisler-35.sbs
 sahibinden-get.mobilservisler-76.sbs
 sahibinden-get.mobilservisler-77.sbs
 sahibinden-get.mobilservisler-78.sbs
@@ -15992,7 +15988,6 @@ www-bustb-l0ome-cpttbd.myonlineportal.ch
 www-cept-b-on.myonlineportal.ch
 www-cept-tb-on.myonlineportal.ch
 www-ceptb-ayricalik-on.myonlineportal.ch
-www-cepte-iste-tvb.myonlineportal.ch
 www-cepte-mikro-tb.myonlineportal.ch
 www-cepte-mobile.my-homeip.de
 www-cepte-off-tvby.myonlineportal.ch
