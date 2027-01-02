@@ -20578,7 +20578,6 @@ mobilservis-61.sbs
 mobilservis-62.sbs
 mobilservis-65.sbs
 mobilservis-66.sbs
-mobilservis-87.sbs
 mobilservisin-10.sbs
 mobilservisin-15.sbs
 mobilservisin-20.sbs
@@ -24446,7 +24445,6 @@ sahibinden-get.mobilservisin-25.sbs
 sahibinden-get.mobilservisin-33.sbs
 sahibinden-get.mobilservisin-37.sbs
 sahibinden-get.mobilservisin-55.sbs
-sahibinden-get.mobilservisiniz-15.sbs
 sahibinden-get.mobilservisler-35.sbs
 sahibinden-get.mobilservisler-49.sbs
 sahibinden-get.mobilservisler-62.sbs
@@ -28912,8 +28910,6 @@ vodafaonne.pics
 vodafaonne.shop
 vodafaoone.shop
 vodafone-admin-app.netlify.app
-vodafone-card-g.pages.dev
-vodafone-card4.pages.dev
 vodafoone.boats
 vodafoonne.bond
 vogiest.com

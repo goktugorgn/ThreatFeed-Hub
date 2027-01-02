@@ -5,24 +5,29 @@
   "branch": "feeds",
   "changed": [
     "feeds/vendors/adguard/lite-180d/domains-001.txt",
+    "feeds/vendors/adguard/lite-90d/domains-001.txt",
     "feeds/vendors/fortigate/lite-180d/domains-001.txt",
+    "feeds/vendors/fortigate/lite-90d/domains-001.txt",
     "feeds/vendors/paloalto/lite-180d/domains-001.txt",
+    "feeds/vendors/paloalto/lite-90d/domains-001.txt",
     "feeds/vendors/pihole/lite-180d/domains-001.txt",
-    "feeds/vendors/sophos/lite-180d/domains-001.txt"
+    "feeds/vendors/pihole/lite-90d/domains-001.txt",
+    "feeds/vendors/sophos/lite-180d/domains-001.txt",
+    "feeds/vendors/sophos/lite-90d/domains-001.txt"
   ],
-  "duration": 35.172,
-  "finished": "2027-01-02T01:32:07.630726+00:00",
+  "duration": 31.893,
+  "finished": "2027-01-02T02:32:03.733552+00:00",
   "last_error": null,
-  "manifest_id": "550dee95f7adddd1dda1407b82fec2ddab3bce7ed39ef77c52b5aad7182dc6a6",
+  "manifest_id": "22786258bd96adf008b7011dcf743957270493782ad055a5bcc3b673c17e358d",
   "mode": "delta",
   "project": "ThreatFeed Hub",
   "quality": "passed",
   "repository": "goktugorgn/ThreatFeed-Hub",
   "result": "success",
-  "revision": "0b8bcb7d149f44da95ef125c9b3c50dc",
+  "revision": "36e17541e82c4b2a9735a4e74affd265",
   "sources": {
     "sgb": {
-      "delta": "2027-01-02T01:31:32.458258+00:00",
+      "delta": "2027-01-02T02:31:31.840357+00:00",
       "downloaded": 60,
       "fingerprint": "e9124c42b7703f290d9f0d84cd8e17ed8fc1acd54d34031c799cc910d1dfb9f8",
       "full": "2027-01-01T22:46:50.673806+00:00",
@@ -32,11 +37,11 @@
       "status": "healthy",
       "total": 515619,
       "valid": 60,
-      "watermark": "2027-01-02T01:31:32.458258+00:00"
+      "watermark": "2027-01-02T02:31:31.840357+00:00"
     }
   },
   "stale_hours": 3,
-  "started": "2027-01-02T01:31:32.458258+00:00",
+  "started": "2027-01-02T02:31:31.840357+00:00",
   "warnings": [
     "feeds/vendors/sophos/full/domains 10 parçaya ayrıldı. Tüm parçalara abone olun.",
     "feeds/vendors/sophos/lite-365d/domains 2 parçaya ayrıldı. Tüm parçalara abone olun.",
