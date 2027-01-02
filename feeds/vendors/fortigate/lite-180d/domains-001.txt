@@ -6625,6 +6625,7 @@ aktuelindirimgunleri.duckdns.org
 aktuelindrm-101.com
 aktuelindrmcebd.duckdns.org
 aktuelkmp-101.com
+aktuelpazar.com.tr
 aktuelseninle.com
 aktuelsinirlisayiak.sbs
 aktuelsinirlisayiaks.cfd
@@ -18739,7 +18740,6 @@ legionllberty.army
 legionlliberty.ru
 legionofliberty.ru
 legionsliberty.army
-legitimate-kinda-cut-annotation.trycloudflare.com
 leh98w224e55hhsx.api64.de
 lel9ehesswfkuhyw.dns64.de
 lemandelasdera.duckdns.org
@@ -24349,7 +24349,6 @@ sahabinden.info
 sahabndnparanizguvende.com
 sahaninyi-ldizlari.ph
 sahbindensipariskontrol.com
-sahbindn.pages.dev
 sahib-in-den-get-ilan.shop
 sahib-in-den-para-m-guv-ende-get.store
 sahib-in-den-para-mguv-ende-get-ilan.shop
