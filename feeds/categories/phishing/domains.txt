@@ -7704,6 +7704,7 @@ alisveris-online-cep-extra-tr.101stores.site
 alisveris-online-cep-mobil-tr.lrs101.site
 alisveris-online-mobil-extra-tr.zashop3321.site
 alisveris-online-mobil-tr.101desite.site
+alisveris-online-ozel-mobil-cep-tr.nuru3311a.site
 alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
 alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
@@ -8033,6 +8034,7 @@ alrzumcaymaknesi.shop
 alsadecealonlineal.pro
 alsanda-gulsen-mutlu-hissetsen-sakin-kacirma.com
 alsatalisveris.com
+alseveriskraca.dns.army
 alsffalsfn.net
 alsomidst.top
 alssigorta.site
@@ -56262,6 +56264,7 @@ jesussorgu.0hi.me
 jet-night.com
 jet-servis.online
 jetarabakirala.com.tr
+jetarabakirala.xyz
 jetbrains-apps-group.gitlab.io
 jetcarfilo.com
 jetcarsfly.com
@@ -60030,6 +60033,7 @@ koopturkeyyi.freeddns.org
 kop-tan-al.duckdns.org
 kopaaratfmrkled.blogdns.org
 koparatarmmakr.blogdns.org
+koparatatarmaso.dnsdojo.org
 koparatifmarkdel.blogsite.org
 koparmatifmarket.blogdns.com
 kopasertgois.info
@@ -63881,6 +63885,7 @@ macljksave.life
 maclois-tr.com
 macriftan.rf.gd
 macromaxi.xyz
+macroocenter.cfd
 macrotech.space
 mactation.com
 macvbdber.giize.com
@@ -73912,10 +73917,12 @@ online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-extra-bugune-ozel-tr.101bzza.site
 online-alisveris-extra-mobile-ozel-tr.432101.site
 online-alisveris-mobil-cep-ozel-tr.mzao121.site
+online-alisveris-mobil-cep-tr-extra.cosa00471.site
 online-alisveris-mobil-cep-tr.101ceps.site
 online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
+online-alisveris-mobil-ozel-tr-tr.bcdas22.site
 online-alisveris-mobil-ozel-tr.101serc.site
 online-alisveris-mobil-tr.birs101.site
 online-alisveris-mobil-tr.biza101.site
@@ -81859,6 +81866,7 @@ pxwrqp6.cn
 py.marjpay.com
 pyfixmobil.com
 pygargus.com
+pyhwebrlse.flashhub.net
 pykbut.click
 pylink.cloud
 pymcnj.help
@@ -103417,6 +103425,7 @@ turkeyuzyilisendekatil2023.com
 turkeyventurefund.com
 turkeywealthinfo.info
 turkeywish.com
+turkeyyciftcileri.ddnsgeek.com
 turkeyygllobaallbnancee.net
 turkeyykooppi.ddnsgeek.com
 turkeyz.xyz
@@ -114086,6 +114095,7 @@ yenikariyeriniz.blog
 yenikiralikaracbirimi.online
 yenikonlterm.click
 yenikonutb.click
+yenikracasepte.dns.army
 yenikredievlilikbasvur.tech
 yenikredievlilikxd.com
 yenikredimerkezimdenizbank.co.vu

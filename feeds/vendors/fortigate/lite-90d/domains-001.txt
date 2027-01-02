@@ -3521,7 +3521,6 @@ xfuaxlw4-afs.icu
 212141.xyz
 212142141.xyz
 2121asdasdqwdsad.click
-21312312.xyz
 213123212.click
 213786745345.sbs
 2146614.xyz
@@ -4317,6 +4316,7 @@ alisveris-online-cep-extra-tr.101stores.site
 alisveris-online-cep-mobil-tr.lrs101.site
 alisveris-online-mobil-extra-tr.zashop3321.site
 alisveris-online-mobil-tr.101desite.site
+alisveris-online-ozel-mobil-cep-tr.nuru3311a.site
 alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
 alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
@@ -4396,6 +4396,7 @@ alpha.diyanetisleribakanligi.vercel.app
 alphapro-zyx.lovable.app
 alphaprototipi.lovable.app
 alsenbncrfsagfrsat.cfd
+alseveriskraca.dns.army
 alsverlsiegdici.lol
 alternatifbank-maliye.ph
 alternatifbankbelge.ph
@@ -4556,7 +4557,6 @@ arabuluculukmaliye.org
 arabulucumasak.net
 arabulucusorgu.org
 arabulucutc.net
-arac-bakiye.lol
 arac-detay-bakiyelerin.lol
 arac-klmtrsglrm360-m.web.app
 arac-muayenehersey.com
@@ -9219,7 +9219,6 @@ hizli-gecis-bakiye-yuklemecan.web.app
 hizli-gecis-bakiye-yuklemetr.web.app
 hizli-gecis-bakiye-yukletr.web.app
 hizli-gecis-bayi.lol
-hizli-gecsektityklemek.web.app
 hizli-giris-basvuru-bbvva.sbs
 hizli-girisgrnti523.sbs
 hizli-girisim-cepte34523.sbs
@@ -9547,7 +9546,6 @@ ikinciel-urun.com
 ikinciel-urunler.com
 ikincielsatis.com
 ikramtarimda.theworkpc.com
-ilah.city
 ilan-10194.com
 ilan-detay102.com
 ilan-detay106.com
@@ -9950,6 +9948,7 @@ jeka08545.site
 jeqoal.xyz
 jet-night.com
 jetarabakirala.com.tr
+jetarabakirala.xyz
 jetarackirala.com.tr
 jettcar.com
 jexal.blog
@@ -10511,6 +10510,7 @@ koopturkeyyi.freeddns.org
 kop-tan-al.duckdns.org
 kopaaratfmrkled.blogdns.org
 koparatarmmakr.blogdns.org
+koparatatarmaso.dnsdojo.org
 koparatifmarkdel.blogsite.org
 koparmatifmarket.blogdns.com
 kope-rftlndkmerleri.dyndns-at-work.com
@@ -11039,6 +11039,7 @@ m-sglkrndrhber.cfd
 maasavantaji.cyou
 maasrehberi.cyou
 macaosjack.duckdns.org
+macroocenter.cfd
 macvbdber.giize.com
 madariboveering.net
 maduhavogun.company
@@ -12247,10 +12248,12 @@ online-alisveris-dunyasi-tr.pc.ci
 online-alisveris-extra-bugune-ozel-tr.101bzza.site
 online-alisveris-extra-mobile-ozel-tr.432101.site
 online-alisveris-mobil-cep-ozel-tr.mzao121.site
+online-alisveris-mobil-cep-tr-extra.cosa00471.site
 online-alisveris-mobil-cep-tr.101ceps.site
 online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
+online-alisveris-mobil-ozel-tr-tr.bcdas22.site
 online-alisveris-mobil-ozel-tr.101serc.site
 online-alisveris-mobil-tr.birs101.site
 online-alisveris-mobil-tr.biza101.site
@@ -12960,6 +12963,7 @@ pumpinlil.top
 puntoinformativo.live
 purlearn.top
 pvolvestudlos.com
+pyhwebrlse.flashhub.net
 pylink.cloud
 pynomosewer.world
 pyvesurubev.world
@@ -13602,7 +13606,6 @@ sahibindenget.ilanislemleri.com
 sahibindengets.ileservishizmetleri.com
 sahibindenguncel.com
 sahibindeniletisimdestek.com
-sahibindenin.com.tr
 sahibindenkaskoiletisim.com
 sahibindenkaskomdestek.com
 sahibindenler.shop
@@ -14233,7 +14236,6 @@ sslhe46326s3ll5h.udp64.de
 ssoeventportal.com
 ssomeetingportal.com
 sss3ls9hll6hh592k348355k24l86h7lhvh256872e539h6wsh3.home64.de
-sssatw4lehi.sbs
 stableroot.digital
 stacknova.pro
 stackway.gifts
@@ -15285,6 +15287,7 @@ turkcelpasaj.store
 turkey-a1capital.com
 turkey.gov.online
 turkeywish.com
+turkeyyciftcileri.ddnsgeek.com
 turkeyykooppi.ddnsgeek.com
 turkfinex.digital
 turkgm-gov.cc
@@ -16361,6 +16364,7 @@ yenigarantiislemenu.linkpc.net
 yenigundemdosyasi.news
 yeniiyilkmnpyabasvr1245.online
 yeniiyilprmsynnkmpnyakred42.online
+yenikracasepte.dns.army
 yenilenenbiz.abrdns.com
 yenilenenkayitlar.abrdns.com
 yenilenmisarayuzumuz.abrdns.com
