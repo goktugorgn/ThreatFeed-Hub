@@ -7113,7 +7113,6 @@ araba-cekilisim.link
 araba-cekilisim.online
 araba-cekilisin.online
 araba-kazanma-sansi.online
-araba-paribu.com
 arabacekilis.com
 arabacekilis.info
 arabacekilis.link
@@ -10207,7 +10206,6 @@ crsastore.vercel.app
 crsprokn.click
 crypto-nsw-app-au.com
 cryptopassive-swiss-switzerland.org
-cryptotokimarket.store
 cryptovantix.cyou
 cryptoxfinance.online
 crystalbrook.online
@@ -15078,6 +15076,7 @@ hemenmagaza-tr.online
 hemenmarket.online
 hemennotknaslnta.net
 hemenogren.abrdns.com
+hemenotocars.com
 hemenotokirala.net
 hemenotokiralama.net
 hemenotokurumsal.online
@@ -17202,7 +17201,6 @@ jorventhread.com
 josterlerkest.duckdns.org
 jott.life
 jotulyri.site
-journalcorex.com
 journotix.com
 journoxfly.net
 joyfulworkshop.org
@@ -22269,6 +22267,7 @@ otoplusonlinesatis.com
 otoplusrent.com
 otoplussatis.com
 otoplustepebasi.com
+otorentacars.com
 otorentfilo.com
 otoyol-gecis-hizli.lol
 otoyolgecsbakyesm.art
